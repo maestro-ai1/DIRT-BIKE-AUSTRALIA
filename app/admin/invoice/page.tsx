@@ -151,7 +151,7 @@ function Invoice() {
             <input className={field} placeholder="BSB (6 digits)" inputMode="numeric" value={bankForm.bsb} onChange={(e) => setBankForm({ ...bankForm, bsb: e.target.value })} />
             <input className={field} placeholder="Account number" inputMode="numeric" value={bankForm.accountNumber} onChange={(e) => setBankForm({ ...bankForm, accountNumber: e.target.value })} />
             <input className={field} placeholder="PayID (optional)" value={bankForm.payId} onChange={(e) => setBankForm({ ...bankForm, payId: e.target.value })} />
-            <input className={field} placeholder="PayID type, e.g. Email, Phone, ABN (optional)" value={bankForm.payIdType} onChange={(e) => setBankForm({ ...bankForm, payIdType: e.target.value })} />
+            <input className={field} placeholder="PayID type, e.g. Email, Phone (optional)" value={bankForm.payIdType} onChange={(e) => setBankForm({ ...bankForm, payIdType: e.target.value })} />
           </div>
           {bankErr && <div className="text-red-600 text-xs font-semibold mt-2">{bankErr}</div>}
           <button type="button" onClick={saveBank} className="mt-3 px-4 py-2 bg-slate-900 text-white font-bold text-sm rounded-lg">Save bank details</button>
@@ -176,7 +176,6 @@ function Invoice() {
             </div>
             <div className="text-xs text-slate-600 mt-2 leading-relaxed">
               {CONTACT.address}<br />
-              ABN {CONTACT.abn}<br />
               {CONTACT.email} · {CONTACT.whatsappDisplay}
             </div>
           </div>

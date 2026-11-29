@@ -66,10 +66,6 @@ export function Footer() {
                 <a href={`mailto:${CONTACT.email}`} className="hover:underline hover:text-sky-800">Email: {CONTACT.email}</a>
               </li>
             </ul>
-            {/* ABN strictly at footer per user instruction */}
-            <span className="inline-block bg-white border border-slate-400 text-slate-900 font-mono text-[11px] font-semibold px-2.5 py-0.5 rounded">
-              ABN: {CONTACT.abn}
-            </span>
           </div>
 
           {/* Customer support */}

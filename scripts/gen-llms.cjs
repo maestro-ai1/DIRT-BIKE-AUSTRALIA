@@ -54,7 +54,7 @@ const postsSorted = [...POSTS].sort((a, b) => String(b.date || '').localeCompare
 const f = (u) => `[${label(u)}](${B}${u})`;
 
 const facts = [
-  `- Business: ${SITE.name} (${SITE.shortName}), ABN ${CONTACT.abn}`,
+  `- Business: ${SITE.name} (${SITE.shortName})`,
   `- Location: ${CONTACT.address}, ${CONTACT.country} (online store, nationwide delivery; workshop pickup by arrangement)`,
   `- Phone / WhatsApp: ${CONTACT.phoneDisplay}`,
   `- Email: ${CONTACT.orderEmail}`,

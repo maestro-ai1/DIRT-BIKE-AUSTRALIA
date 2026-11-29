@@ -67,7 +67,6 @@ Ideas Claude can build on request: a "charging and storing e-bike batteries safe
 - **Phone:** +61 420 128 746
 - **Email:** sales@electricdirtbikeaustralia.com.au
 - **Website:** https://electricdirtbikeaustralia.com.au/
-- **ABN:** 98 611 685 977
 - **Hours:** Mon-Fri 8:30 AM-5:30 PM AEST, Sat 9:00 AM-2:00 PM
 
 Short description (about 25 words): Electric dirt bikes, motocross bikes, e-bikes, kids electric bikes, batteries and chargers shipped Australia-wide from our Mittagong NSW workshop with a 12-month Australian warranty.

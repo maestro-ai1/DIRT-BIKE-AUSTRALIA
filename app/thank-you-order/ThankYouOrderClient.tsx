@@ -43,7 +43,6 @@ export function ThankYouOrderClient() {
               <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1">
                 Electric Dirt Bike Australia
               </p>
-              <p className="text-[10px] text-slate-600">ABN {REPLY.bizNumber.value}</p>
             </div>
             <div className="flex items-center gap-1.5 bg-emerald-500/15 border border-emerald-400/30 text-emerald-400 text-[11px] font-bold px-3 py-1 rounded-full">
               <CheckCircle className="w-3.5 h-3.5" />

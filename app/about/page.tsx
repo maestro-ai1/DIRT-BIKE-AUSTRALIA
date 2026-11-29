@@ -8,14 +8,14 @@ import { MapPin, ShieldCheck, Wrench, Truck, Award, CheckCircle, Navigation, Pho
 import { DEFAULT_OG_IMAGES } from '@/lib/ogDefaults';
 export const metadata: Metadata = {
   title: 'About Electric Dirt Bike Australia | Dealer, Mittagong NSW',
-  description: 'Authorised dealer for Sur-Ron, Talaria and Stark Varg in Mittagong NSW 2575. ABN 98 611 685 977. Genuine AU stock, 12-month warranty, nationwide delivery.',
+  description: 'Authorised dealer for Sur-Ron, Talaria and Stark Varg in Mittagong NSW 2575. Genuine AU stock, 12-month warranty, nationwide delivery.',
   keywords: 'electric dirt bike australia dealer, authorised electric dirt bike dealer australia, electric dirt bike australia reviews, electric bikes australia, sur ron authorised dealer australia',
   alternates: {
     canonical: `https://${SITE.domain}/about/`,
   },
   openGraph: {
     title: 'About Electric Dirt Bike Australia — Authorised AU Dealer',
-    description: 'Authorised dealer for Sur-Ron, Talaria & Stark Varg. Based in Mittagong NSW 2575. ABN 98 611 685 977. Genuine AU stock, 12-month warranty.',
+    description: 'Authorised dealer for Sur-Ron, Talaria & Stark Varg. Based in Mittagong NSW 2575. Genuine AU stock, 12-month warranty.',
     url: `https://${SITE.domain}/about/`,
     siteName: 'Electric Dirt Bike Australia',
     locale: 'en_AU',
@@ -97,12 +97,6 @@ export default function AboutPage() {
               Founded in {BRAND.foundingYear}, Electric Dirt Bike Australia is the country&apos;s dedicated authorised dealer for high-power electric dirt bikes, motocross and trail motorcycles. We test, crate, and dispatch Sur-Ron, Talaria, Stark Varg, and E-Ride Pro bikes across Australia from our Mittagong NSW 2575 facility.
             </p>
 
-            {/* ABN strictly on About us and Footer per user instructions */}
-            <div className="pt-2">
-              <span className="inline-block bg-slate-800 text-sky-400 font-mono text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700">
-                Official Entity ABN: {CONTACT.abn}
-              </span>
-            </div>
           </div>
         </div>
 
@@ -192,9 +186,6 @@ export default function AboutPage() {
                 <div className="flex items-center gap-2">
                   <Mail className="w-4 h-4 text-sky-600 shrink-0" />
                   <span><strong>General Inquiries:</strong> {CONTACT.email}</span>
-                </div>
-                <div className="pt-2 text-[11px] text-slate-600 font-mono">
-                  <strong>Registered Business ABN:</strong> {CONTACT.abn}
                 </div>
               </div>
             </div>

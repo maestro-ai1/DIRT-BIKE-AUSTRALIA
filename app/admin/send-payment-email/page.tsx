@@ -386,7 +386,7 @@ function Composer() {
 
               {/* Footer */}
               <div className="bg-[#F7F4F0] px-5 py-3 border-t border-slate-100 text-[9px] text-slate-400 text-center">
-                {SITE.name} · ABN {REPLY.bizNumber?.value} · {REPLY.headerTagline}
+                {SITE.name} · {REPLY.headerTagline}
               </div>
 
             </div>

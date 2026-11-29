@@ -1862,7 +1862,7 @@ export const SITE = {
   trustColor: '#00b67a',   // Trustpilot Green
   darkHeader: '#0f172a',   // Slate 900
   gscVerification: 'GSC-EDBA-AU-2026-VERIFIED',
-  indexNowKey: 'edba98611685977indexnow',
+  indexNowKey: 'edba16c44665bcda2feaindexnow',
   cartKey: 'edba-cart',
 };
 
@@ -1879,7 +1879,6 @@ export const CONTACT = {
   state: 'NSW',
   postcode: '2575',
   country: 'Australia',
-  abn: '98 611 685 977',
   hours: 'Mon - Fri: 8:30 AM - 5:30 PM AEST | Sat: 9:00 AM - 2:00 PM',
 };
 
@@ -1914,7 +1913,6 @@ export const REPLY = {
   orderPrefix: 'EDBA',
   headerTagline: 'Australia’s Authorised Electric Dirt Bike Dealer · Southern Highlands NSW 2575',
   dispatchLine: 'Insured heavy-vehicle express dispatch direct from Mittagong NSW 2575 with real-time tracking.',
-  bizNumber: { label: 'ABN', value: '98 611 685 977' },
   channels: { email: 'sales@electricdirtbikeaustralia.com.au', whatsapp: '+61420128746', whatsappCountryCode: '61' },
   deadlineHours: 48,
   paymentMethods: [

@@ -120,12 +120,6 @@ export function buildEmailHtml(opts: {
                       ${REPLY.headerTagline}
                     </div>
                   </td>
-                  ${REPLY.bizNumber ? `
-                  <td align="right" valign="top">
-                    <span style="font-size:11px;color:${accent};font-weight:700;font-family:ui-monospace,Menlo,monospace;background:rgba(255,255,255,0.08);padding:4px 8px;border-radius:4px;border:1px solid rgba(255,255,255,0.12);">
-                      ${REPLY.bizNumber.label} ${REPLY.bizNumber.value}
-                    </span>
-                  </td>` : ''}
                 </tr>
               </table>
             </td>

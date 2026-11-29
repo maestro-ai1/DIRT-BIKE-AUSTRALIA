@@ -15,7 +15,7 @@ export const SITE = {
   darkHeader: '#0f172a',   // Slate 900
   gscVerification: 'REPLACE_WITH_GSC_VERIFICATION_CODE',
   bingVerification: 'ED04A0517174266DEB977A65D448A32D',
-  indexNowKey: 'edba98611685977indexnow',
+  indexNowKey: 'edba16c44665bcda2feaindexnow',
   cartKey: 'edba-cart',
 };
 
@@ -32,7 +32,6 @@ export const CONTACT = {
   state: 'NSW',
   postcode: '2575',
   country: 'Australia',
-  abn: '98 611 685 977',
   hours: 'Mon - Fri: 8:30 AM - 5:30 PM AEST | Sat: 9:00 AM - 2:00 PM',
 };
 
@@ -74,7 +73,6 @@ export const REPLY = {
   orderPrefix: 'EDBA',
   headerTagline: 'Australia\'s Authorised Electric Dirt Bike Dealer · Southern Highlands NSW 2575',
   dispatchLine: 'Insured heavy-vehicle express dispatch direct from Mittagong NSW 2575 with real-time tracking.',
-  bizNumber: { label: 'ABN', value: '98 611 685 977' },
   channels: { email: 'sales@electricdirtbikeaustralia.com.au', whatsapp: '+61420128746', whatsappCountryCode: '61' },
   deadlineHours: 48,
   paymentMethods: [
@@ -2496,7 +2494,7 @@ export const FAQ = [
   },
   {
     question: 'Is there GST included in the displayed price?',
-    answer: 'Yes. All prices displayed on our website are inclusive of 10% Australian Goods and Services Tax (GST). You will receive a full tax invoice with your ABN and GST breakdown with every order, suitable for business expense claims or SMSF records.',
+    answer: 'Yes. All prices displayed on our website are inclusive of 10% Australian Goods and Services Tax (GST). You will receive an invoice with a GST breakdown with every order.',
   },
 ];
 

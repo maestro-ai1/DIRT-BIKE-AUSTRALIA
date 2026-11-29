@@ -3,7 +3,6 @@
 - Domain: electricdirtbikeaustralia.com.au
 - Brand: Electric Dirt Bike Australia
 - HQ: Mittagong, NSW 2575, Australia
-- Entity ABN: 98 611 685 977
 - Primary Offerings:
   - Sur-Ron Light Bee X & Ultra Bee
   - Talaria Sting R MX4
