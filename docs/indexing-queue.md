@@ -117,3 +117,24 @@ Method: GSC Overview -> search icon -> paste URL -> Enter -> wait ~12 s -> if "U
 
 ## 2026-12-02 product keyword mapping (37 products)
 - Google indexing requests still pending (needs GSC owner account). Priority: /shop/sur-ron-ultra-bee/ /shop/sur-ron-light-bee-x/ /shop/talaria-xxx-black-edition/ /shop/talaria-sting-r-mx4/ /shop/stark-varg-ex-80hp/ /shop/fatboy-the-scrambler-v3-en15194-certified-ebike/ /shop/dragster-60-electric-pit-bike-3300w-60v/ /shop/ebox-v3-60-electric-pit-bike-3300w-60v/ /shop/flight-risk-fr555-fat-tyre-electric-bike/ /shop/e-ride-pro-ss-2-0/
+
+## 2026-12-02 evening: second mapping batch (commit 0bf5e9b, live)
+- IndexNow: 342 URLs, HTTP 200 (Bing and api.indexnow.org).
+- Google "Request indexing" ACCEPTED (11):
+  /shop/sur-ron-ultra-bee/ /shop/sur-ron-light-bee-x/ /shop/talaria-xxx-black-edition/
+  /shop/fatboy-the-scrambler-v3-en15194-certified-ebike/ /shop/etm-rtr-sport-2026-electric-pit-bike/
+  /shop/fatboy-the-bagus-v3-en15194-certified-ebike/ /shop/pro-taper-pillow-top-grips/
+  /shop/flight-risk-fr555-fat-tyre-electric-bike/ /shop/ebox-v3-60r-electric-pit-bike-4500w-60v-purple-gold/
+  /shop/fatboy-the-scrambler-v2-e-bike-52v-20ah/ /shop/fatboy-the-harlem-v3-en15194-certified-electric-bike/
+- Daily quota exceeded on the next one. Request next, in this order:
+  - [ ] /shop/talaria-sting-r-mx4/
+  - [ ] /shop/stark-varg-ex-80hp/
+  - [ ] /shop/sur-ron-storm-bee-mx/
+  - [ ] /shop/super73-rx-mojave/
+  - [ ] /shop/ebox-v3-60-electric-pit-bike-3300w-60v/
+  - [ ] /shop/dragster-60-electric-pit-bike-3300w-60v/
+  - [ ] /shop/crossfire-ecr2000-kids-electric-dirt-bike/
+  - [ ] /shop/dragster-ebx-72rs-electric-pit-bike-5400w-72v/
+  - [ ] /shop/e-ride-pro-sr/
+  - [ ] /shop/ronster-rides-the-rizzler-electric-pit-bike/
+  - [ ] /shop/e-ride-pro-ss-2-0/

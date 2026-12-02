@@ -107,11 +107,14 @@ const M = [
       f('What power does the Stark Varg electric motocross bike have?', 'The Alpha is listed at 60HP (45kW) with 820Nm at the rear wheel and a 6.0 kWh structural battery.', '/shop/stark-varg-ex-80hp/', 'Compare the EX 80HP'),
       f('What suspension is on the Stark Varg dirt bike?', 'KYB 48mm closed cartridge forks with 310mm travel, at a listed weight of 118 kg.', ...DIRT),
       f('How much is the Stark Varg e bike?', BUY, ...SHIP)]],
-  ['fatboy-the-scrambler-v3-en15194-certified-ebike', 'fatboy ebike', ['fatboy ebike for sale'],
+  ['fatboy-the-scrambler-v3-en15194-certified-ebike', 'fatboy ebike', ['fatboy ebike for sale', 'fatboy electric bike', 'fatboy e bike', 'fatboy bike price'],
     'Fatboy Ebike: The Scrambler V3 EN15194 Certified', 'Fatboy Ebike Scrambler V3 EN15194 | $3,580',
     'Fatboy ebike, The Scrambler V3 listed as EN15194 certified: 25 km/h top speed and up to 25 km listed range. Order online, delivered Australia-wide.', [
       f('Which Fatboy ebike is this?', 'It is The Scrambler V3, listed as EN15194 certified, with a 25 km/h top speed and up to 25 km range. Check your state e bike rules before road use.', ...FAT),
-      f('Is this Fatboy ebike for sale with delivery?', BUY, ...SHIP)]],
+      f('Is this Fatboy ebike for sale with delivery?', BUY, ...SHIP),
+      f('Is this Fatboy electric bike the Scrambler V3?', 'Yes. This listing is The Scrambler V3, listed as EN15194 certified.', ...FAT),
+      f('What listed range does this Fatboy e bike have?', 'The listing states up to 25 km of range with a 25 km/h top speed.', ...FAT),
+      f('What is the Fatboy bike price for this model?', BUY, ...SHIP)]],
   ['fatboy-the-scrambler-v3-ultra-electric-bike-52v-20ah', 'fatboy scrambler ebike', ['fatboy ebike scrambler'],
     'Fatboy Scrambler Ebike: V3 Ultra 52V 20Ah', 'Fatboy Scrambler Ebike V3 Ultra 52V | $3,980',
     'Fatboy Scrambler ebike V3 Ultra with a 500W motor, 52V 20Ah battery and a listed 25 km/h top speed. Order online, delivered Australia-wide.', [
@@ -125,12 +128,13 @@ const M = [
     'Fatboy Bagus Ebike: V3 Ultra 52V 25Ah', 'Fatboy Bagus Ebike V3 Ultra 52V | $4,340',
     'Fatboy Bagus ebike V3 Ultra with a 500W motor, 52V 25Ah battery and a listed 25 km/h top speed. Order online with delivery Australia-wide.', [
       f('What are the specs of the Fatboy Bagus ebike?', 'A 500W motor, a 52V 25Ah battery and a listed top speed of 25 km/h. It is {price} AUD.', ...FAT)]],
-  ['flight-risk-fr555-fat-tyre-electric-bike', 'flight risk electric bike', ['flight risk e bikes', 'flight risk electric bikes'],
+  ['flight-risk-fr555-fat-tyre-electric-bike', 'flight risk electric bike', ['flight risk e bikes', 'flight risk electric bikes', 'flight risk ebike'],
     'Flight Risk Electric Bike: FR555 Fat Tyre', 'Flight Risk Electric Bike FR555 Fat Tyre | $3,999',
     'Flight Risk electric bike, the FR555 fat tyre model with a full frame design and a 2-year manufacturer warranty. Order online, delivered Australia-wide.', [
       f('How much is the FR555 Flight Risk electric bike?', BUY, ...SHIP),
       f('What warranty do Flight Risk e bikes like the FR555 carry?', '{warranty}', ...WAR),
-      f('Which Flight Risk electric bikes can I compare it with?', 'See the FR101 for ages 4 to 7, the FR666 and the FR777 in our range.', '/shop/flight-risk-fr777/', 'See the Flight Risk FR777')]],
+      f('Which Flight Risk electric bikes can I compare it with?', 'See the FR101 for ages 4 to 7, the FR666 and the FR777 in our range.', '/shop/flight-risk-fr777/', 'See the Flight Risk FR777'),
+      f('Can I order a Flight Risk ebike online?', BUY, ...SHIP)]],
   ['dragster-60-electric-pit-bike-3300w-60v', 'ebox dragster for sale', ['ebox dragster price', 'dragster ebox'],
     'Ebox Dragster for Sale: Dragster 60 Pit Bike 60V', 'Ebox Dragster for Sale: Dragster 60 | $2,400',
     'Ebox Dragster for sale: the Dragster 60 electric pit bike, 3300W 60V, 55 kg listed weight, $2,400 AUD. Order online with delivery Australia-wide.', [
@@ -216,6 +220,8 @@ const M = [
 ];
 
 const FOCUS = require('./curate-products-focus.cjs');
+const ACRONYM = /^(ktm|sx|rtr|etm|mxr|ecr|fr|sm|kke|oset|niu|cpx|tc|mt|bmx|dnm|qs|ace|ebmx)$/;
+const cap = (s) => s.split(' ').map((w) => (/\d/.test(w) || ACRONYM.test(w) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
 const norm = (k) => String(k).toLowerCase().replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
 const compact = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '');
 const intent = (raw) => (/transactional/i.test(raw) ? 'T' : /commercial/i.test(raw) ? 'C' : /navigational/i.test(raw) ? 'N' : /informational/i.test(raw) ? 'I' : '-');
@@ -266,7 +272,12 @@ for (const [slug, primary, secondary, D, label] of FOCUS) {
   for (const h of heads) { for (const t of [...tails.map((t) => t + ' Pay by crypto or PayID and save 10%.'), ...tails]) if ((h + t).length >= 110 && (h + t).length <= 158) { meta = h + t; break; } if (meta) break; }
   const listing = 'This listing is the ' + short + (facts.length ? ', with ' + facts.join(' and ') : '') + '.';
   const faqs = [f(named ? 'How much is the ' + short + '?' : D + ': how much is the ' + short + '?', BUY, '/shipping-and-delivery/', 'Shipping and delivery details'),
-    ...secondary.map((k) => f('What should I check when shopping for ' + k + '?', listing + ' Check the specifications on this page, or message us before ordering.', '/shop/', 'Browse the full shop'))];
+    ...secondary.map((k) => {
+      if (k.endsWith(' price')) return f('What is the ' + cap(k.slice(0, -6)) + ' price?', BUY, '/shipping-and-delivery/', 'Shipping and delivery details');
+      const speed = p.specs && p.specs.topSpeed;
+      if (k.endsWith(' top speed') && speed) return f('What is the ' + cap(k.slice(0, -10)) + ' top speed?', 'The listed top speed of the ' + short + ' is ' + speed + '.', '/shop/', 'Browse the full shop');
+      return f('What should I check when shopping for ' + cap(k) + '?', listing + ' Check the specifications on this page, or message us before ordering.', '/shop/', 'Browse the full shop');
+    })];
   M.push([slug, primary, secondary, h1, title, meta, faqs]);
 }
 const curated = new Set(M.map((m) => m[0]));

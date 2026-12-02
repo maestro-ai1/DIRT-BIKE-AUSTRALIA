@@ -101,3 +101,63 @@ module.exports = [
   ['heavy-duty-folding-loading-ramp', 'motorbike loading ramp', [], 'Motorbike Loading Ramp', 'Folding 340kg'],
   ['pro-taper-pillow-top-grips', 'pro taper grips', ['pro taper pillow top grips'], 'Pro Taper Grips', 'Pillow Top'],
 ];
+
+// Third batch (live Semrush AU bulk read, refreshed 2026-12-02: semrush-live-5): products that had no keyword.
+module.exports.push(
+  ['stealth-h-52-competition', 'stealth h-52', [], 'Stealth H-52', 'Competition'],
+  ['60v-53ah-high-capacity-pack', '60v ebike battery', [], '60V eBike Battery', '53Ah 3,180Wh'],
+  ['anderson-to-qs8-heavy-duty-adapter', 'anderson adapter cable', [], 'Anderson Adapter Cable', 'to QS8'],
+  ['220mm-floating-rotor-kit', '220mm rotor', ['220mm brake rotor', '220mm disc rotor'], '220mm Rotor', 'Floating Brake Kit'],
+  ['warp9-58t-extreme-sprocket', '58t sprocket', [], '58T Sprocket', 'Warp 9 Extreme'],
+  ['ace-adventure-fat-tyre-electric-bike', 'ace electric bike', ['adventure electric bike'], 'ACE Electric Bike', 'Adventure 48V 20Ah'],
+  ['ace-mini-electric-fat-bike', 'mini fat bike', [], 'Mini Fat Bike', 'ACE Mini 48V'],
+  ['the-original-stubbie-s-electric-bike', 'stubbie electric bike', [], 'Stubbie Electric Bike', 'Stubbie-S S3'],
+  ['ares-rally-endurance-road-electric-dirt-bike', 'enduro electric motorbike', [], 'Enduro Electric Motorbike', 'ARES 74V 43Ah'],
+  ['apollo-rxf-evo18-blue-e-bmx', 'electric bmx', [], 'Electric BMX', 'Apollo EVO18'],
+  ['apollo-rxf-evo-16-kids-e-bmx', 'electric bmx bike', ['kids electric bmx'], 'Electric BMX Bike', 'Apollo EVO 16'],
+  ['gobike-24-inch-electric-bike-for-teens-ages-12', '24 inch electric bike', [], '24 Inch Electric Bike', 'GoBike Teens'],
+  ['flight-risk-fr777', 'flight risk fr777', [], 'Flight Risk FR777', '52V 25Ah'],
+  ['flight-risk-fr666', 'flight risk fr666', [], 'Flight Risk FR666', '1500W'],
+  ['flight-risk-fr101-ages-4-7-yrs', 'flight risk fr101', [], 'Flight Risk FR101', 'Ages 4 to 7'],
+  ['ronster-rides-electro-co-rizzler-72v-sport', 'rizzler 72v', [], 'Rizzler 72V', 'Sport 25Ah'],
+  ['ronster-rides-electro-co-the-rizzler-60v-5000w', 'rizzler bike', ['electro and co rizzler'], 'Rizzler Bike', '60V 5000W'],
+  ['strike-shadow-72v-electric-dirt-bike', 'strike shadow 72v', [], 'Strike Shadow 72V', 'Electric Dirt Bike'],
+  ['fatboy-the-harlem-v2-e-bike-52v-20ah', 'fatboy harlem v2', [], 'Fatboy Harlem V2', '52V 20Ah'],
+  ['fatboy-the-bagus-v2-electric-bike-52v-20ah', 'fatboy bagus v2', [], 'Fatboy Bagus V2', '52V 20Ah'],
+  ['etm-rtr-lite-electric-pit-bike', 'etm rtr lite', [], 'ETM RTR Lite', 'Electric Pit Bike'],
+);
+// Extra Semrush secondaries from the same read for products that already had a primary.
+const EXTRA = {
+  'strike-shadow-48v-electric-dirt-bike': ['strike shadow', 'strike electric bike'],
+  'etm-rtr-sport-2026-electric-pit-bike': ['etm rtr sport'],
+  'talaria-dragon-enduro': ['talaria dragon price', 'talaria dragon top speed'],
+  'segway-x260-dirt-ebike': ['segway x260 price'],
+  'caofen-f80-dual-sport': ['caofen f80 price'],
+  'rawrr-mantis-72v': ['rawrr mantis price'],
+  'bonnell-805-rx-electric-dirt-bike': ['bonnell 805 price'],
+  'razor-mx650-electric-kids': ['razor dirt bike mx650'],
+  'ktm-sx-e-5-youth-electric': ['ktm sx e5 price'],
+  'oset-20-0-racing-junior': ['oset electric dirt bike'],
+  'torrot-motocross-two-junior': ['torrot electric bike'],
+  'crossfire-ecr1500-kids-electric-dirt-bike': ['crossfire ecr1500'],
+  'crossfire-ecr2000-kids-electric-dirt-bike': ['crossfire ecr2000'],
+  'crossfire-ecr-3000hpu-electric-dirt-bike': ['crossfire ecr 3000'],
+  'mxr-mxe-60v-mini-varg-electric-dirt-bike': ['mxr mini varg'],
+  'super-soco-cpx-electric-moped': ['super soco cpx price'],
+  'torp-tc1000-controller': ['torp tc1000 price'],
+  'fastace-alx13rc-inverted-fork': ['fastace alx13rc'],
+  'magura-mt7-pro-brake-set': ['magura mt7 pro'],
+  'sm-pro-platinum-16-19-wheelset': ['sm pro platinum wheels'],
+  'kke-18-21-enduro-wheel-kit': ['kke wheels surron'],
+  'baja-designs-squadron-headlight': ['baja designs squadron pro'],
+  'dunlop-geomax-dirt-tyre-set': ['dunlop geomax mx33'],
+  'maxxis-maxxcross-tyre-combo': ['maxxis maxxcross it'],
+  'fatboy-the-dna-v3-en15194-certified-electric-bike': ['fatboy bike'],
+  'fatboy-the-bagus-v3-en15194-certified-ebike': ['bagus ebike'],
+  'fatboy-the-harlem-v3-en15194-certified-electric-bike': ['harlem ebike'],
+};
+for (const [slug, add] of Object.entries(EXTRA)) {
+  const e = module.exports.find((x) => x[0] === slug);
+  if (!e) throw new Error('EXTRA slug not in focus list: ' + slug);
+  e[2] = [...e[2], ...add.filter((k) => !e[2].includes(k))];
+}
