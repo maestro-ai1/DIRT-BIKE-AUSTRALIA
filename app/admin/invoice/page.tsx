@@ -284,7 +284,7 @@ function Invoice() {
         </div>
 
         <div className="mt-8 pt-4 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed">
-          Prices include 10% GST. Delivery: Australia-wide tailgate freight from Mittagong NSW, free on orders over $1,500. Warranty and returns: see electricdirtbikeaustralia.com.au/warranty-and-service/ and /returns-policy/.
+          Prices include 10% GST. Delivery: Australia-wide tailgate freight from Mittagong NSW, free on orders over $500. Warranty and returns: see electricdirtbikeaustralia.com.au/warranty-and-service/ and /returns-policy/.
           Questions? {CONTACT.email} or {CONTACT.whatsappDisplay}. Thank you for your order.
         </div>
       </div>

@@ -1,14 +1,14 @@
 // src/config/category-sections.ts
 // Extra keyword-led H2 sections and FAQ answers per category / city page (the 2026-10-12 remap).
 // Rule: one keyword per heading, each omitted buy-intent keyword used once, in a true statement. No keyword lists.
-// Volumes are in docs/seo-remap-plan-preview-2026-10-12.html. Policy facts: free freight over $1,500, 10% off with crypto or PayID,
+// Volumes are in docs/seo-remap-plan-preview-2026-10-12.html. Policy facts: free freight over $500, 10% off with crypto or PayID,
 // dispatch from Mittagong NSW, 12-month Australian warranty. Prices are only quoted where already published on the site.
 
 export interface ExtraSection { heading: string; paragraphs: string[]; links?: { href: string; label: string }[]; }
 export interface ExtraFaq { q: string; a: string; }
 export interface ExtraBlock { sections: ExtraSection[]; faqs: ExtraFaq[]; }
 
-const SHIP = 'Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.';
+const SHIP = 'Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.';
 
 export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
   '/': {
@@ -77,7 +77,7 @@ export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
       { q: 'Is a dirt bicycle the same as an electric dirt bike?', a: `People often search for a dirt bicycle for sale when they mean a dirt bike. Our electric dirt bikes are motorised off-road bikes, not pedal bicycles. If you want a pedal-assist e-bike for the road, see our electric bikes range. ${SHIP}` },
       { q: 'Do you have a motorcycle dirt bike for sale?', a: 'Yes, all of our motorcycle-style dirt bikes are electric. Our motorcycle dirt bikes for sale include the Stark Varg and KTM SX-E in the electric motocross range, while the Sur-Ron and Talaria bikes cover trail riding. The KTM electric dirt bike Australia price is $7,990 for the SX-E 5.' },
       { q: 'Where can I find an electric dirt bike Australia for sale with delivery?', a: `Every electric dirt bike for sale on this page ships Australia-wide from Mittagong NSW. ${SHIP}` },
-      { q: 'Do you run a dirtbike sale or other discounts?', a: 'There is no clearance dirtbike sale to wait for: a standing 10% discount when you pay with crypto or PayID, and free insured freight on orders over $1,500. These apply to every electric dirt bike on this page.' },
+      { q: 'Do you run a dirtbike sale or other discounts?', a: 'There is no clearance dirtbike sale to wait for: a standing 10% discount when you pay with crypto or PayID, and free insured freight on orders over $500. These apply to every electric dirt bike on this page.' },
     ],
   },
   '/electric-dirt-bikes/cheap/': {
@@ -145,7 +145,7 @@ export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
     ],
     faqs: [
       { q: 'Is there a Sur-Ron shop near me?', a: 'We are an online Sur-Ron dealer with a workshop in Mittagong NSW, shipping Australia-wide. Pickup consultations are by arrangement: contact us before visiting.' },
-      { q: 'What is the Surron Light Bee X price in Australia?', a: 'The current Light Bee X price is shown on its product card on this page, including GST. That is the surron light bee x price Australia buyers pay, and you save 10% with crypto or PayID. Orders over $1,500 ship free.' },
+      { q: 'What is the Surron Light Bee X price in Australia?', a: 'The current Light Bee X price is shown on its product card on this page, including GST. That is the surron light bee x price Australia buyers pay, and you save 10% with crypto or PayID. Orders over $500 ship free.' },
       { q: 'Is the Sur-Ron electric bike for sale here new?', a: 'Yes. Every surron electric bike for sale on this page is new Australian stock with a 12-month warranty.' },
       { q: 'How much is a Surron ebike price compared to a Talaria?', a: 'Both brands cover a similar range. See our Sur-Ron vs Talaria guide for a side-by-side on price, power and range.' },
     ],
@@ -168,7 +168,7 @@ export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
       {
         heading: 'Buy Electric Bike Australia: Delivery and Warranty',
         paragraphs: [
-          `When you buy an electric bike in Australia from us, you get the specs and price up front, free insured freight over $1,500 and a 12-month Australian warranty with local servicing and parts.`,
+          `When you buy an electric bike in Australia from us, you get the specs and price up front, free insured freight over $500 and a 12-month Australian warranty with local servicing and parts.`,
         ],
       },
       {
@@ -182,7 +182,7 @@ export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
     faqs: [
       { q: 'What is the electric bicycle price in Australia?', a: 'Adult electric bicycles start from $2,190 for our fat-tyre range and $2,790 for the RTR eBike range. Kids and balance e-bikes start from $699, and electric motorbikes cost more. See the price on each product card.' },
       { q: 'What is the e bike price in Australia for a good commuter?', a: 'Expect roughly $2,200 to $3,500 for a quality adult e-bike. Bikes at that level come with a proper warranty, spare parts and a local workshop.' },
-      { q: 'Where can I buy an electric bike for sale in Australia?', a: `You can order online from Electric Dirt Bike Australia. We list electric bicycles for sale Australia-wide, and our e bike sales Australia customers receive free insured freight over $1,500 from Mittagong NSW.` },
+      { q: 'Where can I buy an electric bike for sale in Australia?', a: `You can order online from Electric Dirt Bike Australia. We list electric bicycles for sale Australia-wide, and our e bike sales Australia customers receive free insured freight over $500 from Mittagong NSW.` },
       { q: 'Do you have electric road bikes for sale?', a: 'Road-registered electric mopeds are the road bikes in our range, and the road-compliant Ampd Bros e-bikes are 250W pedal-assist bikes. See the electric motorbikes and mopeds pages.' },
       { q: 'Do you have an electric bike in black?', a: 'Several Ampd Bros e-bikes, including the ACE Mini and the CHUBBIE 3, are offered in matte black. Each product page lists the colour options. Prices are shown on each listing, and the 10% crypto and PayID saving applies to all electric bikes on sale here.' },
       { q: 'Do you have an ebike for sale in Australia that needs no licence?', a: 'Yes, in most states. Pedal-assist e-bikes that meet the Australian 250W and 25 km/h assist standard, like the road-compliant Ampd Bros e-bikes, need no registration and no licence outside Queensland, where riders must be 16 and hold a licence from 31 August 2026. Higher-powered bikes must be registered or used off-road.' },
@@ -455,7 +455,7 @@ export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
     ],
     faqs: [
       { q: 'What are WA ebike laws?', a: 'Western Australia follows the national standard: 250W continuous power and a 25 km/h assist limit for bicycle-class e-bikes. See our laws guide for the detail.' },
-      { q: 'Can I buy ebikes in Perth online?', a: 'Yes. We deliver e bikes to Perth from Mittagong NSW with free freight over $1,500. The electric bike for sale Perth riders ask about most is the road-compliant Ampd Bros e-bike.' },
+      { q: 'Can I buy ebikes in Perth online?', a: 'Yes. We deliver e bikes to Perth from Mittagong NSW with free freight over $500. The electric bike for sale Perth riders ask about most is the road-compliant Ampd Bros e-bike.' },
       { q: 'Do you sell an electric motorbike in Perth?', a: 'Yes. Our electric motorbikes and mopeds ship to Perth. Road models need registration and a licence.' },
     ],
   },
@@ -475,7 +475,7 @@ export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
       },
     ],
     faqs: [
-      { q: 'Is there an electric bike for sale in Brisbane with free delivery?', a: 'Yes. Free insured freight applies to orders over $1,500 AUD, including to Brisbane and the rest of QLD. Brisbane riders also ask for electric bikes in Milton: we deliver there too.' },
+      { q: 'Is there an electric bike for sale in Brisbane with free delivery?', a: 'Yes. Free insured freight applies to orders over $500 AUD, including to Brisbane and the rest of QLD. Brisbane riders also ask for electric bikes in Milton: we deliver there too.' },
       { q: 'Can I rent an e bike in Brisbane?', a: 'We sell e-bikes rather than rent them. Contact us and we will advise on the right model for your rides.' },
       { q: 'Do you sell electric motorcycles in Brisbane?', a: 'Yes. Our electric motorcycles and mopeds ship to Brisbane with a 12-month Australian warranty.' },
     ],
@@ -526,7 +526,7 @@ export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
     ],
     faqs: [
       { q: 'How much is an electric bicycle battery replacement?', a: 'Replacement cost depends on voltage and capacity. See the packs on this page for current pricing, and read our battery replacement cost guide.' },
-      { q: 'Do you sell e bike batteries and chargers together?', a: 'Yes. Packs and matched chargers are listed here, and free freight applies over $1,500.' },
+      { q: 'Do you sell e bike batteries and chargers together?', a: 'Yes. Packs and matched chargers are listed here, and free freight applies over $500.' },
       { q: 'Can I get an e bike battery charger separately?', a: 'Yes, chargers are sold separately. Choose one that matches your pack voltage and connector.' },
     ],
   },

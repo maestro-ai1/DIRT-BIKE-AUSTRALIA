@@ -1,6 +1,6 @@
 # Electric Dirt Bike Australia: full documentation
 
-> Complete Markdown reference for https://electricdirtbikeaustralia.com.au. Generated from the site's source data. Prices are in AUD including GST. Last generated 2026-11-24.
+> Complete Markdown reference for https://electricdirtbikeaustralia.com.au. Generated from the site's source data. Prices are in AUD including GST. Last generated 2026-12-02.
 
 ## Business facts
 
@@ -10,7 +10,7 @@
 - Email: sales@electricdirtbikeaustralia.com.au
 - Hours: Mon - Fri: 8:30 AM - 5:30 PM AEST | Sat: 9:00 AM - 2:00 PM
 - Currency: AUD (prices include GST)
-- Free freight: orders over $1,500 AUD; flat $200 AUD below that; minimum order $500 AUD
+- Free freight: orders over $500 AUD; flat $200 AUD below that; minimum order $250 AUD
 - Discount: 10% off when paying with crypto or PayID
 - Warranty: 12 Months Comprehensive Australian Factory Warranty
 - Catalogue: 155 products, 93 buying guides. Off-road electric dirt bikes are for private property and designated off-road parks; road use depends on model and state rules.
@@ -19,7 +19,7 @@
 
 1. Choose a product on the shop or a category page and add it to the cart.
 2. Pay by card, crypto or PayID (10% off with crypto or PayID).
-3. Orders over $1,500 AUD ship free and insured Australia-wide from Mittagong NSW.
+3. Orders over $500 AUD ship free and insured Australia-wide from Mittagong NSW.
 4. Every bike carries a 12-month Australian warranty with workshop service and parts.
 
 ## Frequently asked questions
@@ -34,7 +34,7 @@ When you choose Crypto (Bitcoin, USDT, or Ethereum) or instant PayID, a 10% disc
 
 ### How are electric dirt bikes shipped across Australia?
 
-Every bike is packaged inside a heavy-duty steel-reinforced transport crate with custom foam brackets to eliminate transit damage. We dispatch Aus-wide via specialized tailgate freight carriers directly from our Southern Highlands NSW 2575 warehouse. Delivery is 100% FREE on all bike orders over $1,500 AUD.
+Every bike is packaged inside a heavy-duty steel-reinforced transport crate with custom foam brackets to eliminate transit damage. We dispatch Aus-wide via specialized tailgate freight carriers directly from our Southern Highlands NSW 2575 warehouse. Delivery is 100% FREE on all bike orders over $500 AUD.
 
 ### What warranty is included with my purchase?
 
@@ -54,7 +54,7 @@ The Talaria Sting R MX4 reaches a top speed of approximately 85 km/h from its 60
 
 ### How much does an electric dirt bike cost in Australia?
 
-Entry-level electric dirt bikes for kids start from $3,690 AUD. Mid-range adult performance bikes like the Sur-Ron Light Bee X are $6,490 AUD and the Talaria Sting R MX4 is $7,290 AUD. High-performance motocross bikes like the Stark Varg EX 80HP are $18,990 AUD. All prices include GST and free Australia-wide delivery on orders over $1,500.
+Entry-level electric dirt bikes for kids start from $3,690 AUD. Mid-range adult performance bikes like the Sur-Ron Light Bee X are $6,490 AUD and the Talaria Sting R MX4 is $7,290 AUD. High-performance motocross bikes like the Stark Varg EX 80HP are $18,990 AUD. All prices include GST and free Australia-wide delivery on orders over $500.
 
 ### Do I need a licence to ride an electric dirt bike in Australia?
 
@@ -81,7 +81,7 @@ Yes. All prices displayed on our website are inclusive of 10% Australian Goods a
 ### Electric Dirt Bike for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/
-Summary: Electric dirt bike for sale in Australia: Sur-Ron, Talaria, Stark Varg and kids bikes. Free freight over $1,500 and a 12-month warranty.
+Summary: Electric dirt bike for sale in Australia: Sur-Ron, Talaria, Stark Varg and kids bikes. Free freight over $500 and a 12-month warranty.
 
 #### Electric Dirt Bike Australia: Why Riders Are Switching
 
@@ -91,16 +91,16 @@ Not sure where to start? Pick the rider first: adults, kids, or a cheaper first 
 
 #### Electric Dirt Bikes Australia: Shop by Rider and Budget
 
-Our electric dirt bikes Australia range runs from small youth bikes through to full-size 12kW+ adult machines from Sur-Ron, Talaria, Stark Varg and E-Ride Pro. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+Our electric dirt bikes Australia range runs from small youth bikes through to full-size 12kW+ adult machines from Sur-Ron, Talaria, Stark Varg and E-Ride Pro. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 ### Shop All Electric Bikes, Dirt Bikes & Parts
 
 URL: https://electricdirtbikeaustralia.com.au/shop/
-Summary: Buy electric dirt bike models online: Sur-Ron, Talaria, Stark Varg, kids bikes, batteries and parts. Free freight over $1,500.
+Summary: Buy electric dirt bike models online: Sur-Ron, Talaria, Stark Varg, kids bikes, batteries and parts. Free freight over $500.
 
 #### Buy Electric Dirt Bikes in Australia
 
-Use this page to buy an electric dirt bike from Sur-Ron, Talaria, Stark Varg or E-Ride Pro, plus kids bikes, pit bikes, batteries and parts. Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty. You also save 10% when you pay with crypto or PayID.
+Use this page to buy an electric dirt bike from Sur-Ron, Talaria, Stark Varg or E-Ride Pro, plus kids bikes, pit bikes, batteries and parts. Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty. You also save 10% when you pay with crypto or PayID.
 
 Filter by brand or category above, or go straight to a focused page: electric dirt bikes for sale, electric motorbikes, kids electric bikes or e bike parts.
 
@@ -113,7 +113,7 @@ Then match the battery to your ride length, check the controller and motor power
 ### Electric Dirt Bikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/
-Summary: Shop electric dirt bikes for sale in Australia: adult, off-road and trail bikes from Sur-Ron, Talaria and E-Ride Pro. Free freight over $1,500.
+Summary: Shop electric dirt bikes for sale in Australia: adult, off-road and trail bikes from Sur-Ron, Talaria and E-Ride Pro. Free freight over $500.
 
 #### How to Choose an Electric Dirt Bike
 
@@ -137,24 +137,24 @@ A lighter e dirt bike such as the Sur-Ron Light Bee X turns quickly through sing
 
 Looking for dirt motorcycles for sale? Every dirt bike we stock is electric: no fuel, no oil changes and far less noise, so you can ride closer to home. Browse the range above, or message us on WhatsApp and we will point you to the right model for your weight, skill and budget.
 
-**Is a dirt bicycle the same as an electric dirt bike?** People often search for a dirt bicycle for sale when they mean a dirt bike. Our electric dirt bikes are motorised off-road bikes, not pedal bicycles. If you want a pedal-assist e-bike for the road, see our electric bikes range. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+**Is a dirt bicycle the same as an electric dirt bike?** People often search for a dirt bicycle for sale when they mean a dirt bike. Our electric dirt bikes are motorised off-road bikes, not pedal bicycles. If you want a pedal-assist e-bike for the road, see our electric bikes range. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 **Do you have a motorcycle dirt bike for sale?** Yes, all of our motorcycle-style dirt bikes are electric. Our motorcycle dirt bikes for sale include the Stark Varg and KTM SX-E in the electric motocross range, while the Sur-Ron and Talaria bikes cover trail riding. The KTM electric dirt bike Australia price is $7,990 for the SX-E 5.
 
-**Where can I find an electric dirt bike Australia for sale with delivery?** Every electric dirt bike for sale on this page ships Australia-wide from Mittagong NSW. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+**Where can I find an electric dirt bike Australia for sale with delivery?** Every electric dirt bike for sale on this page ships Australia-wide from Mittagong NSW. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
-**Do you run a dirtbike sale or other discounts?** There is no clearance dirtbike sale to wait for: a standing 10% discount when you pay with crypto or PayID, and free insured freight on orders over $1,500. These apply to every electric dirt bike on this page.
+**Do you run a dirtbike sale or other discounts?** There is no clearance dirtbike sale to wait for: a standing 10% discount when you pay with crypto or PayID, and free insured freight on orders over $500. These apply to every electric dirt bike on this page.
 
 ### Cheap Electric Dirt Bikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/cheap/
-Summary: Cheap electric dirt bikes for sale in Australia from $899: adult, youth and mini models. Free freight over $1,500, 12-month warranty.
+Summary: Cheap electric dirt bikes for sale in Australia from $899: adult, youth and mini models. Free freight over $500, 12-month warranty.
 
 #### Cheap Electric Dirt Bike Buying Guide
 
 A cheap electric dirt bike should still come with a branded battery, a proper warranty and spare parts. The savings show up in running costs: no fuel, oil or carburettor work.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Affordable Dirt Bikes for Sale: Budget Picks
 
@@ -166,14 +166,14 @@ If you want a low cost dirt bike, our entry youth models start from $899. For ad
 
 **Are there dirt cheap dirt bikes for sale?** Our lowest-priced electric dirt bikes are youth models from $899. We do not sell very cheap unbranded bikes, because every bike here carries a 12-month Australian warranty and spare-parts support.
 
-**Where can I find low price dirt bikes in Australia?** Compare the youth and mini bikes at the top of this page, then check the adult bikes by price. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+**Where can I find low price dirt bikes in Australia?** Compare the youth and mini bikes at the top of this page, then check the adult bikes by price. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 **Do you sell cheap dirt motorbikes?** We sell entry-level electric dirt bikes rather than the cheapest petrol machines. The saving shows up in running costs: no fuel, oil or carburettor servicing.
 
 ### Electric Dirt Bikes for Kids: Youth Bikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/kids/
-Summary: Electric dirt bike for kids in Australia: youth bikes by age and size from $899. 12-month warranty and free freight over $1,500.
+Summary: Electric dirt bike for kids in Australia: youth bikes by age and size from $899. 12-month warranty and free freight over $500.
 
 #### Electric Kids Dirt Bike Buying Guide
 
@@ -202,7 +202,7 @@ A good dirt bike for kids has adjustable power modes so a parent can cap the spe
 ### Surron for Sale in Australia: Sur-Ron Electric Bike Prices
 
 URL: https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/sur-ron/
-Summary: Surron for sale in Australia: Light Bee X, Ultra Bee and more with Sur-Ron electric bike prices, free freight over $1,500 and warranty.
+Summary: Surron for sale in Australia: Light Bee X, Ultra Bee and more with Sur-Ron electric bike prices, free freight over $500 and warranty.
 
 #### Sur Ron Ebike for Sale: Which Model?
 
@@ -210,11 +210,11 @@ The Light Bee X is the lightweight all-rounder, while the Ultra Bee adds power a
 
 Looking for Surron Australia stock? This page lists every Sur-Ron we sell, new, with an Australian warranty and delivery from Mittagong NSW.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Surrons for Sale: Light Bee X, Ultra Bee and More
 
-Looking for surrons for sale in Australia? We list the Light Bee X, the more powerful Ultra Bee and parts, with prices shown on every product card. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+Looking for surrons for sale in Australia? We list the Light Bee X, the more powerful Ultra Bee and parts, with prices shown on every product card. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 #### Sur-Ron Electric Bike Price Guide
 
@@ -222,7 +222,7 @@ The Sur-Ron electric bike price depends on battery size and power: the Light Bee
 
 **Is there a Sur-Ron shop near me?** We are an online Sur-Ron dealer with a workshop in Mittagong NSW, shipping Australia-wide. Pickup consultations are by arrangement: contact us before visiting.
 
-**What is the Surron Light Bee X price in Australia?** The current Light Bee X price is shown on its product card on this page, including GST. That is the surron light bee x price Australia buyers pay, and you save 10% with crypto or PayID. Orders over $1,500 ship free.
+**What is the Surron Light Bee X price in Australia?** The current Light Bee X price is shown on its product card on this page, including GST. That is the surron light bee x price Australia buyers pay, and you save 10% with crypto or PayID. Orders over $500 ship free.
 
 **Is the Sur-Ron electric bike for sale here new?** Yes. Every surron electric bike for sale on this page is new Australian stock with a 12-month warranty.
 
@@ -231,13 +231,13 @@ The Sur-Ron electric bike price depends on battery size and power: the Light Bee
 ### Electric Bikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-bikes/
-Summary: Electric bikes for sale in Australia: e-bikes, e-motos and mopeds with prices, free freight over $1,500 and a 12-month warranty.
+Summary: Electric bikes for sale in Australia: e-bikes, e-motos and mopeds with prices, free freight over $500 and a 12-month warranty.
 
 #### Electric Bike Australia: How to Choose
 
 Start with what you will use it for. Commuter e bikes suit streets and bike paths, fat tyre e bikes handle sand and gravel, and moto-style e bikes bring more power for private land.
 
-Compare price, range and motor power on each listing. Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Compare price, range and motor power on each listing. Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Electric Bike Price in Australia: What Each Type Costs
 
@@ -249,7 +249,7 @@ We list e bikes for sale in every major category and deliver Australia-wide from
 
 #### Buy Electric Bike Australia: Delivery and Warranty
 
-When you buy an electric bike in Australia from us, you get the specs and price up front, free insured freight over $1,500 and a 12-month Australian warranty with local servicing and parts.
+When you buy an electric bike in Australia from us, you get the specs and price up front, free insured freight over $500 and a 12-month Australian warranty with local servicing and parts.
 
 #### E Bike Battery Range and Replacement
 
@@ -259,7 +259,7 @@ An e bike battery lasts several years with sensible charging. When it is time to
 
 **What is the e bike price in Australia for a good commuter?** Expect roughly $2,200 to $3,500 for a quality adult e-bike. Bikes at that level come with a proper warranty, spare parts and a local workshop.
 
-**Where can I buy an electric bike for sale in Australia?** You can order online from Electric Dirt Bike Australia. We list electric bicycles for sale Australia-wide, and our e bike sales Australia customers receive free insured freight over $1,500 from Mittagong NSW.
+**Where can I buy an electric bike for sale in Australia?** You can order online from Electric Dirt Bike Australia. We list electric bicycles for sale Australia-wide, and our e bike sales Australia customers receive free insured freight over $500 from Mittagong NSW.
 
 **Do you have electric road bikes for sale?** Road-registered electric mopeds are the road bikes in our range, and the road-compliant Ampd Bros e-bikes are 250W pedal-assist bikes. See the electric motorbikes and mopeds pages.
 
@@ -270,13 +270,13 @@ An e bike battery lasts several years with sensible charging. When it is time to
 ### Cheap Electric Bikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-bikes/cheap/
-Summary: Cheap electric bikes for sale in Australia: low cost e-bikes and kids bikes with free freight over $1,500 and a 12-month warranty.
+Summary: Cheap electric bikes for sale in Australia: low cost e-bikes and kids bikes with free freight over $500 and a 12-month warranty.
 
 #### Cheap Electric Bikes: What to Check Before You Buy
 
 A low price is only a good deal if the bike has a branded battery, a proper warranty and spare parts. Compare motor power, battery capacity and warranty, not just the sticker price.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Low Cost Electric Bike Buying Guide
 
@@ -295,13 +295,13 @@ The cheapest electric bike Australia buyers can get from us is the kids electric
 ### Electric Motorbikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motor-bikes/
-Summary: Electric motorbikes for sale in Australia: road-legal mopeds, off-road bikes and kids models. Free freight over $1,500 from NSW.
+Summary: Electric motorbikes for sale in Australia: road-legal mopeds, off-road bikes and kids models. Free freight over $500 from NSW.
 
 #### How to Choose an Electric Motorbike
 
 The first question is where you will ride: on the road, which needs registration and a licence, or on private land and trails, which does not. Our range is grouped to match.
 
-Compare power, range and charging time on each product page. Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Compare power, range and charging time on each product page. Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Electric Motorbike Australia: Road-Legal and Off-Road Ranges
 
@@ -317,7 +317,7 @@ Power is quoted in kW. Under 2kW suits kids and beginners, 3kW to 6kW suits teen
 
 #### Buy Electric Motorbike Online With Free Freight
 
-Buy an electric motorbike online from a local Australian dealer. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+Buy an electric motorbike online from a local Australian dealer. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 **Do you have an electric motorbike for sale for adults?** Yes. The adult range covers road-legal mopeds, commuter bikes and full-size off-road electric motorbikes. Filter by use: road, trail or track.
 
@@ -328,13 +328,13 @@ Buy an electric motorbike online from a local Australian dealer. Orders over $1,
 ### Electric Motorcycles for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motorcycles/
-Summary: Electric motorcycle for sale in Australia: road-legal and off-road models with free freight over $1,500 and a 12-month warranty.
+Summary: Electric motorcycle for sale in Australia: road-legal and off-road models with free freight over $500 and a 12-month warranty.
 
 #### How to Choose an Electric Motorcycle
 
 The decision starts with the road: a registered electric motorcycle needs a licence and registration, while an off-road model is for private land and trails only. Pick the group that matches how you will ride.
 
-Then compare range, charge time and warranty. Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Then compare range, charge time and warranty. Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Electric Motorcycle Australia: Models by Licence Type
 
@@ -348,7 +348,7 @@ A commuter e motorcycle gives you fast city riding with very low running costs. 
 
 Adult riders should compare power, battery capacity and weight. Heavier electric motorcycles carry bigger batteries and ride further, while lighter ones are easier to handle on tight trails.
 
-**Where can I buy electric motorcycles for sale in Australia?** You can buy electric motorcycles online from Electric Dirt Bike Australia. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+**Where can I buy electric motorcycles for sale in Australia?** You can buy electric motorcycles online from Electric Dirt Bike Australia. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 **What is the electric motorcycle Australia price range?** Road-legal electric mopeds start from $5,490, and performance motorcycles cost more. See each product card for the exact price.
 
@@ -357,13 +357,13 @@ Adult riders should compare power, battery capacity and weight. Heavier electric
 ### Electric Moped Australia: Mopeds & Commuter E-Bikes for Sale
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motor-bikes/commuter-mopeds/
-Summary: Electric moped Australia: road-legal LAMS mopeds with moped prices, free freight over $1,500 and a 12-month warranty.
+Summary: Electric moped Australia: road-legal LAMS mopeds with moped prices, free freight over $500 and a 12-month warranty.
 
 #### Electric Moped Australia: Prices and Models
 
 Road-registered electric mopeds suit riders who want more speed than a pedal-assist e-bike for city and suburban commuting. Many models are LAMS approved, so learner and restricted licence holders can ride them.
 
-Compare range, charging time and licence class on each product page. Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Compare range, charging time and licence class on each product page. Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Electric Moped Bike for City Riding
 
@@ -382,7 +382,7 @@ The best electric moped in Australia for you depends on licence and range. Check
 ### Kids Electric Bikes & Motorbikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motor-bikes/kids/
-Summary: Kids electric bike and motorbike range for ages 3 to 16: childs electric motorcycles with safety limits. Free freight over $1,500.
+Summary: Kids electric bike and motorbike range for ages 3 to 16: childs electric motorcycles with safety limits. Free freight over $500.
 
 #### Kids Electric Bike Buying Guide
 
@@ -411,13 +411,13 @@ Use seat height first: your child should reach the ground with the balls of both
 ### Electric Bike Batteries Australia: Lithium Packs & Chargers
 
 URL: https://electricdirtbikeaustralia.com.au/electric-bike-batteries/
-Summary: Electric bike batteries in Australia: 60V to 84V lithium packs and chargers for e bikes and dirt bikes. Free freight over $1,500.
+Summary: Electric bike batteries in Australia: 60V to 84V lithium packs and chargers for e bikes and dirt bikes. Free freight over $500.
 
 #### Ebike Batteries Australia: Replacement and Upgrade Packs
 
 A replacement or upgrade battery must match your controller's voltage, the connector and the bike's mounting. Check these three before you order, or message us with your model.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### E Bike Battery Guide: Voltage, Amp Hours and Range
 
@@ -433,20 +433,20 @@ Batteries for electric bicycles are not interchangeable. Voltage, connector, for
 
 **How much is an electric bicycle battery replacement?** Replacement cost depends on voltage and capacity. See the packs on this page for current pricing, and read our battery replacement cost guide.
 
-**Do you sell e bike batteries and chargers together?** Yes. Packs and matched chargers are listed here, and free freight applies over $1,500.
+**Do you sell e bike batteries and chargers together?** Yes. Packs and matched chargers are listed here, and free freight applies over $500.
 
 **Can I get an e bike battery charger separately?** Yes, chargers are sold separately. Choose one that matches your pack voltage and connector.
 
 ### E Bike Parts Australia: Chargers, 72V Batteries & Accessories
 
 URL: https://electricdirtbikeaustralia.com.au/accessories/
-Summary: E bike parts in Australia: chargers, 72V batteries, controllers and accessories for electric dirt bikes. Free freight over $1,500.
+Summary: E bike parts in Australia: chargers, 72V batteries, controllers and accessories for electric dirt bikes. Free freight over $500.
 
 #### E Bike Parts Australia: Batteries, Chargers and Upgrades
 
 Find lithium battery packs, chargers, controllers, brake parts and tyres for the bikes we sell. Part fit depends on voltage, connector and controller, so check the product page or message us with your bike model.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Charger for E Bike: Fast and Standard Chargers
 
@@ -463,13 +463,13 @@ We stock electric bike parts for Australian riders: controllers, brake pads and 
 ### Electric Fat Bikes & Beach Cruisers for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-fat-tyre-bikes/
-Summary: Electric fat bikes for sale in Australia: fat tyre e-bikes and beach cruisers with free freight over $1,500 and 12-month warranty.
+Summary: Electric fat bikes for sale in Australia: fat tyre e-bikes and beach cruisers with free freight over $500 and 12-month warranty.
 
 #### Beach Cruiser for Sale: Fat Bike Buying Guide
 
 Fat-tyre e-bikes and beach cruisers suit sand, gravel and relaxed city riding. Compare battery size, motor power and weight on each listing.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Fat Tyre Electric Bike: Sand, Beach and Trail
 
@@ -492,13 +492,13 @@ Cruiser electric bike prices in Australia start at the entry fat-tyre models and
 ### Mini Electric Bikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-mini-bikes/
-Summary: Mini electric bikes for sale in Australia: mini e-bikes and fat-tyre minis for kids and teens. Free freight over $1,500.
+Summary: Mini electric bikes for sale in Australia: mini e-bikes and fat-tyre minis for kids and teens. Free freight over $500.
 
 #### Choosing an Electric Mini Bike
 
 Mini bikes suit teens and smaller adults on private land. Look at wheel size, top speed, weight limit and whether the power can be limited for younger riders.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Electric Mini Bike Range for Teens
 
@@ -517,7 +517,7 @@ For any mini e bike or mini ebike, check the wheel size, top speed and weight li
 ### Electric Motocross Bikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motocross-bikes/
-Summary: Electric motocross bikes for sale in Australia: Stark Varg, Sur-Ron and KTM SX-E. Free freight over $1,500, 12-month warranty.
+Summary: Electric motocross bikes for sale in Australia: Stark Varg, Sur-Ron and KTM SX-E. Free freight over $500, 12-month warranty.
 
 #### Electric MX Bike: How to Choose
 
@@ -540,7 +540,7 @@ For junior riders, an e motocross bike like the KTM SX-E 5 or the E-Ride Pro Min
 ### Electric Pit Bikes for Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-pit-bikes/
-Summary: Electric pit bike for sale in Australia: fast electric pit bikes and e pit bikes with free freight over $1,500 and warranty.
+Summary: Electric pit bike for sale in Australia: fast electric pit bikes and e pit bikes with free freight over $500 and warranty.
 
 #### Choosing an E Pit Bike
 
@@ -548,7 +548,7 @@ An electric pit bike suits paddocks, tracks and tight trails, with instant torqu
 
 Shopping for pit bikes? Every pit bike on this page is new and electric, from lightweight starters to the quickest 72V models, and each listing shows battery, weight and warranty.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Fast Electric Pit Bike Range
 
@@ -565,7 +565,7 @@ Pit bikes in Australia are traditionally petrol, but electric pit bikes remove t
 ### Electric Balance Bikes for Kids: For Sale in Australia
 
 URL: https://electricdirtbikeaustralia.com.au/electric-balance-bikes/
-Summary: Electric balance bike for sale in Australia: kids e-balance bikes from $699 with free freight over $1,500 and warranty.
+Summary: Electric balance bike for sale in Australia: kids e-balance bikes from $699 with free freight over $500 and warranty.
 
 #### Electric Balance Bike for Sale: What to Look For
 
@@ -573,7 +573,7 @@ A balance bike teaches young riders balance and steering before they move on. Lo
 
 The Flight Risk electric bike range is listed here too. The FR101 is made for ages 4 to 7 and is $1,399, and the other Flight Risk models step up in size and price, so read each product page for the battery, motor and warranty.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Which Balance Bike Size Fits Your Child?
 
@@ -582,17 +582,17 @@ An electric balance bike in Australia suits young riders and helps kids build ba
 ### E Bikes for Sale in Sydney: Electric Bikes with NSW Delivery
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motor-bikes/sydney/
-Summary: E bikes for sale in Sydney: electric bikes, e-motos and mopeds delivered from Mittagong NSW. Free freight over $1,500.
+Summary: E bikes for sale in Sydney: electric bikes, e-motos and mopeds delivered from Mittagong NSW. Free freight over $500.
 
 #### Electric Bikes Sydney: Delivery and Pickup
 
-We are based in Mittagong in the NSW Southern Highlands, so Sydney orders ship fast. Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+We are based in Mittagong in the NSW Southern Highlands, so Sydney orders ship fast. Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 If you would like to see a bike before you buy, contact us to arrange a workshop consultation.
 
 #### Electric Bike for Sale Sydney: Delivery From Mittagong
 
-Looking for an electric bike for sale in Sydney? We dispatch from Mittagong, about 90 minutes south-west of the city, so Sydney delivery is quick. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+Looking for an electric bike for sale in Sydney? We dispatch from Mittagong, about 90 minutes south-west of the city, so Sydney delivery is quick. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 #### Ebike Sydney: Which Type Suits Your Commute?
 
@@ -607,7 +607,7 @@ For an ebike in Sydney, a road-compliant Ampd Bros e-bike suits most commutes: 2
 ### Electric Bikes for Sale in Melbourne: Delivery to VIC
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motor-bikes/melbourne/
-Summary: Electric bikes for sale in Melbourne: e bikes, mopeds and e-motos with VIC delivery. Free freight over $1,500, 12-month warranty.
+Summary: Electric bikes for sale in Melbourne: e bikes, mopeds and e-motos with VIC delivery. Free freight over $500, 12-month warranty.
 
 #### Electric Moped Melbourne: Licence and Registration
 
@@ -621,7 +621,7 @@ An ebike in Melbourne covers commuter rides on bike paths and weekend trips to t
 
 #### Electric Bicycle Melbourne: Prices and Delivery
 
-We deliver electric bicycles to Melbourne and all of Victoria from Mittagong NSW, and prices include GST. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+We deliver electric bicycles to Melbourne and all of Victoria from Mittagong NSW, and prices include GST. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 #### E Bikes for Sale Melbourne: In-Stock Range
 
@@ -638,13 +638,13 @@ The e bikes for sale in Melbourne on this page are our in-stock range, with pric
 ### Electric Bikes for Sale in Perth: Delivery to WA
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motor-bikes/perth/
-Summary: Electric bikes for sale in Perth: e bikes, mopeds and e-motos delivered to WA. Free freight over $1,500 and 12-month warranty.
+Summary: Electric bikes for sale in Perth: e bikes, mopeds and e-motos delivered to WA. Free freight over $500 and 12-month warranty.
 
 #### Delivery to Perth and Western Australia
 
 We ship from Mittagong NSW to Perth and all of Western Australia by insured freight, with updates through to delivery. Message us on WhatsApp for an estimate to your suburb.
 
-Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 #### Electric Bicycle Perth WA: Road-Legal Options
 
@@ -652,34 +652,34 @@ Searching for an electric bicycle in Perth WA? The road-compliant Ampd Bros e-bi
 
 #### E Bikes for Sale Perth: Popular Models
 
-Our e bikes for sale in Perth include road-legal commuters, electric mopeds and electric dirt bikes, all delivered to WA. Every e bike Perth riders order ships with the same warranty. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+Our e bikes for sale in Perth include road-legal commuters, electric mopeds and electric dirt bikes, all delivered to WA. Every e bike Perth riders order ships with the same warranty. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 **What are WA ebike laws?** Western Australia follows the national standard: 250W continuous power and a 25 km/h assist limit for bicycle-class e-bikes. See our laws guide for the detail.
 
-**Can I buy ebikes in Perth online?** Yes. We deliver e bikes to Perth from Mittagong NSW with free freight over $1,500. The electric bike for sale Perth riders ask about most is the road-compliant Ampd Bros e-bike.
+**Can I buy ebikes in Perth online?** Yes. We deliver e bikes to Perth from Mittagong NSW with free freight over $500. The electric bike for sale Perth riders ask about most is the road-compliant Ampd Bros e-bike.
 
 **Do you sell an electric motorbike in Perth?** Yes. Our electric motorbikes and mopeds ship to Perth. Road models need registration and a licence.
 
 ### Electric Bikes for Sale in Brisbane: Delivery to QLD
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motor-bikes/brisbane/
-Summary: Electric bikes for sale in Brisbane: e bikes and e-motos with QLD delivery. Free freight over $1,500 and a 12-month warranty.
+Summary: Electric bikes for sale in Brisbane: e bikes and e-motos with QLD delivery. Free freight over $500 and a 12-month warranty.
 
 #### Electric Bikes Brisbane: Delivery to QLD
 
-We deliver to Brisbane and across Queensland from Mittagong NSW. Orders over $1,500 ship free from Mittagong NSW, with a 12-month Australian warranty.
+We deliver to Brisbane and across Queensland from Mittagong NSW. Orders over $500 ship free from Mittagong NSW, with a 12-month Australian warranty.
 
 Check Queensland rules for licence and registration before you ride a higher-powered bike on the road.
 
 #### E Bikes for Sale Brisbane: Range and Delivery
 
-Our e bikes for sale in Brisbane include road-legal commuters, electric mopeds and kids bikes, delivered across Queensland. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+Our e bikes for sale in Brisbane include road-legal commuters, electric mopeds and kids bikes, delivered across Queensland. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 #### Electric Motorbike Brisbane: Licence and Rego Basics
 
 An electric motorbike in Brisbane is treated like a petrol motorbike on the road: it needs registration and a licence. Off-road electric bikes are for private land only. Pedal-assist e-bikes under 250W need no registration, but Queensland riders must be 16 and hold a licence (at least a Learner) from 31 August 2026.
 
-**Is there an electric bike for sale in Brisbane with free delivery?** Yes. Free insured freight applies to orders over $1,500 AUD, including to Brisbane and the rest of QLD. Brisbane riders also ask for electric bikes in Milton: we deliver there too.
+**Is there an electric bike for sale in Brisbane with free delivery?** Yes. Free insured freight applies to orders over $500 AUD, including to Brisbane and the rest of QLD. Brisbane riders also ask for electric bikes in Milton: we deliver there too.
 
 **Can I rent an e bike in Brisbane?** We sell e-bikes rather than rent them. Contact us and we will advise on the right model for your rides.
 
@@ -688,7 +688,7 @@ An electric motorbike in Brisbane is treated like a petrol motorbike on the road
 ### Electric Bicycle Gold Coast: E Bikes for Sale with QLD Delivery
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motor-bikes/gold-coast/
-Summary: Electric bicycle Gold Coast: e bikes, mopeds and e-motos delivered to QLD. Free freight over $1,500 and a 12-month warranty.
+Summary: Electric bicycle Gold Coast: e bikes, mopeds and e-motos delivered to QLD. Free freight over $500 and a 12-month warranty.
 
 #### Electric Bike Gold Coast: Commuter and Beach Riding
 
@@ -697,7 +697,7 @@ An electric bike on the Gold Coast suits beachfront paths, canal tracks and dail
 ### Electric Bikes Townsville: E Bikes for Sale with QLD Delivery
 
 URL: https://electricdirtbikeaustralia.com.au/electric-motor-bikes/townsville/
-Summary: Electric bikes Townsville: e bikes, mopeds and e-motos delivered to North QLD. Free freight over $1,500, 12-month warranty.
+Summary: Electric bikes Townsville: e bikes, mopeds and e-motos delivered to North QLD. Free freight over $500, 12-month warranty.
 
 #### E Bikes Townsville: Built for Heat and Distance
 
@@ -772,7 +772,7 @@ The best e bikes Australia has to offer balance price, range and warranty. In ou
 
 The best ebike Australia commuters can buy has a 50km+ real-world range, a reliable battery and mudguards. Check the range and charging time on each product page against your commute.
 
-**Where to buy electric bike models in Australia?** Buy from an Australian dealer with a local workshop, parts and a warranty. Orders over $1,500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
+**Where to buy electric bike models in Australia?** Buy from an Australian dealer with a local workshop, parts and a warranty. Orders over $500 ship free and insured from Mittagong NSW, every bike has a 12-month Australian warranty, and you save 10% when you pay with crypto or PayID.
 
 **What are the coolest e bikes in Australia?** Super73 electric motos and our fat-tyre cruisers are the most popular style picks. For performance, the electric dirt bikes lead.
 
@@ -983,7 +983,7 @@ Stark Varg review for Australia: compare the EX 80HP and Alpha 60HP by power, to
 
 Covers: Stark Varg EX 80HP and Alpha 60HP at a glance; EX 80HP: the competition flagship; Alpha 60HP: the club rider's pick; Starkvarg, strak varg and other spellings; Price in AUD: what you pay; Mini Varg: the kids bikes; Is there a street legal Stark Varg?; Charging, safety and gear; Where to go next.
 
-**How much does the EX 80HP cost in Australia?** The EX 80HP is $18,990 and the Alpha 60HP is $16,990. Orders over $1,500 ship free and paying with crypto or PayID takes 10% off. Prices and specifications are on the product pages and may change, so check before you order.
+**How much does the EX 80HP cost in Australia?** The EX 80HP is $18,990 and the Alpha 60HP is $16,990. Orders over $500 ship free and paying with crypto or PayID takes 10% off. Prices and specifications are on the product pages and may change, so check before you order.
 
 **What is the difference between the EX 80HP and the Alpha 60HP?** The EX makes 80 hp and 938 Nm, while the Alpha makes 60 hp and 820 Nm. Both list a 6.0 kWh battery, KYB suspension with 310 mm of travel and a 118 kg weight. The Alpha adds Brembo brakes on the listing and costs $2,000 less.
 
@@ -1042,7 +1042,7 @@ Covers: Surron Light Bee X vs Ultra Bee vs Storm Bee at a glance; Surron LBX: th
 
 **Which Sur-Ron should I buy first?** For most riders the Light Bee X at $6,490 is the best first Sur-Ron. It weighs 50 kg, makes 6 kW and quotes up to 100 km in eco mode. Move up to the Ultra Bee at $10,990 only when you want more power, range and suspension.
 
-**What is the cheapest Surron in Australia?** In our range the Light Bee X at $6,490 is the lowest-priced Sur-Ron. We sell new bikes with an Australian warranty, so we do not list used bikes. Orders over $1,500 ship free, and paying with crypto or PayID takes 10% off.
+**What is the cheapest Surron in Australia?** In our range the Light Bee X at $6,490 is the lowest-priced Sur-Ron. We sell new bikes with an Australian warranty, so we do not list used bikes. Orders over $500 ship free, and paying with crypto or PayID takes 10% off.
 
 **How far does a Sur-Ron go on one charge?** Quoted ranges are up to 100 km for the Light Bee X in eco mode, up to 140 km for the Ultra Bee in eco mode and up to 120 km for the Storm Bee Enduro. Real distance depends on terrain, rider weight and throttle use, so plan for roughly two thirds of the quoted figure on hard rides and always keep some battery in reserve.
 
@@ -1059,7 +1059,7 @@ Dirt bikes for sale in Australia, all electric and new: a price ladder from $1,8
 
 Covers: Dirt bikes for sale in Australia: the price ladder; The $1,850 starter: DHZ 2200E; Kids dirt bike options; Mid-range pit bike: Ebox V3 72RS; Mini bike dirt bike or full-size: which to choose?; Adult dirt bikes: Light Bee X and Sting R MX4; Competition: Alpha 60HP; Stunt bike dirt bike riding: what to know; Dirt bike for sale checklist: before you buy; Charging, safety and legal notes.
 
-**What is the cheapest new electric dirt bike you sell?** The lowest-priced bike in this guide is the DHZ 2200E at $1,850. It has a 2,200 W motor, a 65 km/h top speed and a 55 kg weight. We sell new bikes only, with an Australian warranty and free freight on orders over $1,500, so you know exactly what you are getting and who to contact if you need help after the sale.
+**What is the cheapest new electric dirt bike you sell?** The lowest-priced bike in this guide is the DHZ 2200E at $1,850. It has a 2,200 W motor, a 65 km/h top speed and a 55 kg weight. We sell new bikes only, with an Australian warranty and free freight on orders over $500, so you know exactly what you are getting and who to contact if you need help after the sale.
 
 **Which dirt bike is best for a teenager?** Teenagers usually do well on a light pit bike or a smaller trail bike. The DHZ 2200E and the Ebox V3 72RS are the easiest to handle at 55 kg and 65 kg. Choose by rider size, start in gentle settings and wear full protective gear.
 
@@ -1067,7 +1067,7 @@ Covers: Dirt bikes for sale in Australia: the price ladder; The $1,850 starter: 
 
 **How far does an electric dirt bike go on one charge?** It depends on battery size, terrain and rider weight. The Sur-Ron Light Bee X lists up to 100 km in eco mode and the Talaria Sting R MX4 lists up to 110 km. Plan for less on hills and soft ground and keep some battery in reserve.
 
-**Can I pay with crypto or PayID?** Yes. Paying with crypto or PayID takes 10% off at checkout, and orders over $1,500 ship free from Mittagong NSW. See the [contact page](/contact/) if you need help choosing a bike before you order, and tell us the rider's height, weight and experience so we can point you to the right size.
+**Can I pay with crypto or PayID?** Yes. Paying with crypto or PayID takes 10% off at checkout, and orders over $500 ship free from Mittagong NSW. See the [contact page](/contact/) if you need help choosing a bike before you order, and tell us the rider's height, weight and experience so we can point you to the right size.
 
 ### Eride Pro Australia: SS 2.0, SR, SE 17/17 and Mini Compared by Power and Price
 
@@ -1080,7 +1080,7 @@ Covers: Eride Pro range at a glance; E-Ride Pro SS 2.0: the 12 kW hyper-trail bi
 
 **Which E-Ride Pro model is the fastest?** The SR is the quickest on the listing, with 15 kW of peak power and a 100+ km/h top speed. The SS 2.0 follows with 12 kW and 95 km/h. Both are powerful bikes, so start in a gentle mode and wear full protective gear.
 
-**How much does an E-Ride Pro cost in Australia?** Prices run from $4,990 for the Mini to $9,990 for the SR, with the SE 17/17 at $5,990 and the SS 2.0 at $8,690. Orders over $1,500 ship free from Mittagong NSW, and paying with crypto or PayID takes 10% off.
+**How much does an E-Ride Pro cost in Australia?** Prices run from $4,990 for the Mini to $9,990 for the SR, with the SE 17/17 at $5,990 and the SS 2.0 at $8,690. Orders over $500 ship free from Mittagong NSW, and paying with crypto or PayID takes 10% off.
 
 **How far does an E-Ride Pro go on one charge?** The SR lists up to 120 km, the SS 2.0 up to 105 km and the Mini up to 48 km. Real distance depends on terrain, rider weight and throttle use, so plan for roughly two thirds of the quoted figure on hard rides.
 
@@ -1143,7 +1143,7 @@ Covers: Mini motorbike or electric balance bike for a three-year-old?; EDBA Moto
 
 **Can I use mini ebikes indoors or on the footpath?** No. Mini ebikes are for private property and designated off-road areas, not for footpaths, shared paths or roads. Ride in an enclosed yard or paddock with a soft, flat surface, check any rules that apply where you live and keep every session supervised by an adult standing close enough to reach the child.
 
-**How much does an electric bike for a toddler cost?** In our range the options start at $699 for the Apollo Sedna balance bike and $1,290 for the EDBA Moto 50, which is the one with a remote kill switch. Paying with crypto or PayID takes 10% off, and orders over $1,500 ship free. Check the product pages for current prices and the ACCC's [e-micromobility safety page](https://www.productsafety.gov.au/business/e-bikes-e-scooters-and-other-e-micromobilit
+**How much does an electric bike for a toddler cost?** In our range the options start at $699 for the Apollo Sedna balance bike and $1,290 for the EDBA Moto 50, which is the one with a remote kill switch. Paying with crypto or PayID takes 10% off, and orders over $500 ship free. Check the product pages for current prices and the ACCC's [e-micromobility safety page](https://www.productsafety.gov.au/business/e-bikes-e-scooters-and-other-e-micromobility-
 
 ### E Bikes for 10 Year Olds: Choosing the Right Size, Speed and Battery
 
@@ -1181,7 +1181,7 @@ Covers: What makes an electric scrambler bike different?; Super73-RX Mojave: the
 
 **Can I ride an electric scrambler bike on the road?** It depends on the bike's setup and your state's rules. High-power off-road modes are for private property and designated off-road areas only. Check with your state authority, and read the product page for the legal notes.
 
-**How much does an electric cruiser bike cost?** In our range, cruisers start at $2,190 for the Riptide 3 and scramblers start at $4,990 for the Super73-S2 Adventure. Paying with crypto or PayID takes 10% off at checkout, and orders over $1,500 ship free, so most of these bikes qualify for free freight.
+**How much does an electric cruiser bike cost?** In our range, cruisers start at $2,190 for the Riptide 3 and scramblers start at $4,990 for the Super73-S2 Adventure. Paying with crypto or PayID takes 10% off at checkout, and orders over $500 ship free, so most of these bikes qualify for free freight.
 
 ### Electric Trail Bike Australia: Light, Quiet Trail Riders Compared
 
@@ -1234,7 +1234,7 @@ Covers: What high performance means for an e-bike; ACE PRO: a high performance e
 
 **Are high performance e-bikes legal on the road?** Road rules depend on the bike's setup and your state. High-power off-road models are for private property and designated off-road areas only. The road-compliant Ampd e-bikes have different limits, so read each product page and check your state authority before riding on public roads.
 
-**How much does a high performance cost in Australia?** In our range, prices start at $3,990 for the ACE PRO and rise to $8,690 for the E-Ride Pro-SS 2.0. Paying with crypto or PayID takes 10% off at checkout, and orders over $1,500 ship free.
+**How much does a high performance cost in Australia?** In our range, prices start at $3,990 for the ACE PRO and rise to $8,690 for the E-Ride Pro-SS 2.0. Paying with crypto or PayID takes 10% off at checkout, and orders over $500 ship free.
 
 **Do powerful e-bikes need more maintenance?** A little more attention to brakes and tyres, because speed and weight wear them faster. Check brake pads, rotors, tyre pressure and bolts regularly, keep the battery cool and charge it on a hard, dry surface. See our [servicing cost guide](/warranty-and-service/) for typical jobs.
 
@@ -1276,7 +1276,7 @@ Covers: Which battery for motorbike riders: traction pack or 12V?; Sur-Ron genui
 
 **Can I upgrade a Sur-Ron to the 72V pack?** The 72V 42Ah pack is listed for the Light Bee X and Talaria, but an upgrade changes system voltage and should be matched to the controller and parts. Read the product page, our upgrade guide and contact us before you order.
 
-**Do you ship batteries Australia-wide?** Yes. Packs ship from Mittagong NSW with delivery from 1 to 3 business days around Sydney up to 5 to 8 business days for remote areas, and paying with crypto or PayID takes 10% off. Orders over $1,500 ship free.
+**Do you ship batteries Australia-wide?** Yes. Packs ship from Mittagong NSW with delivery from 1 to 3 business days around Sydney up to 5 to 8 business days for remote areas, and paying with crypto or PayID takes 10% off. Orders over $500 ship free.
 
 ### Electric Pitbike Australia: Compare Four Models by Power, Range and Price
 
@@ -1295,7 +1295,7 @@ Covers: Why choose an electric pit bike?; Electric pitbike Australia models comp
 
 **How far does an electric pit bike go on one charge?** It depends on battery size, terrain and how you ride. Compare watt hours: the Rizzler's 60V 26Ah pack is 1,560 Wh and the ETM's 72V 25Ah pack is 1,800 Wh. Hard riding and hills cut the distance, so plan for less than any quoted figure.
 
-**Where can I buy pit bikes for sale in Australia?** You can buy online from Electric Dirt Bike Australia and we ship across Australia from Mittagong NSW. Orders over $1,500 ship free and the [electric pit bikes page](/electric-pit-bikes/) lists the full range. Contact us if you want help choosing a size.
+**Where can I buy pit bikes for sale in Australia?** You can buy online from Electric Dirt Bike Australia and we ship across Australia from Mittagong NSW. Orders over $500 ship free and the [electric pit bikes page](/electric-pit-bikes/) lists the full range. Contact us if you want help choosing a size.
 
 ### Electric Enduro Dirt Bike Australia: Five Full-Size Models Compared
 
@@ -1314,7 +1314,7 @@ Covers: What makes an electric enduro motorcycle different?; Electric enduro bik
 
 **Which electric enduro bike has the longest range?** On quoted figures, the Talaria Dragon leads at up to 150 km, with the Sur-Ron Storm Bee Enduro and the Caofen F80 both up to 120 km. The Arctic Leopard does not list a range, so ask us if distance is critical for your riding.
 
-**Where can I find an enduro dirt bike for sale in Australia?** You can order from Electric Dirt Bike Australia online and we ship across the country from Mittagong NSW. Orders over $1,500 ship free. Browse the [electric dirt bikes category](/electric-dirt-bikes/) or [contact us](/contact/) for help choosing.
+**Where can I find an enduro dirt bike for sale in Australia?** You can order from Electric Dirt Bike Australia online and we ship across the country from Mittagong NSW. Orders over $500 ship free. Browse the [electric dirt bikes category](/electric-dirt-bikes/) or [contact us](/contact/) for help choosing.
 
 ### 250cc Dirt Bikes vs Electric: Which Electric Dirt Bike Matches 250cc Power?
 
@@ -1382,7 +1382,7 @@ A buying guide to e bikes Victoria riders can order online: cruisers, fat tyre t
 
 Covers: Which e bike Victoria shoppers should choose first; Cruiser e-bikes for Melbourne's paths and bay trails; Fat tyre trail bikes for gravel, sand and rough tracks; Road-compliant or off-road: how the choice works; A children's e-bike for off-road family riding; Australian electric bike brand, warranty and delivery; Prices, deals and how to order; Comparing an e bike price in Australia before you order.
 
-**Are there electric bikes on sale in Victoria right now?** Our product pages show the current price and, where a reduction applies, the earlier price. For example the ACE Adventure is $3,290, down from $3,490. Crypto and PayID payments take a further 10% off, and freight is free on orders over $1,500. Browse the [electric bikes](/electric-bikes/) page for the latest list.
+**Are there electric bikes on sale in Victoria right now?** Our product pages show the current price and, where a reduction applies, the earlier price. For example the ACE Adventure is $3,290, down from $3,490. Crypto and PayID payments take a further 10% off, and freight is free on orders over $500. Browse the [electric bikes](/electric-bikes/) page for the latest list.
 
 **What is a typical e bike price in Australia?** For our adult e-bikes the range runs from $2,190 for the Riptide 3 up to $4,990 for the dual-motor ACE-X Demon. Price depends on battery size, motor, suspension and brakes. Read our [e-bike cost guide](/blog/cheapest-electric-dirt-bike-australia-price-ladder/) to see what drives it.
 
@@ -1462,7 +1462,7 @@ Covers: The motorcycle dirt bike budget ladder; A pre-purchase checklist for any
 
 **Is a dirt bicycle the same as an electric dirt bike?** No. A dirt bicycle usually means a pedal bike built for jumps and trails, while an electric dirt bike has a motor and no pedals. If you want a pedal-assist bike, see our [electric bikes](/electric-bikes/) category. If you want a motorcycle-style bike, stay with the dirt bike range above.
 
-**Are there electric dirt bikes under $5,000?** Yes. The Segway X160 Compact at $4,690 is the lowest-priced bike on this ladder, and our [cheap electric dirt bikes](/electric-dirt-bikes/cheap/) page lists smaller youth options from $899. Remember that paying with crypto or PayID takes 10% off, and freight is free over $1,500.
+**Are there electric dirt bikes under $5,000?** Yes. The Segway X160 Compact at $4,690 is the lowest-priced bike on this ladder, and our [cheap electric dirt bikes](/electric-dirt-bikes/cheap/) page lists smaller youth options from $899. Remember that paying with crypto or PayID takes 10% off, and freight is free over $500.
 
 **Do you sell dirt bikes with a warranty?** Our bikes come with genuine Australian stock and statutory guarantees. Check each product page for the specific warranty terms of the model you choose. EDBA-supplied electric motorcycles typically carry a 12-month Australian warranty, and supplier terms apply for some brands.
 
@@ -1542,7 +1542,7 @@ Covers: How to judge the best e-bike Australia has for your riding; Best value e
 
 **Is an off-road setup worth choosing?** If you only ride on private land or designated off-road areas, an off-road setup lets the bike use more power. If you want to use paths or roads, choose the road-compliant version. The choice is made at purchase and cannot be changed later.
 
-**Do you offer the best value electric bike Australia wide?** We aim for value by combining fair prices, a 10% crypto or PayID discount, free freight over $1,500 and a two-year warranty on adult Ampd e-bikes. Compare battery size, brakes and warranty rather than price alone, and read the product pages for full specifications.
+**Do you offer the best value electric bike Australia wide?** We aim for value by combining fair prices, a 10% crypto or PayID discount, free freight over $500 and a two-year warranty on adult Ampd e-bikes. Compare battery size, brakes and warranty rather than price alone, and read the product pages for full specifications.
 
 ### Best Dirt Bike for Beginners and Teens in Australia: Electric Picks
 
@@ -1612,7 +1612,7 @@ Covers: What the KTM electric dirt bike range looks like in Australia; KTM SX-E 
 
 **Is there a KTM electric dirt bike for adults in Australia?** We list the KTM SX-E 5, which is a youth model for ages 4 to 10. For adult riders our electric dirt bike and motocross ranges include Sur-Ron, Talaria, E-Ride Pro and Stark Varg bikes. Compare them on our [electric dirt bikes](/electric-dirt-bikes/) page.
 
-**What is the KTM electric dirt bike Australia price?** The KTM SX-E 5 is $7,990 AUD including GST. Orders over $1,500 ship free and insured, and paying with crypto or PayID gives you 10% off.
+**What is the KTM electric dirt bike Australia price?** The KTM SX-E 5 is $7,990 AUD including GST. Orders over $500 ship free and insured, and paying with crypto or PayID gives you 10% off.
 
 **How fast does the KTM SX-E 5 go?** Top speed is 20 km/h in full power mode, with 50% and 20% modes available for beginners. The adult selects the mode.
 
@@ -1732,7 +1732,7 @@ Covers: Where e bike cost lands by bike type; Kids electric bikes: $1,599 to $2,
 
 **How does an electric bicycle ebike compare with an e-moto on price?** Pedal-assist bikes in our range run from $2,190 to $4,990, while our adult-size electric trail bikes start at $4,690 for the Segway X160 and competition motocross bikes rise past $18,000. E-motos are built for private property and designated off-road areas.
 
-**Where can I see electric bikes for sale with prices listed?** Every model has a product page with its current price, battery specification and warranty details. Start on the [electric bikes](/electric-bikes/) page or filter by budget on the [budget electric bikes](/electric-bikes/cheap/) page. Free freight applies on orders over $1,500.
+**Where can I see electric bikes for sale with prices listed?** Every model has a product page with its current price, battery specification and warranty details. Start on the [electric bikes](/electric-bikes/) page or filter by budget on the [budget electric bikes](/electric-bikes/cheap/) page. Free freight applies on orders over $500.
 
 ### Electric Bicycle Cost: Charging, Servicing & Ownership
 
@@ -1749,7 +1749,7 @@ Covers: Electric bicycle cost beyond the sticker price; Charging cost: the formu
 
 **Is an electric bicycle ebike cheaper to run than a car?** Charging a pack costs cents, as the worked examples show, but we have not costed a car here because it varies enormously. Compare your own fuel and parking spend with the charging figures above. Remember to include tyres, pads and a future battery.
 
-**Where do I look at electric bikes for sale that suit my budget?** Our [electric bikes](/electric-bikes/) page lists every adult e-bike with its price, battery size and warranty details. Free freight applies on orders over $1,500, and you get an instant 10% discount when paying with crypto or PayID.
+**Where do I look at electric bikes for sale that suit my budget?** Our [electric bikes](/electric-bikes/) page lists every adult e-bike with its price, battery size and warranty details. Free freight applies on orders over $500, and you get an instant 10% discount when paying with crypto or PayID.
 
 **Do cheap electric bikes cost more to maintain?** Not always, but check the specification. A smaller battery means more frequent charging, and the warranty may leave out wear items like pads and tyres. Ask about warranty terms and spare parts before you buy, and compare the full ownership picture rather than the price alone.
 
@@ -1770,7 +1770,7 @@ Covers: Volts, amp hours and watt hours made simple; Choosing a battery for an e
 
 **What affects e-bike electric range apart from battery size?** Weight, tyres, terrain, assist level, speed and temperature all play a part. Use watt hours divided by your own consumption in Wh per kilometre. Log a few rides, work out your average, and you will have a far better estimate than any brochure figure.
 
-**Where can I find the best e-bikes Australia has for sale, and what do they cost?** Browse our [electric bikes](/electric-bikes/) page, where each model lists its price, battery size and warranty. Longer battery life comes from watt hours, cell brand, BMS features and sensible charging, not the headline range. Freight is free on orders over $1,500. For e-motos, our [adult electric dirt bike guide](/blog/adult-electric-dirt-bike-australia-best-models/) compares models by use and b
+**Where can I find the best e-bikes Australia has for sale, and what do they cost?** Browse our [electric bikes](/electric-bikes/) page, where each model lists its price, battery size and warranty. Longer battery life comes from watt hours, cell brand, BMS features and sensible charging, not the headline range. Freight is free on orders over $500. For e-motos, our [adult electric dirt bike guide](/blog/adult-electric-dirt-bike-australia-best-models/) compares models by use and bud
 
 ### E Bike Battery Replacement: When, How & What It Costs
 
@@ -1823,7 +1823,7 @@ Covers: Pedal-assist packs versus e-moto packs; The eight-point checklist every 
 
 **Which charger should I buy with a new e-bike battery?** Choose a charger that matches the pack's voltage and connector, then pick the current you want. Our 15A smart charger auto-detects 60V and 72V packs and has 5A, 10A and 15A settings. If a listing for any other charger does not state the pack voltage, ask the seller first. Never use a mismatched charger.
 
-**What is a typical e bike price for a replacement battery in Australia?** Pack prices on our range run from $1,790 for the Sur-Ron OEM 60V 40Ah to $2,790 for the 84V 45Ah race pack, with the 72V 50Ah long-range pack at $2,590. That is the e bike price for e-moto traction packs, not pedal-bike batteries. Orders over $1,500 ship free, and crypto or PayID payments take 10% off.
+**What is a typical e bike price for a replacement battery in Australia?** Pack prices on our range run from $1,790 for the Sur-Ron OEM 60V 40Ah to $2,790 for the 84V 45Ah race pack, with the 72V 50Ah long-range pack at $2,590. That is the e bike price for e-moto traction packs, not pedal-bike batteries. Orders over $500 ship free, and crypto or PayID payments take 10% off.
 
 **Does the motor on an electric bike change which battery I need?** Yes. The motor and controller decide the voltage and the current your pack must deliver. A high-power e-moto needs a high-discharge pack, while a pedal-assist motor draws far less. Always match the pack to the controller rather than choosing by capacity alone, and ask the maker if you are unsure.
 
@@ -1876,7 +1876,7 @@ Sur-Ron electric bike price in Australia runs from $6,490 to $15,490 across four
 
 Covers: Sur-Ron electric bike price at a glance; What each price tier buys; Why the prices climb the way they do; Cost per kilowatt: a fairer way to compare; Surron ebike price: what else goes in the budget; Surron electric bike for sale: how to buy and pay; Which Sur-Ron suits which rider; Where you can ride one.
 
-**Where can I find a Surron for sale in Australia?** Right here. We list four Sur-Ron models, from the Light Bee X at $6,490 to the Storm Bee Enduro at $15,490, and each product page shows power, battery and weight. Pick a model, check the [shipping page](/shipping-and-delivery/), and order online. Orders over $1,500 ship free, and we are based in Mittagong, NSW if you want to ask a question first.
+**Where can I find a Surron for sale in Australia?** Right here. We list four Sur-Ron models, from the Light Bee X at $6,490 to the Storm Bee Enduro at $15,490, and each product page shows power, battery and weight. Pick a model, check the [shipping page](/shipping-and-delivery/), and order online. Orders over $500 ship free, and we are based in Mittagong, NSW if you want to ask a question first.
 
 **Are the Sur-Ron ebikes here discounted?** Yes, all four bikes are listed below their earlier price. The Light Bee X is $6,490 against $6,990 earlier, the Ultra Bee is $10,990 against $11,490, the Storm Bee Enduro is $15,490 against $16,290, and the Storm Bee MX is $14,490 against $15,190. Paying by crypto or PayID takes a further 10% off at checkout.
 
@@ -1895,7 +1895,7 @@ The Surron Light Bee X price Australia riders see here is $6,490. Here is what t
 
 Covers: Surron Light Bee X price Australia: the short answer; What the $6,490 gets you; Where the Light Bee X sits in the Sur-Ron range; What it costs to run; Spare battery, charger and skid plate; A realistic first-year budget; Is it the right electric off road bike for you?; Where you can ride it, and licence questions; Surron for sale: payment, freight and warranty.
 
-**Where can I find a Surron for sale that ships to me?** Right here. Our Light Bee X page lists the bike at $6,490, and orders over $1,500 ship free. Add it to your cart, choose a payment method and complete checkout. Our shipping and delivery page explains how orders are handled, and our contact page is the quickest way to ask anything specific before you buy.
+**Where can I find a Surron for sale that ships to me?** Right here. Our Light Bee X page lists the bike at $6,490, and orders over $500 ship free. Add it to your cart, choose a payment method and complete checkout. Our shipping and delivery page explains how orders are handled, and our contact page is the quickest way to ask anything specific before you buy.
 
 **Is the Sur-Ron electric bike price of $6,490 good value for a first bike?** For many first-time riders, yes. At 50kg with 6kW peak power and a 2,400Wh battery, it is easy to handle and quick enough to stay fun. If you want more range or suspension, the Ultra Bee at $10,990 is the next step. Match the bike to your skill, not just your budget.
 
@@ -1922,7 +1922,7 @@ Covers: Fat bike Australia rules: check the legal class first; A seven-point che
 
 **Would a cruiser be better for my daily commute?** It can be, if your route is mostly smooth and you value a comfortable upright position. Cruisers share the same 250W road-compliant option, 25 km/h pedal-assist limit and Shimano 7-speed gearing as the wide-tyre bikes. For gravel, sand or rough tracks, a model with suspension such as the ACE PRO is usually the better tool.
 
-**Is there an ebike for sale in Australia with a warranty and nationwide delivery?** Yes. Ampd Bros e-bikes are delivered nationwide by Toll Ipec with a signature required, and adult models carry a 2-year nationwide warranty for manufacturer faults. Tyres, tubes, brake pads and seats are wear items and are excluded. Freight is free over $1,500, and the [warranty and service page](/warranty-and-service/) explains how claims work.
+**Is there an ebike for sale in Australia with a warranty and nationwide delivery?** Yes. Ampd Bros e-bikes are delivered nationwide by Toll Ipec with a signature required, and adult models carry a 2-year nationwide warranty for manufacturer faults. Tyres, tubes, brake pads and seats are wear items and are excluded. Freight is free over $500, and the [warranty and service page](/warranty-and-service/) explains how claims work.
 
 ### Fat Tyre E Bikes vs Standard E-Bikes: Which Should You Buy?
 
@@ -1935,11 +1935,11 @@ Covers: The scorecard at a glance; Grip and stability: why fat tyre e-bikes floa
 
 **Are wide tyres harder to pedal than normal ones?** Without a motor, yes, because wide knobbly tyres need more effort on pavement. With a motor running, you notice the difference far less, but the battery drains faster. That is why many fat wheel bicycles with assist carry a large pack.
 
-**What is a fair e bike price for a first wide-tyre e-bike?** Match the bike to your most common surface rather than your occasional weekend trip, and remember freight is free over $1,500.
+**What is a fair e bike price for a first wide-tyre e-bike?** Match the bike to your most common surface rather than your occasional weekend trip, and remember freight is free over $500.
 
 **Do wider tyres drain the battery faster?** Generally yes. Wider, grippier tyres add rolling resistance on hard surfaces, so the motor and battery do more work for the same distance.
 
-**Where can I find e bikes for sale in Australia with a warranty?** Every bike in this comparison ships free over $1,500, and paying by crypto or PayID takes 10% off. Browse the full range in our [electric bikes category](/electric-bikes/) and check wear-item exclusions before you order.
+**Where can I find e bikes for sale in Australia with a warranty?** Every bike in this comparison ships free over $500, and paying by crypto or PayID takes 10% off. Browse the full range in our [electric bikes category](/electric-bikes/) and check wear-item exclusions before you order.
 
 **Can I ride a wide-tyre e-bike on bike paths?** Road-compliant versions are built to the 250W, 25 km/h assist class that e-bike rules are written around, but whether a particular bike path allows e-bikes depends on your state and council. Off-road versions are for private property only and do not belong on public paths. Check your state authority, such as the NSW Government e-bike page linked above, before riding on public paths.
 
@@ -1977,7 +1977,7 @@ Covers: Which cruiser e-bike fits you? The quick answer; What makes cruiser styl
 
 **Which is better for sand, a cruiser or an electric fat bike?** For soft sand, a model built around wide tyres and suspension, such as the ACE Adventure or ACE PRO, is the safer choice. The cruiser listings do not state tyre width, so check the product page before you buy. For firm sand, promenades and shared paths a cruiser is fine, and it is usually the more relaxed ride.
 
-**What is the e bike price for an electric cruiser in Australia?** Prices start at $2,190 for the Riptide 3, rise to $2,690 for the Riptide-S 3, and reach $3,490 for either Chubbie. Battery capacity, torque and brake size explain the gap. Free freight applies on orders over $1,500, so every cruiser qualifies, and paying with PayID or crypto takes 10% off instantly.
+**What is the e bike price for an electric cruiser in Australia?** Prices start at $2,190 for the Riptide 3, rise to $2,690 for the Riptide-S 3, and reach $3,490 for either Chubbie. Battery capacity, torque and brake size explain the gap. Free freight applies on orders over $500, so every cruiser qualifies, and paying with PayID or crypto takes 10% off instantly.
 
 **Are there e bikes for sale in Australia with more power than a cruiser?** The cruisers are 250W bikes with a 25 km/h assist limit on road-compliant versions. If you want more power, look at the ACE-X Demon, a 1,000W off-road-only model, or browse our [electric dirt bikes](/electric-dirt-bikes/) for private-property riding. Either way, check your state rules before riding anywhere public.
 
@@ -1992,7 +1992,7 @@ Covers: Start with the rider, not the bike; Matching power to your child's skill
 
 **What are the best kids dirt bikes for a first-time rider?** For a first ride, look for a low top speed, light weight and an adult-operated stop. The EDBA Moto 50 (ages 3 to 6) and the OSET 20.0 Racing Junior (ages 6 to 14) both give parents control over speed. Pick by your child's age, size and confidence, and compare the full list on our kids range page before you decide.
 
-**How much is an electric dirt bike for sale in Australia for a child?** Among the bikes in this guide, prices run from $899 for the Razor MX650 up to $4,290 for the OSET 20.0. Premium factory youth bikes cost more, such as the KTM SX-E 5 at $7,990. Orders over $1,500 ship free, and the 10% discount applies when you pay with crypto or PayID.
+**How much is an electric dirt bike for sale in Australia for a child?** Among the bikes in this guide, prices run from $899 for the Razor MX650 up to $4,290 for the OSET 20.0. Premium factory youth bikes cost more, such as the KTM SX-E 5 at $7,990. Orders over $500 ship free, and the 10% discount applies when you pay with crypto or PayID.
 
 **Is a miniature electric bike the same as a kids dirt bike?** Not always. A miniature electric bike can mean a small fat-tyre e-bike with pedals and 16 inch wheels, while a youth dirt bike usually has motocross-style suspension and no pedals. Check the wheel size, seat height, controls and listed rider age before choosing, since the two types ride and handle very differently.
 
@@ -2034,7 +2034,7 @@ Covers: Three things "mini" can mean; Four electric mini dirt bike options side 
 
 **Is an electric bike safe for a six-year-old?** Safety depends on the bike and the supervision. The EDBA Moto 50 is listed for ages 3 to 6, tops out at 6 km/h and has a parental kill switch. Always use full gear, ride on flat clear ground and keep an adult close.
 
-**How much do electric dirt bikes for sale at mini size cost?** Stocked minis in this guide run from $899 to $2,990, and each listing shows its own power, battery and rider details. Larger youth bikes cost more, such as the OSET 20.0 at $4,290. Orders over $1,500 ship free, and paying with crypto or PayID takes 10% off.
+**How much do electric dirt bikes for sale at mini size cost?** Stocked minis in this guide run from $899 to $2,990, and each listing shows its own power, battery and rider details. Larger youth bikes cost more, such as the OSET 20.0 at $4,290. Orders over $500 ship free, and paying with crypto or PayID takes 10% off.
 
 **Can my child ride an e-bike on the road?** Not by default. The ACE minis come in a 250W road-compliant version with pedal assist limited to 25 km/h, but you must choose it at purchase and check your state rules. The Razor MX650 and EDBA Moto 50 are for private property and off-road areas.
 
@@ -2047,7 +2047,7 @@ Choosing a dirt bike for kids is easier with nine checks on size, power, speed, 
 
 Covers: The nine-point checklist at a glance; Fit and control on a childrens electric dirt bike; Battery, brakes and build for a kids electric bike; Warranty and support for a childs e bike; Dirt bike for kids: four stocked bikes against the checklist; A ten-minute routine before the first ride; Electric dirt bikes for sale: where to buy for kids.
 
-**How much do kids dirt bikes cost, and are electric dirt bikes for sale in Australia?** Yes. Prices in this guide run from $899 for the Razor MX650 to $1,999 for the Lil Rippa. Match the bike to the rider's size and confidence before looking at price. Higher-priced bikes here bring larger batteries and speed limiters, not just more speed, and orders over $1,500 ship free.
+**How much do kids dirt bikes cost, and are electric dirt bikes for sale in Australia?** Yes. Prices in this guide run from $899 for the Razor MX650 to $1,999 for the Lil Rippa. Match the bike to the rider's size and confidence before looking at price. Higher-priced bikes here bring larger batteries and speed limiters, not just more speed, and orders over $500 ship free.
 
 **Are youth dirt bikes safe for a child who has never ridden?** They can be, with the right bike and supervision. Choose a low top speed, set any limiter to its lowest setting and keep an adult beside the rider. Full protective gear is non-negotiable, and a first-timer should ride on flat, clear ground.
 
@@ -2066,7 +2066,7 @@ The cheapest electric dirt bike we stock is $899, but cheap and good value diffe
 
 Covers: Cheapest electric dirt bike? The price ladder at a glance; Cheap electric dirt bikes under $1,500; Where the money jumps: the first lithium trail bike; Talaria XXX and Sur-Ron Light Bee X: the best-known adult entry points; Dollars per watt-hour across the ladder; What "cheap" costs you; Cheapest ebike Australia: where pedal e-bikes fit; Electric dirt bikes for sale: what you pay on each rung; Safety and where you can ride; Budget for gear too.
 
-**What is the most affordable e-bike Australia shoppers can buy from you?** For pedal-assist bikes, the RIPTIDE 3 at $2,190 is the lowest priced adult model, and kids e-bikes start at $1,599. For off-road motorbikes, the Razor MX650 is lowest at $899. Free freight applies on orders over $1,500, so a bigger purchase can offset the delivery cost.
+**What is the most affordable e-bike Australia shoppers can buy from you?** For pedal-assist bikes, the RIPTIDE 3 at $2,190 is the lowest priced adult model, and kids e-bikes start at $1,599. For off-road motorbikes, the Razor MX650 is lowest at $899. Free freight applies on orders over $500, so a bigger purchase can offset the delivery cost.
 
 **What is the electric cycle price in Australia compared with a dirt bike?** Pedal-assist e-bikes in our range run from $2,190 to $4,990, which overlaps the lower end of our electric trail bikes at $4,690 to $6,490. The two are different products, so choose by how and where you will ride rather than by the e bike price alone.
 
@@ -2093,7 +2093,7 @@ Covers: The two classes in one table; Test one: how much power are you actually 
 
 **Is a powerful e-bike the same thing as an electric motorbike?** Not necessarily, because the labels are loose. In our range, the 1,000W ACE-X Demon is an off-road e-bike with pedals, while the Light Bee X is a motorbike-class machine with no pedals. The practical test is the legal class and where you can ride it.
 
-**Where can I buy e bikes for sale Australia wide with delivery?** Browse our [shop](/shop/) and the category pages above. Freight is free on orders over $1,500, and our [shipping and delivery page](/shipping-and-delivery/) explains how orders travel. Ampd Bros e-bikes ship by Toll Ipec with a signature required, so someone needs to be home to receive them.
+**Where can I buy e bikes for sale Australia wide with delivery?** Browse our [shop](/shop/) and the category pages above. Freight is free on orders over $500, and our [shipping and delivery page](/shipping-and-delivery/) explains how orders travel. Ampd Bros e-bikes ship by Toll Ipec with a signature required, so someone needs to be home to receive them.
 
 ### Electric Dirt Motorcycle Power Classes Explained
 
@@ -2110,7 +2110,7 @@ Covers: Reading the numbers: kW, hp, torque and watt hours; Four power classes a
 
 **Can I ride an electric motorbike on the road?** Not by default. Off-road models are for private property and designated off-road areas, and road use depends on the specific model and your state rules. Check with your state authority and read our licence guide before you ride anywhere public.
 
-**What does an electric motorbike for adults cost, and where is one for sale?** In this guide an adult-sized electric motorbike for sale starts at $4,690 for the Segway X160 and reaches $16,990 for the Stark Varg Alpha 60HP. Every listing shows price, battery and weight, and orders over $1,500 ship free. Running costs are covered in our [comparison with petrol motocross](/blog/2-stroke-dirt-bike-vs-electric-dirt-bike/).
+**What does an electric motorbike for adults cost, and where is one for sale?** In this guide an adult-sized electric motorbike for sale starts at $4,690 for the Segway X160 and reaches $16,990 for the Stark Varg Alpha 60HP. Every listing shows price, battery and weight, and orders over $500 ship free. Running costs are covered in our [comparison with petrol motocross](/blog/2-stroke-dirt-bike-vs-electric-dirt-bike/).
 
 **How big should an electric motorcycle for adults be as a beginner?** Choose by weight and control, not peak power. A 48 kg to 50 kg bike is easier to handle than a 118 kg motocross machine. If you are unsure, contact us with your height, experience and riding area, and we will point you to the right class.
 
@@ -2123,7 +2123,7 @@ Choosing an electric motorbike for adults? Compare three stocked road-going mode
 
 Covers: The three adult road-going models at a glance; Match the bike to the way you ride; Licence and registration: what to check first; Range and charging in plain numbers; The pedal-assist option: an adult electric bike; Electric motorbike for sale: what you pay and what it costs to run; Choosing the right electric motorbike for adults: next steps.
 
-**Where can I find an electric motorcycle for sale in Australia?** EDBA lists road-going electric motorbikes for sale, from mopeds to full-size motorcycles, in its [electric motorcycles](/electric-motorcycles/) range, with prices on each product page. Stock changes, so check the listing for current availability, and use the contact page if you want a model confirmed before you order. Free freight applies to orders over $1,500.
+**Where can I find an electric motorcycle for sale in Australia?** EDBA lists road-going electric motorbikes for sale, from mopeds to full-size motorcycles, in its [electric motorcycles](/electric-motorcycles/) range, with prices on each product page. Stock changes, so check the listing for current availability, and use the contact page if you want a model confirmed before you order. Free freight applies to orders over $500.
 
 **Can learner riders use these bikes?** Some can. The NIU NQi GT listing states it is LAMS approved and legal for L and P-plate riders in all states, and the Super Soco CPx and Vmoto TC-Max are listed as LAMS-compliant. Always confirm the licence class for your own situation with your state transport authority before you buy.
 
@@ -2144,7 +2144,7 @@ Covers: What an e motorbike is, and what it is not; Side-by-side: power, speed, 
 
 **Why is a performance e-bike different from a normal one?** Power and purpose. A road-compliant pedal-assist e-bike is limited to 250W and a 25 km/h assist, so it stays modest. Models described as high performance are usually off-road machines, such as the ACE-X Demon at 1,000W (off-road only), and need to stay on private property. Always check your state rules.
 
-**Which e bikes for sale Australia wide does EDBA have in stock?** EDBA lists pedal-assist e-bikes, electric mopeds and electric motorcycles in the [electric bikes](/electric-bikes/) and [electric motorcycles](/electric-motorcycles/) categories. Browse the shop for current prices and availability. Free freight applies to orders over $1,500, and EDBA-supplied e-motos carry a 12-month warranty.
+**Which e bikes for sale Australia wide does EDBA have in stock?** EDBA lists pedal-assist e-bikes, electric mopeds and electric motorcycles in the [electric bikes](/electric-bikes/) and [electric motorcycles](/electric-motorcycles/) categories. Browse the shop for current prices and availability. Free freight applies to orders over $500, and EDBA-supplied e-motos carry a 12-month warranty.
 
 **Are the rules the same in every state?** No. Each state and territory sets its own rules, and they can change. Official pages from state governments, such as those for NSW, Queensland and Victoria, are the safest source. Check your own state and any state you plan to ride in before you buy.
 
@@ -2180,7 +2180,7 @@ Electric bike motors come as hub or mid-drive layouts, rated from 250W to 6kW an
 
 Covers: Electric bike motors at a glance: hub or mid-drive; How a hub motor works; How a mid-drive motor works; Watts, volts and torque: what the numbers mean; Why every electric motorbike needs a controller; Stocked examples from 250W to 6kW; From commuters to an electric motocross motorcycle; Power classes and the rules that follow them; Choosing the right motor for you; Ebike for sale Australia: motor power and what you pay.
 
-**What is the e bike price in Australia, and where can I buy one?** EDBA stocks pedal-assist e-bikes, fat tyre bikes and off-road electric dirt bikes, each with the motor power, battery and price shown on the product page. Road-compliant 250W models start at $2,790. Start with the [electric bikes](/electric-bikes/) category for 250W models, or the dirt bike category for performance machines. Orders over $1,500 ship free.
+**What is the e bike price in Australia, and where can I buy one?** EDBA stocks pedal-assist e-bikes, fat tyre bikes and off-road electric dirt bikes, each with the motor power, battery and price shown on the product page. Road-compliant 250W models start at $2,790. Start with the [electric bikes](/electric-bikes/) category for 250W models, or the dirt bike category for performance machines. Orders over $500 ship free.
 
 **Are there cheap electric bikes for sale that suit a beginner?** It depends on the rider and the use. For commuting, a 250W model from $2,790 is the lower-cost route. For private land, a lighter bike with controllable power, such as the Sur-Ron Light Bee X at 50 kg, is common on private property, but off-road bikes are for designated areas and private land only. Read the product page and our beginner guides first.
 
@@ -2224,7 +2224,7 @@ Covers: What makes a good electric offroad bike; Four stocked trail bikes compar
 
 **How does the battery and motor setup actually work?** A battery pack feeds a controller, which sends current to a motor. The throttle tells the controller how much power to deliver, so there is no clutch or gearbox on most trail bikes. Battery size sets your range, and controller and motor set your power. Keep the pack cool, clean and charged within sensible limits.
 
-**What does an electric dirt bike Australia for sale cost, and how do I buy?** We list all four trail bikes in this guide with full specs and prices, from $5,490 to $10,490. Orders over $1,500 ship free, and paying by crypto or PayID takes 10% off instantly. Check the shipping and warranty pages, or contact us if you want help matching a bike to your height and terrain.
+**What does an electric dirt bike Australia for sale cost, and how do I buy?** We list all four trail bikes in this guide with full specs and prices, from $5,490 to $10,490. Orders over $500 ship free, and paying by crypto or PayID takes 10% off instantly. Check the shipping and warranty pages, or contact us if you want help matching a bike to your height and terrain.
 
 **Is this the same thing as a pedal-assist e-bike?** No. In the sense used here, it is an electric motorbike for off-road use, with a throttle and much more power than a pedal-assist bicycle. Rules for the two are different, and these bikes are for private property and designated off-road areas. Our [e-bike laws page](/electric-motor-bikes/e-bike-laws-australia/) explains the basics.
 
@@ -2260,7 +2260,7 @@ Covers: Who Ampd Bros are and what they build; The range at a glance; Fat tyre a
 
 **Do the e-bikes you sell come with a local warranty?** The ones we sell do. Adult Ampd Bros e-bikes have a 2-year nationwide warranty for manufacturer faults, and kids models have 1 year. Wear items such as tyres, tubes, brake pads and seats are not covered.
 
-**How will my Ampd Bros bike be delivered?** Adult and kids Ampd Bros bikes are delivered by Toll Ipec with a signature required, so someone needs to be home to receive the bike. Orders over $1,500 qualify for free freight. Read our shipping and returns pages for the full terms before you order, and inspect the bike on arrival.
+**How will my Ampd Bros bike be delivered?** Adult and kids Ampd Bros bikes are delivered by Toll Ipec with a signature required, so someone needs to be home to receive the bike. Orders over $500 qualify for free freight. Read our shipping and returns pages for the full terms before you order, and inspect the bike on arrival.
 
 **What is the e bike price in Australia for the different Ampd Bros models?** Kids models run from $1,599 to $2,399, cruisers and fat tyre bikes from $2,190 to $3,490, and the ACE range up to $4,990. Battery size is the main driver, so compare watt-hours rather than the sticker alone. Our [e-bike price guide](/blog/e-bike-cost-australia-price-guide/) breaks the figures down by type.
 
@@ -2315,7 +2315,7 @@ An Australian electric motorcycle guide: road-legal models with LAMS approval, A
 
 **Can I ride an electric dirt bike on the road?** Not unless it is registered for road use. Most are for private property and designated off-road areas. See the [e-bike laws guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/e-bike-laws-australia/).
 
-**Do electric motorcycles come with a warranty?** EDBA-supplied bikes carry a 12-month Australian warranty. Free freight applies over $1,500.
+**Do electric motorcycles come with a warranty?** EDBA-supplied bikes carry a 12-month Australian warranty. Free freight applies over $500.
 
 ### E-Ride Pro Australia: Buyer's Guide to the Range, Prices & Delivery
 
@@ -2332,7 +2332,7 @@ Looking for E-Ride Pro in Australia? Compare the E-Ride Pro-SS 2.0 and Pro-SR by
 
 **Is the E-Ride Pro road legal?** It is an off-road bike for private property and designated off-road areas. See the [e-bike laws guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/e-bike-laws-australia/).
 
-**What warranty and delivery come with an E-Ride Pro?** A 12-month Australian warranty and free freight on orders over $1,500, with dispatch from Mittagong NSW. See the [E-Ride Pro range](https://electricdirtbikeaustralia.com.au/brands/e-ride-pro/).
+**What warranty and delivery come with an E-Ride Pro?** A 12-month Australian warranty and free freight on orders over $500, with dispatch from Mittagong NSW. See the [E-Ride Pro range](https://electricdirtbikeaustralia.com.au/brands/e-ride-pro/).
 
 ### E-Ride Pro SS 2.0 vs SR: Specs, Price & Which to Buy in Australia
 
@@ -2400,7 +2400,7 @@ The best adult electric dirt bike for your riding and budget: compare Sur-Ron, T
 
 **Can I ride an adult electric dirt bike on the road?** Not unless it is registered for road use. See the [e-bike laws guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/e-bike-laws-australia/).
 
-**Do you deliver Australia-wide?** Yes, with free freight on orders over $1,500. See the [shipping and delivery page](https://electricdirtbikeaustralia.com.au/shipping-and-delivery/).
+**Do you deliver Australia-wide?** Yes, with free freight on orders over $500. See the [shipping and delivery page](https://electricdirtbikeaustralia.com.au/shipping-and-delivery/).
 
 ### High Performance Electric Dirt Bike Australia: 12kW to 80HP Compared
 
@@ -2551,7 +2551,7 @@ Electric dirt bike finance in Australia: payment methods, the 10% crypto and Pay
 
 **How does the crypto and PayID discount work?** Paying with crypto or PayID gives an instant 10 percent discount, for example $649 off a $6,490 [Sur-Ron Light Bee X](https://electricdirtbikeaustralia.com.au/shop/sur-ron-light-bee-x/). The discount is applied at checkout.
 
-**Is freight free?** Freight is free on orders over $1,500. Smaller orders are quoted shipping at checkout. See the [shipping and delivery page](https://electricdirtbikeaustralia.com.au/shipping-and-delivery/).
+**Is freight free?** Freight is free on orders over $500. Smaller orders are quoted shipping at checkout. See the [shipping and delivery page](https://electricdirtbikeaustralia.com.au/shipping-and-delivery/).
 
 **Can I get a written quote before I pay?** Yes. Contact our team through the [contact page](https://electricdirtbikeaustralia.com.au/contact/) with the model and your postcode, and we will send a quote showing the price, freight and any discount.
 
@@ -2570,7 +2570,7 @@ Best electric motorcycles in Australia 2026: road-legal mopeds and off-road bike
 
 **Are the off-road electric motorcycles road legal?** No. They are for private property and designated off-road areas unless registered for road use. See the [e-bike laws guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/e-bike-laws-australia/).
 
-**What warranty and delivery do you offer?** EDBA-supplied bikes carry a 12-month Australian warranty, freight is free over $1,500 and crypto or PayID payments get 10 percent off.
+**What warranty and delivery do you offer?** EDBA-supplied bikes carry a 12-month Australian warranty, freight is free over $500 and crypto or PayID payments get 10 percent off.
 
 ### Electric Dirt Bike Cost in Australia (2026)
 
@@ -2587,7 +2587,7 @@ Electric dirt bike cost in Australia: prices from $699 to $18,990 by type, plus 
 
 **What other costs should I budget for?** A spare battery ($1,790 to $1,890 for genuine Sur-Ron or Talaria packs), a fast charger ($240), protective gear, tyres and optional insurance. Browse [accessories](https://electricdirtbikeaustralia.com.au/accessories/).
 
-**Is there a discount for paying with crypto?** Yes, paying with crypto (BTC or USDT) or PayID gives an instant 10 percent discount. Free freight applies to orders over $1,500.
+**Is there a discount for paying with crypto?** Yes, paying with crypto (BTC or USDT) or PayID gives an instant 10 percent discount. Free freight applies to orders over $500.
 
 ### Best Electric Bike Australia 2026: Top Picks by Category
 
@@ -2604,7 +2604,7 @@ Best electric bike Australia 2026: top picks for trail, motocross, budget, kids 
 
 **Can I ride these electric bikes on the road?** The dirt bikes in this guide are for private property and designated off-road areas. Registered electric mopeds such as the [NIU NQi GT](https://electricdirtbikeaustralia.com.au/shop/niu-nqi-gt-electric-moped/) are intended for road use with the right licence.
 
-**Do these bikes come with a warranty?** EDBA-supplied e-motos and accessories carry a 12-month Australian warranty, and some supplier products list their own terms on the product page. Free freight applies to orders over $1,500.
+**Do these bikes come with a warranty?** EDBA-supplied e-motos and accessories carry a 12-month Australian warranty, and some supplier products list their own terms on the product page. Free freight applies to orders over $500.
 
 ### Talaria Sting Review Australia: Power, Range and Price
 
@@ -2613,7 +2613,7 @@ Published: 2026-03-05
 
 Talaria Sting review for Australia: Sting R MX4 power, range, weight and price at $7,290, and how it compares with the Sur-Ron Light Bee X.
 
-**How much is the Talaria Sting R MX4 in Australia?** The [Talaria Sting R MX4](https://electricdirtbikeaustralia.com.au/shop/talaria-sting-r-mx4/) is $7,290 with a 12-month Australian warranty. Freight is free on orders over $1,500, and crypto or PayID payments receive a 10 percent discount.
+**How much is the Talaria Sting R MX4 in Australia?** The [Talaria Sting R MX4](https://electricdirtbikeaustralia.com.au/shop/talaria-sting-r-mx4/) is $7,290 with a 12-month Australian warranty. Freight is free on orders over $500, and crypto or PayID payments receive a 10 percent discount.
 
 **How fast is the Talaria Sting R MX4?** It lists an unrestricted top speed of 85 km/h and 8kW of peak power. Speeds on a trail will be lower and depend on rider weight, terrain and mode.
 
@@ -2649,7 +2649,7 @@ Sur-Ron Light Bee X vs Talaria Sting R MX4: compare power, battery, weight, driv
 
 **Is the Sur-Ron Light Bee X or the Talaria Sting R MX4 faster?** The Talaria Sting R MX4 lists an unrestricted 85 km/h top speed and 8kW peak power. The [Sur-Ron Light Bee X](https://electricdirtbikeaustralia.com.au/shop/sur-ron-light-bee-x/) lists 75 km/h in off-road mode and 6kW. In practice the Talaria is quicker on climbs and at the top end, while the lighter Sur-Ron can feel just as quick on tight trails.
 
-**How much do the Light Bee X and the Sting R MX4 cost in Australia?** The Sur-Ron Light Bee X is $6,490 and the [Talaria Sting R MX4](https://electricdirtbikeaustralia.com.au/shop/talaria-sting-r-mx4/) is $7,290. Both include a 12-month Australian warranty, and freight is free on orders over $1,500. Paying with crypto or PayID gives a 10 percent discount.
+**How much do the Light Bee X and the Sting R MX4 cost in Australia?** The Sur-Ron Light Bee X is $6,490 and the [Talaria Sting R MX4](https://electricdirtbikeaustralia.com.au/shop/talaria-sting-r-mx4/) is $7,290. Both include a 12-month Australian warranty, and freight is free on orders over $500. Paying with crypto or PayID gives a 10 percent discount.
 
 **Which bike is better for a heavier rider?** The Talaria has the bigger battery (2,700Wh against 2,400Wh), 2kW more peak power and a sturdier sealed gearbox, so heavier riders and steep terrain usually favour it. The Sur-Ron is lighter at 50 kg and suits smaller riders and technical trails.
 

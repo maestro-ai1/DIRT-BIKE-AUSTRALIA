@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `${SITE.name} | Powerful Electric Dirt Bikes`,
-    description: 'Sur-Ron, Talaria, Stark Varg and 72V high-discharge batteries. 10% Crypto Discount & Free Aus-Wide freight over $1,500.',
+    description: 'Sur-Ron, Talaria, Stark Varg and 72V high-discharge batteries. 10% Crypto Discount & Free Aus-Wide freight over $500.',
     images: [`https://${SITE.domain}/images/hero_surron_trail_1790338185425.jpg`],
   },
   alternates: {

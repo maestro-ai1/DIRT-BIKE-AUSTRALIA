@@ -133,13 +133,13 @@ The [Stark Varg EX 80HP](${D}/shop/stark-varg-ex-80hp/) is $18,990 and the [Varg
 Road bikes need registration, a compliant specification and the correct licence. Off-road bikes cannot be ridden on public roads. Read our [e-bike laws guide](${D}/electric-motor-bikes/e-bike-laws-australia/), our [Australian electric motorcycle guide](${D}/blog/australian-electric-motorcycle-guide-2026/) and the [registration guide for NSW](${D}/blog/electric-bike-registration-nsw-guide/).
 
 ### Buying With Confidence
-Every model here is supplied through Electric Dirt Bike Australia with a 12-month Australian warranty on EDBA-supplied bikes, free freight over $1,500 and dispatch from Mittagong NSW, and crypto or PayID payments get 10 percent off. Browse all [electric motorcycles](${D}/electric-motorcycles/) and [mopeds](${D}/electric-motor-bikes/commuter-mopeds/), or ask a question on the [contact page](${D}/contact/).`,
+Every model here is supplied through Electric Dirt Bike Australia with a 12-month Australian warranty on EDBA-supplied bikes, free freight over $500 and dispatch from Mittagong NSW, and crypto or PayID payments get 10 percent off. Browse all [electric motorcycles](${D}/electric-motorcycles/) and [mopeds](${D}/electric-motor-bikes/commuter-mopeds/), or ask a question on the [contact page](${D}/contact/).`,
     faqs: [
       { q: 'What is the best electric motorcycle in Australia?', a: `For road use, the [Vmoto Soco TC-Max](${D}/shop/vmoto-soco-tc-max-electric/) at $8,990 is the most capable in our range. For off-road, the [Talaria Dragon](${D}/shop/talaria-dragon-enduro/) at $13,990 leads on listed range and power.` },
       { q: 'Which electric motorcycle is LAMS approved?', a: `The [NIU NQi GT](${D}/shop/niu-nqi-gt-electric-moped/) is listed as LAMS approved. Always confirm approval in writing with the seller and your state authority.` },
       { q: 'How far can an electric motorcycle go?', a: `Listed maximums are up to 100 km for the NIU NQi GT with dual batteries, 120 km for the Vmoto Soco TC-Max and 150 km for the Talaria Dragon. Real range depends on speed, load and terrain.` },
       { q: 'Are the off-road electric motorcycles road legal?', a: `No. They are for private property and designated off-road areas unless registered for road use. See the [e-bike laws guide](${D}/electric-motor-bikes/e-bike-laws-australia/).` },
-      { q: 'What warranty and delivery do you offer?', a: `EDBA-supplied bikes carry a 12-month Australian warranty, freight is free over $1,500 and crypto or PayID payments get 10 percent off.` },
+      { q: 'What warranty and delivery do you offer?', a: `EDBA-supplied bikes carry a 12-month Australian warranty, freight is free over $500 and crypto or PayID payments get 10 percent off.` },
     ],
   },
 
@@ -163,14 +163,14 @@ Every model here is supplied through Electric Dirt Bike Australia with a 12-mont
     { q: 'What does LAMS mean?', a: `LAMS is the Learner Approved Motorcycle Scheme, which lets learner and provisional riders use approved motorcycles. The NIU NQi GT is listed as LAMS approved.` },
     { q: 'How much does an electric motorcycle cost in Australia?', a: `Road models in our range run from $5,490 to $8,990, and off-road electric motorcycles run higher, up to $18,990 for the Stark Varg EX.` },
     { q: 'Can I ride an electric dirt bike on the road?', a: `Not unless it is registered for road use. Most are for private property and designated off-road areas. See the [e-bike laws guide](${D}/electric-motor-bikes/e-bike-laws-australia/).` },
-    { q: 'Do electric motorcycles come with a warranty?', a: `EDBA-supplied bikes carry a 12-month Australian warranty. Free freight applies over $1,500.` },
+    { q: 'Do electric motorcycles come with a warranty?', a: `EDBA-supplied bikes carry a 12-month Australian warranty. Free freight applies over $500.` },
   ] },
   'e-ride-pro-australia-buyers-guide': { faqs: [
     { q: 'How much is the E-Ride Pro SS 2.0?', a: `The [E-Ride Pro SS 2.0](${D}/shop/e-ride-pro-ss-2-0/) is $8,690 with 12kW of peak power, a 72V 40Ah battery and a 95 km/h top speed.` },
     { q: 'How much is the E-Ride Pro SR?', a: `The [E-Ride Pro SR](${D}/shop/e-ride-pro-sr/) is $9,990 with 15kW of peak power, a 72V 45Ah battery and a 100+ km/h top speed.` },
     { q: 'What is the range of the E-Ride Pro bikes?', a: `The listed maximums are up to 105 km for the SS 2.0 and up to 120 km for the SR. Real range depends on rider weight, terrain and mode.` },
     { q: 'Is the E-Ride Pro road legal?', a: `It is an off-road bike for private property and designated off-road areas. See the [e-bike laws guide](${D}/electric-motor-bikes/e-bike-laws-australia/).` },
-    { q: 'What warranty and delivery come with an E-Ride Pro?', a: `A 12-month Australian warranty and free freight on orders over $1,500, with dispatch from Mittagong NSW. See the [E-Ride Pro range](${D}/brands/e-ride-pro/).` },
+    { q: 'What warranty and delivery come with an E-Ride Pro?', a: `A 12-month Australian warranty and free freight on orders over $500, with dispatch from Mittagong NSW. See the [E-Ride Pro range](${D}/brands/e-ride-pro/).` },
   ] },
   'e-ride-pro-ss-2-0-vs-sr-specs-price': { faqs: [
     { q: 'What is the difference between the E-Ride Pro SS 2.0 and the SR?', a: `The SR has 15kW of peak power and a 72V 45Ah battery against 12kW and 72V 40Ah on the SS 2.0, and costs $1,300 more.` },
@@ -198,7 +198,7 @@ Every model here is supplied through Electric Dirt Bike Australia with a 12-mont
     { q: 'How much does an adult electric dirt bike cost?', a: `Adult bikes run from about $5,500 for light trail bikes to over $13,000 for full-size enduro bikes.` },
     { q: 'Should I choose 60V or 72V?', a: `Higher voltage platforms generally deliver more power, but compare the battery capacity, weight and price of each model on its product page.` },
     { q: 'Can I ride an adult electric dirt bike on the road?', a: `Not unless it is registered for road use. See the [e-bike laws guide](${D}/electric-motor-bikes/e-bike-laws-australia/).` },
-    { q: 'Do you deliver Australia-wide?', a: `Yes, with free freight on orders over $1,500. See the [shipping and delivery page](${D}/shipping-and-delivery/).` },
+    { q: 'Do you deliver Australia-wide?', a: `Yes, with free freight on orders over $500. See the [shipping and delivery page](${D}/shipping-and-delivery/).` },
   ] },
   'high-performance-electric-dirt-bike-australia': { faqs: [
     { q: 'What counts as a high performance electric dirt bike?', a: `Bikes with 12kW or more of peak power, a large high-discharge battery and serious suspension, from about $8,500 to near $19,000.` },

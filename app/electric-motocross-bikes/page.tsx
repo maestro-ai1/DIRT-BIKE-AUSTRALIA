@@ -33,7 +33,7 @@ export default function ElectricMotocrossBikesPage() {
       eyebrow="Competition Electric Motocross"
       h1={seo.h1 as string}
       intro={`Buy an electric motocross bike online from Electric Dirt Bike Australia. Our electric motocross motorcycle range runs from ${money(lo.price)} (${lo.name.replace(/\s*\([^)]*\)/, '')}) to ${money(hi.price)} (${hi.name.replace(/\s*\([^)]*\)/, '')}) AUD. Every bike has a 12-month Australian warranty and ships Australia-wide from Mittagong NSW.`}
-      chips={['12-Month AU Warranty', 'Free Freight Over $1,500', '10% Crypto & PayID Discount', 'Pre-Delivery Inspected']}
+      chips={['12-Month AU Warranty', 'Free Freight Over $500', '10% Crypto & PayID Discount', 'Pre-Delivery Inspected']}
       groups={[
         { id: 'mx', heading: 'Electric Motocross Bikes for Sale', blurb: 'Track-focused electric motocross bikes, including the Stark Varg, Sur-Ron Storm Bee MX, Stealth H-52 and Velimotor VMX12. For closed-course tracks and private property.', slugs: MX },
         { id: 'enduro', heading: 'Full-Size Electric Enduro Bikes', blurb: 'High-output enduro platforms for trail and bush riding.', slugs: ENDURO },
@@ -45,11 +45,11 @@ export default function ElectricMotocrossBikesPage() {
         { href: '/blog/stark-varg-motocross-revolution-australia/', label: 'Stark Varg 80HP guide' },
       ]}
       faqs={[
-        { q: 'Where can I buy an electric motocross bike in Australia?', a: `Electric Dirt Bike Australia sells electric motocross bikes online and ships Australia-wide from Mittagong NSW 2575. Choose from ${mx.length} competition models priced from ${money(lo.price)} to ${money(hi.price)} AUD. Orders over $1,500 AUD ship free and every bike has a 12-month Australian warranty.` },
+        { q: 'Where can I buy an electric motocross bike in Australia?', a: `Electric Dirt Bike Australia sells electric motocross bikes online and ships Australia-wide from Mittagong NSW 2575. Choose from ${mx.length} competition models priced from ${money(lo.price)} to ${money(hi.price)} AUD. Orders over $500 AUD ship free and every bike has a 12-month Australian warranty.` },
         { q: 'How much does an electric motocross bike cost in Australia?', a: `Our electric motocross bikes range from ${money(lo.price)} for the ${lo.name.replace(/\s*\([^)]*\)/, '')} to ${money(hi.price)} for the ${hi.name.replace(/\s*\([^)]*\)/, '')}. All prices are in AUD and include GST, and you save 10% when you pay with crypto or PayID.` },
         { q: 'Can I ride an electric motocross bike on the road?', a: 'Our competition electric motocross bikes are supplied for closed-course tracks, designated off-road parks and private property. Road registration depends on your state, so check with your state transport authority before riding on public roads.' },
         { q: 'What is the difference between an electric motocross bike and an electric dirt bike?', a: 'Electric motocross bikes are competition-spec machines built for tracks, with higher power and long-travel suspension. The Stark Varg EX 80HP, for example, lists 80 horsepower and KYB 310mm suspension travel. Electric dirt bikes cover lighter trail and enduro riding. We sell both, so compare them on the electric dirt bikes page.' },
-        { q: 'Do you deliver electric motocross bikes Australia-wide?', a: 'Yes. We ship from Mittagong NSW to every state, including Sydney, Melbourne, Brisbane, Perth and Adelaide. Free insured freight applies to orders over $1,500 AUD.' },
+        { q: 'Do you deliver electric motocross bikes Australia-wide?', a: 'Yes. We ship from Mittagong NSW to every state, including Sydney, Melbourne, Brisbane, Perth and Adelaide. Free insured freight applies to orders over $500 AUD.' },
       ]}
       collectionName="Electric Motocross Bikes Australia"
     />

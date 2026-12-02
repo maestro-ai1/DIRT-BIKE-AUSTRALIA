@@ -105,10 +105,10 @@ export default function CommuterMopedsPage() {
               {seo.h1}
             </h1>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-              From road-legal 250W commuter e-bikes that need no registration to fully registered 5kW LAMS electric mopeds — Electric Dirt Bike Australia stocks the complete range of electric commuter motorcycle options for Australian city and suburb riders. Free nationwide freight on orders over $1,500.
+              From road-legal 250W commuter e-bikes that need no registration to fully registered 5kW LAMS electric mopeds — Electric Dirt Bike Australia stocks the complete range of electric commuter motorcycle options for Australian city and suburb riders. Free nationwide freight on orders over $500.
             </p>
             <div className="flex flex-wrap gap-3 pt-2 text-xs text-slate-300">
-              {['LAMS Approved Models', 'Free AU-Wide Freight Over $1,500', '12-Month Warranty', '10% Crypto Discount'].map((t) => (
+              {['LAMS Approved Models', 'Free AU-Wide Freight Over $500', '12-Month Warranty', '10% Crypto Discount'].map((t) => (
                 <span key={t} className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
                   <CheckCircle className="w-3.5 h-3.5 text-emerald-400" />{t}
                 </span>

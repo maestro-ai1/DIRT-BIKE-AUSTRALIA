@@ -28,8 +28,8 @@ export default function KidsElectricDirtBikesPage() {
       crumbs={[{ name: 'Electric Dirt Bikes', href: '/electric-dirt-bikes/' }, { name: 'Electric Dirt Bikes for Kids' }]}
       eyebrow="Youth Electric Dirt Bikes"
       h1={seo.h1 as string}
-      intro={`Choosing an electric dirt bike for kids? We stock ${all.length} youth electric dirt bikes from ${money(Math.min(...all))} to ${money(Math.max(...all))} AUD, from first-bike models to quick-swap-battery racers from Torrot, OSET, Husqvarna, KTM, Crossfire, DHZ, MXR and RFN. Each listing shows motor power, battery and top speed so you can match the bike to your child. All bikes are for private property and designated off-road areas, with a 12-month warranty and free freight over $1,500.`}
-      chips={['Specs Shown On Every Bike', '12-Month Warranty', 'Free Freight Over $1,500', '10% Crypto & PayID Discount']}
+      intro={`Choosing an electric dirt bike for kids? We stock ${all.length} youth electric dirt bikes from ${money(Math.min(...all))} to ${money(Math.max(...all))} AUD, from first-bike models to quick-swap-battery racers from Torrot, OSET, Husqvarna, KTM, Crossfire, DHZ, MXR and RFN. Each listing shows motor power, battery and top speed so you can match the bike to your child. All bikes are for private property and designated off-road areas, with a 12-month warranty and free freight over $500.`}
+      chips={['Specs Shown On Every Bike', '12-Month Warranty', 'Free Freight Over $500', '10% Crypto & PayID Discount']}
       groups={[
         { id: 'entry', heading: 'First Electric Dirt Bikes for Kids', blurb: 'Low-power bikes for beginners learning throttle control on private land.', slugs: ENTRY },
         { id: 'performance', heading: 'Youth Electric Dirt Bikes for Older Kids', blurb: 'Brand-name youth bikes with lithium batteries and more power for confident riders.', slugs: PERFORMANCE },

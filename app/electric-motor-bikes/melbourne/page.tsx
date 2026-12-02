@@ -118,7 +118,7 @@ export default function ElectricMotorBikesMelbournePage() {
                 { icon: Truck, color: 'text-emerald-400', text: '2–4 Day Melbourne Delivery' },
                 { icon: MapPin, color: 'text-pink-400', text: 'All VIC Suburbs' },
                 { icon: ShieldCheck, color: 'text-sky-400', text: '12-Month AU Warranty' },
-                { icon: CheckCircle, color: 'text-orange-400', text: 'Free Over $1,500' },
+                { icon: CheckCircle, color: 'text-orange-400', text: 'Free Over $500' },
               ].map(({ icon: Icon, color, text }) => (
                 <span key={text} className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700 text-xs text-slate-300">
                   <Icon className={`w-4 h-4 ${color} shrink-0`} />{text}
@@ -145,7 +145,7 @@ export default function ElectricMotorBikesMelbournePage() {
             </div>
             <div className="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
               <h3 className="font-bold text-slate-900">Free Freight Melbourne</h3>
-              <p>All bike orders over $1,500 ship free to Melbourne. Insured, real-time GPS tracking provided from our Mittagong NSW 2575 dispatch point.</p>
+              <p>All bike orders over $500 ship free to Melbourne. Insured, real-time GPS tracking provided from our Mittagong NSW 2575 dispatch point.</p>
             </div>
           </div>
           <div className="mt-4 flex flex-wrap gap-2">
@@ -165,7 +165,7 @@ export default function ElectricMotorBikesMelbournePage() {
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
               Top Electric Bikes for Melbourne Riders ({products.length} Models)
             </h2>
-            <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Free freight to Melbourne on all orders over $1,500. Dispatched insured with real-time tracking.</p>
+            <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Free freight to Melbourne on all orders over $500. Dispatched insured with real-time tracking.</p>
           </div>
           <ProductPager groups={[{ items: products }]} />
         </div>
@@ -195,7 +195,7 @@ export default function ElectricMotorBikesMelbournePage() {
           <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 border-b border-slate-100 pb-4">Electric Bikes Melbourne — FAQ</h2>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-2 items-start">
             {[
-              { q: 'Do you deliver electric bikes to Melbourne?', a: 'Yes. We deliver to all Melbourne suburbs and regional Victoria in 2–4 business days from Mittagong NSW. All orders over $1,500 ship free with insured crate freight and real-time tracking.' },
+              { q: 'Do you deliver electric bikes to Melbourne?', a: 'Yes. We deliver to all Melbourne suburbs and regional Victoria in 2–4 business days from Mittagong NSW. All orders over $500 ship free with insured crate freight and real-time tracking.' },
               { q: 'Are electric bikes legal in Melbourne and Victoria?', a: 'Pedal-assist e-bikes under 250W and 25 km/h are legal on Melbourne roads, bike lanes, and shared paths without registration or a licence. Electric motorcycles over 250W require VicRoads registration and a motorcycle licence.' },
               { q: 'What are the e-bike laws in Victoria?', a: 'VIC e-bike regulations follow the national standard: pedal-assist ≤250W and ≤25 km/h is road-legal without rego. Throttle-only or higher-power electric bikes require motorcycle registration. Off-road parks and private property have no power limits.' },
               { q: 'Where can I ride an electric dirt bike near Melbourne?', a: 'Popular off-road areas near Melbourne include Broadford Motorcycle Park, Touratech Trails in the Dandenongs, private farm properties in Gippsland, and the Otway Ranges tracks for licensed off-road riders. Always check local land manager permissions before riding.' },

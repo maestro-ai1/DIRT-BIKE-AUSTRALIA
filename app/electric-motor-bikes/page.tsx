@@ -135,7 +135,7 @@ export default function ElectricMotorBikesPage() {
             <div className="flex flex-wrap gap-4 pt-2 text-xs text-slate-300">
               <span className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
                 <CheckCircle className="w-4 h-4 text-emerald-400" />
-                100% Free Aus-Wide Freight Over $1,500
+                100% Free Aus-Wide Freight Over $500
               </span>
               <span className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
                 <ShieldCheck className="w-4 h-4 text-sky-400" />

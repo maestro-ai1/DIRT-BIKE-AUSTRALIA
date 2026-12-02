@@ -29,8 +29,8 @@ export default function ElectricBikeBatteriesPage() {
       crumbs={[{ name: 'Accessories', href: '/accessories/' }, { name: 'Electric Bike Batteries' }]}
       eyebrow="Batteries & Chargers"
       h1={seo.h1 as string}
-      intro={`Buy lithium electric bike batteries in Australia: six high-voltage packs from ${money(Math.min(...packs))} to ${money(Math.max(...packs))} AUD, plus three fast chargers. These are traction packs (60V, 72V and 84V) for electric dirt bikes and e-motos such as the Sur-Ron and Talaria. We do not sell 12V motorcycle starter batteries or packs for pedal e-bikes. Each pack lists voltage, capacity in Wh, cells and compatibility. Free freight over $1,500.`}
-      chips={['Capacity Shown In Wh', 'Compatibility Listed', 'Free Freight Over $1,500', '10% Crypto & PayID Discount']}
+      intro={`Buy lithium electric bike batteries in Australia: six high-voltage packs from ${money(Math.min(...packs))} to ${money(Math.max(...packs))} AUD, plus three fast chargers. These are traction packs (60V, 72V and 84V) for electric dirt bikes and e-motos such as the Sur-Ron and Talaria. We do not sell 12V motorcycle starter batteries or packs for pedal e-bikes. Each pack lists voltage, capacity in Wh, cells and compatibility. Free freight over $500.`}
+      chips={['Capacity Shown In Wh', 'Compatibility Listed', 'Free Freight Over $500', '10% Crypto & PayID Discount']}
       groups={[
         { id: 'pack60', heading: '60V Lithium Battery Packs', blurb: 'Genuine OEM replacements and a high-capacity 60V pack for Sur-Ron, Talaria and Segway bikes. Confirm compatibility on the product page.', slugs: PACK60 },
         { id: 'pack72', heading: '72V and 84V High-Output Battery Packs', blurb: 'Higher-voltage packs for tuned and upgraded bikes. Pair with a compatible controller.', slugs: PACK72 },

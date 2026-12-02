@@ -36,8 +36,8 @@ export const CONTACT = {
 };
 
 export const SHOP = {
-  minOrder: 500,
-  freeShippingThreshold: 1500,
+  minOrder: 250,
+  freeShippingThreshold: 500,
   shippingFee: 200,
   cryptoDiscount: 10,
   paymentMethods: ['crypto', 'payid', 'bank-transfer'],
@@ -115,7 +115,7 @@ export const BRAND = {
     { year: 2021, event: 'Established in Mittagong NSW 2575 with our dedicated electric motorcycle testing and assembly facility.' },
     { year: 2022, event: 'Secured direct manufacturer distribution agreements for Sur-Ron and Talaria platforms in Australia.' },
     { year: 2023, event: 'Introduced in-house 72V high-discharge Molicel battery assembly and smart BMS engineering for extreme bush endurance.' },
-    { year: 2024, event: 'Expanded nationwide free heavy-freight network for all bike purchases exceeding $1,500 AUD.' },
+    { year: 2024, event: 'Expanded nationwide free heavy-freight network for all bike purchases exceeding $500 AUD.' },
     { year: 2025, event: 'Became an authorized certified dealer for Stark Varg 80HP Swedish electric motocross competition bikes in NSW.' },
     { year: 2026, event: 'Surpassed 1,200 Australian riders equipped with zero-emission high-performance electric trail machinery.' },
   ],
@@ -262,7 +262,7 @@ export const PRODUCTS: ProductItem[] = [
     "badge": "Best Seller",
     "featured": true,
     "shortDescription": "Australia\'s most popular electric trail bike with 6kW peak power, 60V 40Ah battery, and lightweight 50kg dry weight.",
-    "description": "The Sur-Ron Light Bee X is Australia\'s best-selling electric dirt bike, delivering an unmatched combination of 6kW peak power, 50kg lightweight agility, and a massive 60V 40Ah lithium-ion battery. This premium electric trail bike produces up to 250Nm of rear-wheel torque, enabling instant wheelies and seamless hill climbing across NSW singletrack, Victorian State Forests, and Queensland bush trails. The sine-wave FOC controller ensures smooth, progressive throttle response for both beginners and experienced off-road electric bike riders. Multi-link rear suspension with 150mm travel and hydraulic 4-piston disc brakes provide the confidence to tackle gnarly Australian terrain. Available exclusively through Electric Dirt Bike Australia — Australia\'s authorised Sur-Ron dealer — with 12-month factory warranty, pre-delivery inspection, and free insured freight on orders over $1,500 to all Australian states. Sur-Ron, the global pioneer of the lightweight e-moto segment since 2014 (surronusa.com), built the Light Bee X as the definitive off-road electric bike for serious trail riders.",
+    "description": "The Sur-Ron Light Bee X is Australia\'s best-selling electric dirt bike, delivering an unmatched combination of 6kW peak power, 50kg lightweight agility, and a massive 60V 40Ah lithium-ion battery. This premium electric trail bike produces up to 250Nm of rear-wheel torque, enabling instant wheelies and seamless hill climbing across NSW singletrack, Victorian State Forests, and Queensland bush trails. The sine-wave FOC controller ensures smooth, progressive throttle response for both beginners and experienced off-road electric bike riders. Multi-link rear suspension with 150mm travel and hydraulic 4-piston disc brakes provide the confidence to tackle gnarly Australian terrain. Available exclusively through Electric Dirt Bike Australia — Australia\'s authorised Sur-Ron dealer — with 12-month factory warranty, pre-delivery inspection, and free insured freight on orders over $500 to all Australian states. Sur-Ron, the global pioneer of the lightweight e-moto segment since 2014 (surronusa.com), built the Light Bee X as the definitive off-road electric bike for serious trail riders.",
     "specs": {
       "motorPeak": "6,000 Watts (6kW)",
       "battery": "60V 40Ah (2,400Wh) Lithium-ion",
@@ -2454,7 +2454,7 @@ export const FAQ = [
   },
   {
     question: 'How are electric dirt bikes shipped across Australia?',
-    answer: 'Every bike is packaged inside a heavy-duty steel-reinforced transport crate with custom foam brackets to eliminate transit damage. We dispatch Aus-wide via specialized tailgate freight carriers directly from our Southern Highlands NSW 2575 warehouse. Delivery is 100% FREE on all bike orders over $1,500 AUD.',
+    answer: 'Every bike is packaged inside a heavy-duty steel-reinforced transport crate with custom foam brackets to eliminate transit damage. We dispatch Aus-wide via specialized tailgate freight carriers directly from our Southern Highlands NSW 2575 warehouse. Delivery is 100% FREE on all bike orders over $500 AUD.',
   },
   {
     question: 'What warranty is included with my purchase?',
@@ -2474,7 +2474,7 @@ export const FAQ = [
   },
   {
     question: 'How much does an electric dirt bike cost in Australia?',
-    answer: 'Entry-level electric dirt bikes for kids start from $3,690 AUD. Mid-range adult performance bikes like the Sur-Ron Light Bee X are $6,490 AUD and the Talaria Sting R MX4 is $7,290 AUD. High-performance motocross bikes like the Stark Varg EX 80HP are $18,990 AUD. All prices include GST and free Australia-wide delivery on orders over $1,500.',
+    answer: 'Entry-level electric dirt bikes for kids start from $3,690 AUD. Mid-range adult performance bikes like the Sur-Ron Light Bee X are $6,490 AUD and the Talaria Sting R MX4 is $7,290 AUD. High-performance motocross bikes like the Stark Varg EX 80HP are $18,990 AUD. All prices include GST and free Australia-wide delivery on orders over $500.',
   },
   {
     question: 'Do I need a licence to ride an electric dirt bike in Australia?',
@@ -2905,7 +2905,7 @@ For motocross track riders, the [Stark Varg EX](https://electricdirtbikeaustrali
 OSET, Razor, KTM SX-E 5, Husqvarna EE 5, and EDBA Moto 50 cover ages 3–16 with adjustable power modes. Australia\'s top youth electric motocross brands are available through [Electric Dirt Bike Australia\'s kids section](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/kids/).
 
 ### Where to Buy Electric Dirt Bikes in Australia
-All orders include 12-month Australian factory warranty, pre-delivery inspection, and free insured freight on orders over $1,500.`,
+All orders include 12-month Australian factory warranty, pre-delivery inspection, and free insured freight on orders over $500.`,
   },
 
   {
@@ -3328,7 +3328,7 @@ For budget-conscious riders or first-time electric dirt bike buyers, the [Razor 
 For children ages 8–13, the [OSET 20.0 Racing](https://electricdirtbikeaustralia.com.au/shop/oset-20-0-racing-junior/) is the globally recognised junior benchmark. Used in formal competition by [OSET](https://www.osetbikes.com/) junior championship riders worldwide, it provides competition-grade performance with parent-controlled power adjustment — the gold standard in youth electric motorcycling.
 
 ### Conclusion: Buying Electric in Australia in 2026
-The Australian electric bike market offers genuine choices across every category, budget, and skill level. The common threads across all category winners are factory warranty support, locally available parts, and authorised dealer backup. [Electric Dirt Bike Australia](https://electricdirtbikeaustralia.com.au/) stocks every category winner listed above with 12-month Australian warranty, free freight over $1,500, and expert pre-purchase advice via WhatsApp.`,
+The Australian electric bike market offers genuine choices across every category, budget, and skill level. The common threads across all category winners are factory warranty support, locally available parts, and authorised dealer backup. [Electric Dirt Bike Australia](https://electricdirtbikeaustralia.com.au/) stocks every category winner listed above with 12-month Australian warranty, free freight over $500, and expert pre-purchase advice via WhatsApp.`,
   },
   {
     slug: "how-fast-do-electric-dirt-bikes-go",
@@ -3372,7 +3372,7 @@ This is where most adult buyers land. The [Sur-Ron Light Bee X](https://electric
 Machines like the [Stark Varg EX 80HP](https://electricdirtbikeaustralia.com.au/shop/stark-varg-ex-80hp/) and full-size enduro platforms such as the [Talaria Dragon](https://electricdirtbikeaustralia.com.au/shop/talaria-dragon-enduro/) command a premium for their motocross-grade suspension, brakes, and power delivery.
 
 ### What's Included in the Price
-Every bike sold through [Electric Dirt Bike Australia](https://electricdirtbikeaustralia.com.au/) includes a 12-month comprehensive Australian factory warranty, pre-delivery inspection, and dispatch direct from our Mittagong NSW facility — with free freight on orders over $1,500. Financing and a 10% discount for crypto payments (BTC/USDT/ETH) are also available at checkout.`,
+Every bike sold through [Electric Dirt Bike Australia](https://electricdirtbikeaustralia.com.au/) includes a 12-month comprehensive Australian factory warranty, pre-delivery inspection, and dispatch direct from our Mittagong NSW facility — with free freight on orders over $500. Financing and a 10% discount for crypto payments (BTC/USDT/ETH) are also available at checkout.`,
   },
   {
     slug: "electric-dirt-bike-licence-requirements-australia",
@@ -3438,7 +3438,7 @@ Paying with Bitcoin, USDT, or ETH unlocks an automatic 10% discount on any bike 
 While Electric Dirt Bike Australia doesn't operate an in-house finance product, many customers arrange third-party consumer finance or novated leasing independently for either an electric dirt bike or electric motorbike, then pay us directly via bank transfer once approved. Speak to our team via [WhatsApp](https://electricdirtbikeaustralia.com.au/contact/) if you'd like a formal quote to take to a lender.
 
 ### Getting a Quote
-Every quote includes the bike price, freight (free over $1,500), and any applicable crypto discount, so you know the exact total before paying. All bikes carry a 12-month factory warranty and are dispatched from our Mittagong NSW facility.`,
+Every quote includes the bike price, freight (free over $500), and any applicable crypto discount, so you know the exact total before paying. All bikes carry a 12-month factory warranty and are dispatched from our Mittagong NSW facility.`,
   },
   {
     slug: "sur-ron-horsepower-power-specs-explained",
@@ -3718,7 +3718,7 @@ If you're chasing more range or power from your Talaria Sting R, speak with our 
     content: `[Electric Dirt Bike Australia](https://electricdirtbikeaustralia.com.au/) offers an automatic 10% discount on any bike or accessory when you pay with Bitcoin, USDT, or ETH — a genuine way to reduce the total cost of your order.
 
 ### How to Qualify
-Simply select crypto as your payment method at checkout. The 10% discount is calculated automatically off your subtotal before freight, with no minimum order value or promo code required.
+Simply select crypto as your payment method at checkout. The 10% discount is calculated automatically off your subtotal before freight, with no promo code required.
 
 ### Which Cryptocurrencies Are Accepted
 We currently accept Bitcoin (BTC), USDT, and ETH for order payment. Our Mittagong sales team will provide wallet payment details once your order is confirmed, along with the exact discounted total to send.
@@ -3727,7 +3727,7 @@ We currently accept Bitcoin (BTC), USDT, and ETH for order payment. Our Mittagon
 Crypto payments settle quickly and reduce payment processing overhead, and we pass that saving directly back to the customer rather than keeping it as margin — a straightforward win for buyers on higher-value bikes like the [Stark Varg EX 80HP](https://electricdirtbikeaustralia.com.au/shop/stark-varg-ex-80hp/) or [Sur-Ron Ultra Bee](https://electricdirtbikeaustralia.com.au/shop/sur-ron-ultra-bee/).
 
 ### Combining With Other Terms
-The crypto discount applies on top of standard free freight for orders over $1,500, and every bike still carries the full 12-month factory warranty regardless of payment method chosen.`,
+The crypto discount applies on top of standard free freight for orders over $500, and every bike still carries the full 12-month factory warranty regardless of payment method chosen.`,
   },
   {
     slug: "electric-dirt-bike-payid-australia",
@@ -3814,7 +3814,7 @@ The Queensland Fire Department publishes advice on charging and storing lithium-
 If you already own an e-bike, check three things this week: the power rating printed on the motor or in the manual, whether the frame carries an EN 15194 label, and whether the throttle drives the bike above 6 km/h without pedalling. If any answer is no or unknown, ask the seller or manufacturer for written confirmation. The Queensland page gives riders until 28 February 2027 to sort out labelling, so there is time to fix a missing label, but not to ignore it.
 
 ### Where to buy: e-bikes for sale in Brisbane and Queensland
-Looking for e-bikes for sale in Queensland? Electric Dirt Bike Australia ships to every Queensland postcode. Our [electric bikes for sale](https://electricdirtbikeaustralia.com.au/electric-bikes/) page lists 250 watt commuters, fat tyre e-bikes and kids bikes with their published specifications, and several electric bikes on sale show the saving against the original price. For electric bikes for sale Brisbane shoppers, our [Brisbane delivery guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/brisbane/) explains freight. Free freight applies on orders over $1,500 AUD and a 10% discount applies when you pay with crypto or PayID. Bikes supplied by Ampd Bros ship from the Gold Coast, and the supplier lists QLD delivery at 2 to 6 days. Whichever bike you choose, check it against the Queensland rules above, especially the EN 15194 label, before you ride it on public paths and roads.
+Looking for e-bikes for sale in Queensland? Electric Dirt Bike Australia ships to every Queensland postcode. Our [electric bikes for sale](https://electricdirtbikeaustralia.com.au/electric-bikes/) page lists 250 watt commuters, fat tyre e-bikes and kids bikes with their published specifications, and several electric bikes on sale show the saving against the original price. For electric bikes for sale Brisbane shoppers, our [Brisbane delivery guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/brisbane/) explains freight. Free freight applies on orders over $500 AUD and a 10% discount applies when you pay with crypto or PayID. Bikes supplied by Ampd Bros ship from the Gold Coast, and the supplier lists QLD delivery at 2 to 6 days. Whichever bike you choose, check it against the Queensland rules above, especially the EN 15194 label, before you ride it on public paths and roads.
 
 ### Quick answers
 
@@ -3893,7 +3893,7 @@ Check the continuous power rating, not the peak figure, and confirm whether the 
 Can I convert my e-bike to go faster? The NSW page says modifying an e-bike to exceed the power limit, enable throttle-only riding or go faster than 25 km/h makes it illegal, and a modified bike is treated as a motor vehicle. What if I buy online from overseas? The bike still has to meet NSW rules on power, speed cut-off and throttle, so ask for the continuous power rating and the specification before you pay, and be cautious about listings that only quote peak power. What if my 500 watt e-bike is legal today? It is legal now, but the planned 250 watt cap and the EN 15194 requirement from 1 March 2029 mean it may not be legal on NSW roads in future, so plan ahead before you invest in a high-power bike for commuting.
 
 ### Where to buy: e bikes for sale Sydney
-Searching for e bikes for sale Sydney? Electric Dirt Bike Australia dispatches from Mittagong NSW 2575 and ships Australia-wide, and our [Sydney delivery guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/sydney/) explains freight. Anyone who wants an electric bike for sale Sydney buyers can order online should check the continuous power rating and the EN 15194 mark in the specification before paying. Free freight applies on orders over $1,500 AUD and crypto or PayID payments receive 10% off at checkout.
+Searching for e bikes for sale Sydney? Electric Dirt Bike Australia dispatches from Mittagong NSW 2575 and ships Australia-wide, and our [Sydney delivery guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/sydney/) explains freight. Anyone who wants an electric bike for sale Sydney buyers can order online should check the continuous power rating and the EN 15194 mark in the specification before paying. Free freight applies on orders over $500 AUD and crypto or PayID payments receive 10% off at checkout.
 
 ### Quick answers
 
@@ -3969,7 +3969,7 @@ When you test ride, check how the throttle responds at low speed, how strongly t
 The price of the bike is only part of owning an electric motorcycle. Budget for registration and the compulsory insurance your state requires, a certified helmet and riding gear, a good lock, and the time and space to charge at home. Over time you will also pay for tyres, brake pads and servicing, and eventually a battery replacement. Ask the seller what the battery warranty covers and what a replacement battery costs, because that is the largest single running cost on any electric motorcycle. Our guide to [electric dirt bike battery lifespan and replacement cost](https://electricdirtbikeaustralia.com.au/blog/electric-dirt-bike-battery-lifespan-replacement-cost/) explains how to think about it.
 
 ### Where to buy: electric motorcycle for sale in Australia
-If you are looking for an electric motorcycle for sale, Electric Dirt Bike Australia stocks road-legal mopeds and motorcycles alongside off-road models, and ships from Mittagong NSW to every state. Shoppers comparing electric motorbikes for sale can browse our [electric motorcycles](https://electricdirtbikeaustralia.com.au/electric-motorcycles/) and [electric motor bikes](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/) categories, and anyone ready to order an electric motorbike for sale can add the NIU NQi GT, Super Soco CPx or Vmoto Soco TC-Max to the cart on its product page. Free freight applies to orders over $1,500 AUD, crypto and PayID payments receive 10% off, and each bike carries a 12-month Australian warranty.
+If you are looking for an electric motorcycle for sale, Electric Dirt Bike Australia stocks road-legal mopeds and motorcycles alongside off-road models, and ships from Mittagong NSW to every state. Shoppers comparing electric motorbikes for sale can browse our [electric motorcycles](https://electricdirtbikeaustralia.com.au/electric-motorcycles/) and [electric motor bikes](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/) categories, and anyone ready to order an electric motorbike for sale can add the NIU NQi GT, Super Soco CPx or Vmoto Soco TC-Max to the cart on its product page. Free freight applies to orders over $500 AUD, crypto and PayID payments receive 10% off, and each bike carries a 12-month Australian warranty.
 
 ### Quick answers
 
@@ -4036,7 +4036,7 @@ The two lightest popular bikes in our range sit well below E-Ride Pro on power. 
 Voltage and current together set power. A 72V pack can deliver the same power as a 60V pack at lower current, and it can deliver more power at the same current. That is why bikes marketed on 12kW to 15kW of factory output use 72V or higher. Higher power also means more heat and more load on tyres, chain and brakes, so these bikes reward careful riding and regular checks. Our [72V vs 60V guide](https://electricdirtbikeaustralia.com.au/blog/72v-vs-60v-electric-dirt-bike-battery-upgrade-guide/) explains the trade-offs in more depth.
 
 ### Questions to ask before buying any imported electric dirt bike
-Ask who provides the warranty and where claims are handled, whether replacement parts are stocked in Australia, what the written specification is, who pays for freight and what the delivery terms are, and whether you can speak to a person about stock before you pay. For E-Ride Pro from Electric Dirt Bike Australia, the answers are a 12-month Australian warranty, parts stocked at our Mittagong NSW workshop, the specifications on the product page, free freight over $1,500 AUD and WhatsApp support for stock and delivery questions.
+Ask who provides the warranty and where claims are handled, whether replacement parts are stocked in Australia, what the written specification is, who pays for freight and what the delivery terms are, and whether you can speak to a person about stock before you pay. For E-Ride Pro from Electric Dirt Bike Australia, the answers are a 12-month Australian warranty, parts stocked at our Mittagong NSW workshop, the specifications on the product page, free freight over $500 AUD and WhatsApp support for stock and delivery questions.
 
 ### What happens before the bike ships
 Each bike is checked before dispatch. Our workshop describes real pre-delivery inspection that includes brake bleeding, bolt torque inspection and battery health verification before the bike is crated. Bikes travel as insured heavy freight with tailgate delivery to your address, so be ready to receive a crate and have someone to help unload it.
@@ -4048,7 +4048,7 @@ Read the manual before the first ride. Charge the battery fully and check the ty
 Choose an E-Ride Pro if you are an experienced or confident rider who wants high factory power, a 72V battery and a top speed of 95 km/h or more without modifying the bike. Choose the SS 2.0 if you want strong performance for less money and a slightly lighter bike. Choose the SR if you are a heavier rider, ride long days or steep terrain, or simply want the most power and range in the range. Look at lower-power bikes such as the Sur-Ron Light Bee X or the Talaria XXX if you are new to electric dirt bikes, want a bike near 50 kg or want to spend less. Whatever you pick, plan your charging, your transport and your protective gear before the crate arrives. Finally, think about the whole ownership picture, not only the purchase. A 72V pack stores a lot of energy, so choose a safe charging spot, keep the charger and cables in good condition and read the manual before you ride. Ask our team how you plan to ride so we can help you choose between the SS 2.0 and the SR, and so you know what to expect on delivery day.
 
 ### Where to buy: electric dirt bike for sale in Australia
-Looking for an electric dirt bike for sale? The E-Ride Pro-SS 2.0 and Pro-SR are available from Electric Dirt Bike Australia, along with the rest of our electric dirt bikes for sale from Sur-Ron, Talaria, Stark Varg and more. Browse the full [electric dirt bikes](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/) range, or compare dirtbike sales by price, power and range on the [shop page](https://electricdirtbikeaustralia.com.au/shop/). Orders over $1,500 AUD ship free, crypto and PayID payments receive 10% off and every bike has a 12-month Australian warranty.
+Looking for an electric dirt bike for sale? The E-Ride Pro-SS 2.0 and Pro-SR are available from Electric Dirt Bike Australia, along with the rest of our electric dirt bikes for sale from Sur-Ron, Talaria, Stark Varg and more. Browse the full [electric dirt bikes](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/) range, or compare dirtbike sales by price, power and range on the [shop page](https://electricdirtbikeaustralia.com.au/shop/). Orders over $500 AUD ship free, crypto and PayID payments receive 10% off and every bike has a 12-month Australian warranty.
 
 ### Quick answers
 
@@ -4056,7 +4056,7 @@ How much is an E-Ride Pro in Australia? The E-Ride Pro-SS 2.0 is $8,690 AUD and 
 
 Which E-Ride Pro is faster? The Pro-SR is listed at 100+ km/h and the Pro-SS 2.0 at 95 km/h.
 
-Do E-Ride Pro bikes ship Australia-wide? Yes. They are dispatched from our Mittagong NSW workshop, with free freight on orders over $1,500 AUD.
+Do E-Ride Pro bikes ship Australia-wide? Yes. They are dispatched from our Mittagong NSW workshop, with free freight on orders over $500 AUD.
 
 ### Official sources and further reading
 For manufacturer information on the other major brands we stock, see the [Sur-Ron site](https://www.surron.com/) and the [Stark Future site](https://starkfuture.com/). For battery safety see the [NSW Government lithium-ion battery page](https://www.nsw.gov.au/housing-and-construction/safety-home/electrical-safety/lithium-ion-batteries-and-e-micromobility-devices), and for background on how lithium-ion cells work see the [Wikipedia article on lithium-ion batteries](https://en.wikipedia.org/wiki/Lithium-ion_battery).`,
@@ -4082,7 +4082,7 @@ The SS 2.0 is listed at a 95 km/h top speed and up to 105 km of range. The SR is
 The SS 2.0 weighs 64 kg and the SR weighs 67 kg. The 3 kg difference is small, so the choice comes down to power and range, not handling. The SS 2.0 uses Fastace dual-air tuned inverted forks.
 
 ### Price
-The SS 2.0 is $8,690 AUD, down from $9,190. The SR is $9,990 AUD, down from $10,590. The SR costs $1,300 more than the SS 2.0. If you pay with crypto or PayID, a 10% discount applies at checkout, and freight is free on orders over $1,500 AUD.
+The SS 2.0 is $8,690 AUD, down from $9,190. The SR is $9,990 AUD, down from $10,590. The SR costs $1,300 more than the SS 2.0. If you pay with crypto or PayID, a 10% discount applies at checkout, and freight is free on orders over $500 AUD.
 
 ### Which E-Ride Pro should you buy?
 Choose the SS 2.0 if you want strong 72V performance for a lower price and a lighter bike. Choose the SR if you are a heavier rider, ride long days or steep climbs, or want the most power and range in the E-Ride Pro range. Beginners should also read our guide to [how fast electric dirt bikes go](https://electricdirtbikeaustralia.com.au/blog/how-fast-do-electric-dirt-bikes-go/) before choosing the most powerful option.
@@ -4109,7 +4109,7 @@ Both bikes are high power. A beginner should start in a lower mode and treat bot
 In the same power class, the [RFN Ares Rally Pro](https://electricdirtbikeaustralia.com.au/shop/rfn-ares-rally-pro/) is 12.5kW at $8,490 AUD, the [Velimotor VMX12](https://electricdirtbikeaustralia.com.au/shop/velimotor-vmx12-motocross/) is 12kW at $8,990 AUD and the [Sur-Ron Ultra Bee](https://electricdirtbikeaustralia.com.au/shop/sur-ron-ultra-bee/) is 12.5kW at $10,990 AUD. In the same power class as the SR, the Arctic Leopard E-XE 880 is 15kW at $11,490 AUD. The lighter [Sur-Ron Light Bee X](https://electricdirtbikeaustralia.com.au/shop/sur-ron-light-bee-x/) and [Talaria Sting R MX4](https://electricdirtbikeaustralia.com.au/shop/talaria-sting-r-mx4/) cost less but have less power.
 
 ### Delivery, payment and warranty
-Both E-Ride Pro bikes ship from Mittagong NSW 2575 to every state, with free freight over $1,500 AUD. Crypto and PayID payments receive 10% off at checkout, and each bike has a 12-month Australian warranty. Read the [E-Ride Pro Australia buyer's guide](https://electricdirtbikeaustralia.com.au/blog/e-ride-pro-australia-buyers-guide/) for the full range.
+Both E-Ride Pro bikes ship from Mittagong NSW 2575 to every state, with free freight over $500 AUD. Crypto and PayID payments receive 10% off at checkout, and each bike has a 12-month Australian warranty. Read the [E-Ride Pro Australia buyer's guide](https://electricdirtbikeaustralia.com.au/blog/e-ride-pro-australia-buyers-guide/) for the full range.
 
 ### Legal use and safety
 These bikes are supplied for private property and designated off-road areas. Whether any bike can be registered for the road depends on your state. Wear a certified helmet and full protective gear, and follow the battery safety advice in our [e-bike safety guide](https://electricdirtbikeaustralia.com.au/blog/e-bike-safety-australia-guide/).
@@ -4127,7 +4127,7 @@ Use the charger made for a 72V battery, charge on a hard non-flammable surface, 
 Both bikes use electric drive, so there are no oil changes or spark plugs. They still wear tyres, chains, sprockets, brake pads and suspension seals, and the SR's extra power will use tyres and chain slightly faster in hard riding. See our [servicing cost guide](https://electricdirtbikeaustralia.com.au/blog/electric-dirt-bike-servicing-cost-guide-australia/) and [tyre guide](https://electricdirtbikeaustralia.com.au/blog/electric-dirt-bike-tyres-knobby-vs-trials-guide/) for typical wear items.
 
 ### Decision guide by rider type
-A lighter rider on tight trails who rarely uses full power should lean to the SS 2.0 and keep the $1,300. A heavier rider, or one who climbs steep hills or rides all day, should lean to the SR for the extra power and battery. A rider who wants the highest top speed in the E-Ride Pro range should choose the SR at 100+ km/h. A budget-focused buyer comparing other 12kW bikes should also look at the RFN Ares Rally Pro at $8,490 AUD and the Velimotor VMX12 at $8,990 AUD. A first-time electric dirt bike buyer should consider a lower-power bike first and read our [adult electric dirt bike guide](https://electricdirtbikeaustralia.com.au/blog/adult-electric-dirt-bike-australia-best-models/). If you are still undecided, list your riding in order of importance: weight, climbing, top speed, range and budget. Whichever two come first will usually point to the bike. Our team can talk through your height, weight and terrain on WhatsApp, and every order includes free freight over $1,500 AUD and a 12-month Australian warranty.
+A lighter rider on tight trails who rarely uses full power should lean to the SS 2.0 and keep the $1,300. A heavier rider, or one who climbs steep hills or rides all day, should lean to the SR for the extra power and battery. A rider who wants the highest top speed in the E-Ride Pro range should choose the SR at 100+ km/h. A budget-focused buyer comparing other 12kW bikes should also look at the RFN Ares Rally Pro at $8,490 AUD and the Velimotor VMX12 at $8,990 AUD. A first-time electric dirt bike buyer should consider a lower-power bike first and read our [adult electric dirt bike guide](https://electricdirtbikeaustralia.com.au/blog/adult-electric-dirt-bike-australia-best-models/). If you are still undecided, list your riding in order of importance: weight, climbing, top speed, range and budget. Whichever two come first will usually point to the bike. Our team can talk through your height, weight and terrain on WhatsApp, and every order includes free freight over $500 AUD and a 12-month Australian warranty.
 
 ### Where to buy: electric dirt bike Australia for sale
 Both E-Ride Pro models are an electric dirt bike Australia for sale from Electric Dirt Bike Australia, listed with full specifications, price and freight terms: the [E-Ride Pro-SS 2.0](https://electricdirtbikeaustralia.com.au/shop/e-ride-pro-ss-2-0/) at $8,690 AUD and the [E-Ride Pro-SR](https://electricdirtbikeaustralia.com.au/shop/e-ride-pro-sr/) at $9,990 AUD. If you are comparing electric motorcycles for sale against general dirtbike sale listings, our [electric motorcycles](https://electricdirtbikeaustralia.com.au/electric-motorcycles/) and [electric dirt bikes](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/) categories put the models side by side. Message us on WhatsApp from the product page if you want stock or delivery confirmed for your postcode.
@@ -4215,7 +4215,7 @@ Keep left, give way to pedestrians and slow down to pass. Queensland lists a 12 
 One myth is that an e-bike is slow, so gear is optional. A legal e-bike can still reach 25 km/h under assistance, and Queensland and NSW both list fines for riding without a proper helmet. Another is that charging overnight is fine; the NSW page says never to charge batteries while asleep. A third is that any charger that fits will do, but the correct charger for the battery voltage is part of safe charging. A fourth is that a second-hand battery is a bargain, yet the NSW page says never to use a second-hand battery because it could be damaged, modified or faulty. Treat the battery and charger as safety equipment, not accessories.
 
 ### Where to buy: e bike parts Australia and bikes for Melbourne riders
-For e bike parts Australia riders need, such as 72V chargers, batteries, brakes, tyres and protection, see our [accessories and parts](https://electricdirtbikeaustralia.com.au/accessories/) range. If you are searching for electric bikes for sale Melbourne or e bikes for sale Melbourne, our [Melbourne delivery guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/melbourne/) explains freight to Victoria, and the [electric bikes for sale](https://electricdirtbikeaustralia.com.au/electric-bikes/) page lists published prices, from kids bikes at $899 AUD to 250 watt commuters from $2,790 AUD. Free freight applies to orders over $1,500 AUD, crypto and PayID payments receive 10% off and a 12-month Australian warranty covers the bikes.
+For e bike parts Australia riders need, such as 72V chargers, batteries, brakes, tyres and protection, see our [accessories and parts](https://electricdirtbikeaustralia.com.au/accessories/) range. If you are searching for electric bikes for sale Melbourne or e bikes for sale Melbourne, our [Melbourne delivery guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/melbourne/) explains freight to Victoria, and the [electric bikes for sale](https://electricdirtbikeaustralia.com.au/electric-bikes/) page lists published prices, from kids bikes at $899 AUD to 250 watt commuters from $2,790 AUD. Free freight applies to orders over $500 AUD, crypto and PayID payments receive 10% off and a 12-month Australian warranty covers the bikes.
 
 ### Quick answers
 
@@ -4291,7 +4291,7 @@ The most common mistakes are buying a bike that is too big so the child can grow
 These bikes are intended for private property and supervised off-road riding. Rules for young riders differ by state, so read our guide to [what age kids can ride electric dirt bikes](https://electricdirtbikeaustralia.com.au/blog/what-age-can-kids-ride-electric-dirt-bikes/) and check your state authority before riding anywhere other than private land.
 
 ### Where to buy: affordable dirt bikes for sale
-If you are looking for affordable dirt bikes for sale for a child, we sell electric bikes only, and the lowest-priced options in our range start at $899 AUD for the Razor MX650 and $1,290 AUD for the EDBA Moto 50. Searching for dirt cheap dirt bikes for sale or cheap dirt bikes for sale under $1000? The Razor MX650 at $899 AUD is the only bike in this guide under $1,000, and it is listed for ages 13 and up with a maximum rider weight of 81 kg. Compare every model on our [kids electric bikes](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/kids/) page. Free freight applies to orders over $1,500 AUD, crypto and PayID payments receive 10% off, and each bike has a 12-month Australian warranty, with the KTM SX-E 5 priced at $7,990 AUD for riders who want a factory youth bike.
+If you are looking for affordable dirt bikes for sale for a child, we sell electric bikes only, and the lowest-priced options in our range start at $899 AUD for the Razor MX650 and $1,290 AUD for the EDBA Moto 50. Searching for dirt cheap dirt bikes for sale or cheap dirt bikes for sale under $1000? The Razor MX650 at $899 AUD is the only bike in this guide under $1,000, and it is listed for ages 13 and up with a maximum rider weight of 81 kg. Compare every model on our [kids electric bikes](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/kids/) page. Free freight applies to orders over $500 AUD, crypto and PayID payments receive 10% off, and each bike has a 12-month Australian warranty, with the KTM SX-E 5 priced at $7,990 AUD for riders who want a factory youth bike.
 
 ### Quick answers
 
@@ -4334,7 +4334,7 @@ A lighter bike is easier to handle and easier to load for transport. The Sur-Ron
 These bikes are supplied for private property and designated off-road areas. Whether any can be registered for the road depends on your state. See [electric dirt bike licence requirements](https://electricdirtbikeaustralia.com.au/blog/electric-dirt-bike-licence-requirements-australia/) and the [road legal electric dirt bike guide](https://electricdirtbikeaustralia.com.au/blog/electric-dirt-bike-road-legal-australia/).
 
 ### Next steps
-Browse all [electric dirt bikes for sale](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/), compare running costs in [electric vs petrol motocross](https://electricdirtbikeaustralia.com.au/blog/electric-dirt-bike-vs-petrol-motocross-running-costs/), and read the [electric dirt bike cost guide](https://electricdirtbikeaustralia.com.au/blog/electric-dirt-bike-cost-australia-price-guide/). Free freight applies to orders over $1,500 AUD, and a 10% discount applies when you pay with crypto or PayID.
+Browse all [electric dirt bikes for sale](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/), compare running costs in [electric vs petrol motocross](https://electricdirtbikeaustralia.com.au/blog/electric-dirt-bike-vs-petrol-motocross-running-costs/), and read the [electric dirt bike cost guide](https://electricdirtbikeaustralia.com.au/blog/electric-dirt-bike-cost-australia-price-guide/). Free freight applies to orders over $500 AUD, and a 10% discount applies when you pay with crypto or PayID.
 
 ### How to read power and battery figures
 Peak power in kilowatts tells you how hard the bike can accelerate, and battery energy in watt-hours tells you how long it can keep going. Two bikes with the same peak power can behave very differently because of weight and the controller settings. When you compare, look at both numbers together with weight.
@@ -4361,7 +4361,7 @@ Many riders upgrade tyres, controllers and batteries over time. See our guides t
 Wear a certified helmet, gloves, boots and body protection on every ride and start in a lower power mode if you are new to electric dirt bikes. Read our [e-bike safety guide](https://electricdirtbikeaustralia.com.au/blog/e-bike-safety-australia-guide/) for battery care.
 
 ### Delivery to WA
-We ship from Mittagong NSW to every state. Our [Perth delivery guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/perth/) explains freight to Western Australia, and the free freight threshold of $1,500 AUD applies to all of the bikes in this guide.
+We ship from Mittagong NSW to every state. Our [Perth delivery guide](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/perth/) explains freight to Western Australia, and the free freight threshold of $500 AUD applies to all of the bikes in this guide.
 
 ### How to test and compare before you buy
 If you can, ride two bikes back to back. Compare the weight when you stand the bike up, the seat height and reach, how the throttle responds from a stop and how the brakes feel. Ask for the written specification, including continuous and peak power, battery energy in watt-hours and the weight. Ask about warranty coverage, parts availability and who handles service. For our bikes, the 12-month Australian warranty covers the frame, motor, controller, battery and electrical harness against manufacturer defects, and genuine replacement parts are stocked at our Mittagong NSW workshop.
@@ -4419,7 +4419,7 @@ Compare peak power, battery energy in watt-hours, weight, suspension travel and 
 High-performance electric dirt bikes are for private property, closed circuit tracks and designated off-road areas. Wear a certified helmet and full protective gear, and use a lower power mode until you know the bike.
 
 ### Buying
-Browse all [electric motocross bikes for sale](https://electricdirtbikeaustralia.com.au/electric-motocross-bikes/) and [electric dirt bikes for sale](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/). Free freight applies over $1,500 AUD, and a 10% discount applies to crypto and PayID payments. Also see [how fast electric dirt bikes go](https://electricdirtbikeaustralia.com.au/blog/how-fast-do-electric-dirt-bikes-go/).
+Browse all [electric motocross bikes for sale](https://electricdirtbikeaustralia.com.au/electric-motocross-bikes/) and [electric dirt bikes for sale](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/). Free freight applies over $500 AUD, and a 10% discount applies to crypto and PayID payments. Also see [how fast electric dirt bikes go](https://electricdirtbikeaustralia.com.au/blog/how-fast-do-electric-dirt-bikes-go/).
 
 ### Power per dollar across the tiers
 Using listed prices and peak power, the Stark Varg EX 80HP offers about 3.14 kW of peak power per $1,000 and the Stark Varg Alpha 60HP about 2.63 kW per $1,000, the most of any bike in this guide. The Talaria Dragon offers about 2.00 kW per $1,000, the Kuberg Ranger about 1.82 kW, the Storm Bee MX about 1.55 kW and the Storm Bee Enduro about 1.45 kW. The RFN Ares Rally Pro is about 1.47 kW per $1,000, the Velimotor VMX12 about 1.33 kW and the Arctic Leopard about 1.31 kW. These are simple ratios from published specifications.
@@ -4461,7 +4461,7 @@ Every bike from Electric Dirt Bike Australia comes with a 12-month Australian wa
 A first-time rider, someone without a safe place to ride at speed, a rider with no way to transport a 100 kg or heavier bike, or anyone who expects to ride on public roads should not start with a bike in this guide. Start with a lighter, lower-power bike, learn throttle control and braking, and move up when you outgrow it. Our guide to [how fast electric dirt bikes go](https://electricdirtbikeaustralia.com.au/blog/how-fast-do-electric-dirt-bikes-go/) explains why more power is not always more fun. Before you commit, check that your riding area allows high-power bikes, that you can transport and store a bike of 100 kg or more, and that you have a safe place to charge a large battery. Ask what the warranty covers for track use, whether replacement tyres, chains and brake pads are in stock, and how long parts take to arrive. A high-performance bike rewards preparation: a spare battery or a charging plan, a basic tool kit and a routine check before every ride keep the day on track.
 
 ### Where to buy: dirt motorcycles for sale, electric
-If you are searching for dirt motorcycles for sale or a motorcycle dirt bike for sale, the electric options in this guide run from $8,490 AUD to $18,990 AUD, and each product page lists power, battery, torque, weight and suspension. People comparing dirt bike motorcycles for sale in petrol and electric can start with our [electric dirt bikes](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/) and [electric motocross bikes](https://electricdirtbikeaustralia.com.au/electric-motocross-bikes/) categories. Free freight applies to orders over $1,500 AUD, crypto and PayID payments receive 10% off, and each bike carries a 12-month Australian warranty.
+If you are searching for dirt motorcycles for sale or a motorcycle dirt bike for sale, the electric options in this guide run from $8,490 AUD to $18,990 AUD, and each product page lists power, battery, torque, weight and suspension. People comparing dirt bike motorcycles for sale in petrol and electric can start with our [electric dirt bikes](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/) and [electric motocross bikes](https://electricdirtbikeaustralia.com.au/electric-motocross-bikes/) categories. Free freight applies to orders over $500 AUD, crypto and PayID payments receive 10% off, and each bike carries a 12-month Australian warranty.
 
 ### Quick answers
 
@@ -4546,7 +4546,7 @@ Riders who switch often mention the quiet running, the lack of oil changes and f
 If you ride light, nimble trails and want a bike near 50 kg, look at the Sur-Ron Light Bee X at $6,490 AUD or the Talaria XXX Black Edition at $5,490 AUD. If you want a bit more speed and range with a still manageable weight, look at the Talaria Sting R MX4 at $7,290 AUD or the Rawrr Mantis at $8,190 AUD. If you want a high-power bike with more battery for long days, look at the E-Ride Pro-SS 2.0 at $8,690 AUD. If you are moving from a 250cc enduro or motocross bike, look at the E-Ride Pro-SR, the Talaria Dragon or the Stark Varg. Finally, give yourself time to adapt. Most petrol riders are comfortable on an electric bike within a few sessions, but the first rides feel different because the bike is silent, there is no clutch and the torque is instant. Ride in a familiar place, use a lower power mode and enjoy the quiet.
 
 ### Where to buy: 250 dirt bike for sale, electric alternative
-If you are looking at a 250 dirt bike for sale, the closest electric alternatives are the E-Ride Pro-SR at $9,990 AUD, the Talaria Dragon at $13,990 AUD and the Stark Varg models from $16,990 AUD. Shoppers who want road registered dirt bikes should look at our road-legal electric mopeds and motorcycles, and anyone comparing motorcycle dirt bikes for sale can browse every model on our [electric dirt bikes](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/) page. Free freight applies to orders over $1,500 AUD, crypto and PayID payments receive 10% off and each bike has a 12-month Australian warranty.
+If you are looking at a 250 dirt bike for sale, the closest electric alternatives are the E-Ride Pro-SR at $9,990 AUD, the Talaria Dragon at $13,990 AUD and the Stark Varg models from $16,990 AUD. Shoppers who want road registered dirt bikes should look at our road-legal electric mopeds and motorcycles, and anyone comparing motorcycle dirt bikes for sale can browse every model on our [electric dirt bikes](https://electricdirtbikeaustralia.com.au/electric-dirt-bikes/) page. Free freight applies to orders over $500 AUD, crypto and PayID payments receive 10% off and each bike has a 12-month Australian warranty.
 
 ### Quick answers
 
@@ -4716,7 +4716,7 @@ Plan trips around the real range, not the best-case figure. Cold weather, hills,
 Choose a moped or motorcycle if you need speeds above 25 km/h, a longer range, a seat for a longer commute and you are happy to register the bike and hold the right licence. Choose a 250 watt e-bike if you want a light bike that follows e-bike rules, can be stored easily and does not need registration. If you are on a learner or provisional motorcycle licence, ask about LAMS approval. If you commute in traffic every day, a moped's speed may matter more than an e-bike's low running costs. Read the [Queensland](https://electricdirtbikeaustralia.com.au/blog/electric-bike-laws-qld-2026/) and [NSW](https://electricdirtbikeaustralia.com.au/blog/electric-bike-regulations-nsw-2026/) e-bike guides for the e-bike rules. Take time to compare insurance quotes and registration costs for your state before you buy, and ask the seller which accessories, such as a top box, a phone mount and a windscreen, are available for the model you choose. Check the service arrangements so that you know where to take the bike for servicing.
 
 ### Where to buy: moped prices and road registered electric bikes
-Checking moped prices? The three road-legal models in this guide are $5,490 AUD, $5,990 AUD and $8,990 AUD. If you want a road registered electric bike, the NIU NQi GT is listed as road-legal and LAMS approved and the Vmoto Soco TC-Max is listed as LAMS compliant for road registration. For electric road bikes for sale, browse our [electric mopeds](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/commuter-mopeds/) and [electric motorcycles](https://electricdirtbikeaustralia.com.au/electric-motorcycles/) pages. Free freight applies on orders over $1,500 AUD, crypto and PayID payments receive 10% off and each bike has a 12-month Australian warranty.
+Checking moped prices? The three road-legal models in this guide are $5,490 AUD, $5,990 AUD and $8,990 AUD. If you want a road registered electric bike, the NIU NQi GT is listed as road-legal and LAMS approved and the Vmoto Soco TC-Max is listed as LAMS compliant for road registration. For electric road bikes for sale, browse our [electric mopeds](https://electricdirtbikeaustralia.com.au/electric-motor-bikes/commuter-mopeds/) and [electric motorcycles](https://electricdirtbikeaustralia.com.au/electric-motorcycles/) pages. Free freight applies on orders over $500 AUD, crypto and PayID payments receive 10% off and each bike has a 12-month Australian warranty.
 
 ### Quick answers
 

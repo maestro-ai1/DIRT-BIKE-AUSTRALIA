@@ -130,7 +130,7 @@ export default function KidsElectricMotorbikeePage() {
               {seo.h1}
             </h1>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-              Shop Australia&apos;s best range of kids and children&apos;s electric motorbikes — from toddler starter models at 250W to factory competition-spec KTM SX-E 5 and OSET trials bikes. Every kids electric bike comes with 12-month Australian warranty and free nationwide freight on orders over $1,500.
+              Shop Australia&apos;s best range of kids and children&apos;s electric motorbikes — from toddler starter models at 250W to factory competition-spec KTM SX-E 5 and OSET trials bikes. Every kids electric bike comes with 12-month Australian warranty and free nationwide freight on orders over $500.
             </p>
             <div className="flex flex-wrap gap-4 pt-2 text-xs text-slate-300">
               <span className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">

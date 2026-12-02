@@ -89,8 +89,8 @@
       "ordering": "human-assisted-whatsapp-or-form",
       "payment": ["crypto-BTC", "crypto-USDT", "payid", "bank-transfer"],
       "currency": "AUD",
-      "minimumOrder": "500",
-      "freeShipping": "1500"
+      "minimumOrder": "250",
+      "freeShipping": "500"
     }
   },
   "legal": {

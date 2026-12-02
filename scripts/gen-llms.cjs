@@ -44,7 +44,7 @@ const GUIDE_PAGES = ['/electric-motor-bikes/e-bike-laws-australia/', '/electric-
 const CATS = urls.filter((u) => u !== '/' && !CITY.includes(u) && !GUIDE_PAGES.includes(u) && !u.startsWith('/brands') && u !== '/shop/' && !/rtr-ebike/.test(u));
 const BRAND_PAGES = urls.filter((u) => u.startsWith('/brands/'));
 const POLICY = [
-  ['/shipping-and-delivery/', 'Shipping and delivery: Australia-wide freight, free over $1,500'],
+  ['/shipping-and-delivery/', 'Shipping and delivery: Australia-wide freight, free over $500'],
   ['/returns-policy/', 'Returns and refund policy'],
   ['/warranty-and-service/', '12-month Australian warranty and workshop service'],
   ['/contact/', 'Contact the Mittagong NSW workshop'],

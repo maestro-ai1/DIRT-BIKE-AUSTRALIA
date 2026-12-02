@@ -7,7 +7,7 @@ import { Truck, ShieldCheck, Clock, MapPin, PackageCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Free Shipping Australia-Wide | Electric Bike Delivery',
-  description: 'Free insured freight on electric dirt bike orders over $1,500. Tailgate delivery Australia-wide from Mittagong NSW to Sydney, Melbourne, Brisbane and Perth.',
+  description: 'Free insured freight on electric dirt bike orders over $500. Tailgate delivery Australia-wide from Mittagong NSW to Sydney, Melbourne, Brisbane and Perth.',
   keywords: 'electric dirt bike free shipping australia, electric bike delivery australia, free freight electric bike australia, electric dirt bike delivery time australia',
   alternates: {
     canonical: `https://${SITE.domain}/shipping-and-delivery/`,
@@ -68,10 +68,10 @@ export default function ShippingDeliveryPage() {
               <span>1. Free Freight Threshold</span>
             </h2>
             <p>
-              We provide <strong>100% FREE heavy-vehicle freight</strong> on all electric dirt bike and accessories orders with a subtotal exceeding <strong>$1,500 AUD</strong> to all mainland Australian metropolitan and regional delivery areas.
+              We provide <strong>100% FREE heavy-vehicle freight</strong> on all electric dirt bike and accessories orders with a subtotal exceeding <strong>$500 AUD</strong> to all mainland Australian metropolitan and regional delivery areas.
             </p>
             <p>
-              For orders below $1,500 AUD (such as individual tyres, skid plates, or cables), a flat shipping fee of <strong>$200 AUD</strong> applies for insured regional road transport.
+              For orders below $500 AUD (such as individual tyres, skid plates, or cables), a flat shipping fee of <strong>$200 AUD</strong> applies for insured regional road transport.
             </p>
           </section>
 

@@ -129,7 +129,7 @@ export default function BestElectricBikesAustraliaPage() {
               Australia&apos;s most comprehensive electric bike guide — independently reviewed by our team across off-road dirt, youth competition, road-legal commuting, and high-performance categories. Every best-pick model is in stock and dispatched from Mittagong NSW with 12-month Australian warranty.
             </p>
             <div className="flex flex-wrap gap-3 pt-2 text-xs text-slate-300">
-              {['Genuine Australian Stock', 'Independent Picks', '12-Month AU Warranty', 'Free Freight Over $1,500'].map((t) => (
+              {['Genuine Australian Stock', 'Independent Picks', '12-Month AU Warranty', 'Free Freight Over $500'].map((t) => (
                 <span key={t} className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
                   <CheckCircle className="w-3.5 h-3.5 text-emerald-400" />{t}
                 </span>

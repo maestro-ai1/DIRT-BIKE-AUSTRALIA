@@ -71,7 +71,7 @@ export default function ElectricBikesPage() {
   const baseFaqs = [
     {
       q: 'Where can I buy an electric bike in Australia?',
-      a: `Electric Dirt Bike Australia sells electric bikes for sale online and delivers Australia-wide from Mittagong NSW 2575. Our electric bike range runs from $${min.toLocaleString()} to $${max.toLocaleString()} AUD and covers fat tyre e-bikes, Super73 electric motos, RTR off-road electric bikes and road-registered electric mopeds. Orders over $1,500 AUD ship free and every bike has a 12-month Australian warranty.`,
+      a: `Electric Dirt Bike Australia sells electric bikes for sale online and delivers Australia-wide from Mittagong NSW 2575. Our electric bike range runs from $${min.toLocaleString()} to $${max.toLocaleString()} AUD and covers fat tyre e-bikes, Super73 electric motos, RTR off-road electric bikes and road-registered electric mopeds. Orders over $500 AUD ship free and every bike has a 12-month Australian warranty.`,
     },
     {
       q: 'How much does an electric bike cost in Australia?',
@@ -83,7 +83,7 @@ export default function ElectricBikesPage() {
     },
     {
       q: 'Do you deliver electric bikes to Sydney, Brisbane, Melbourne and Perth?',
-      a: 'Yes. We deliver electric bikes to every state from our Mittagong NSW workshop, including Sydney, Brisbane, Melbourne, Perth and Adelaide. Free insured freight applies to orders over $1,500 AUD. See our Melbourne and Perth pages or the Shipping & Delivery page for details.',
+      a: 'Yes. We deliver electric bikes to every state from our Mittagong NSW workshop, including Sydney, Brisbane, Melbourne, Perth and Adelaide. Free insured freight applies to orders over $500 AUD. See our Melbourne and Perth pages or the Shipping & Delivery page for details.',
     },
     {
       q: 'What is the difference between an e bike and an electric motorbike?',
@@ -147,7 +147,7 @@ export default function ElectricBikesPage() {
               Buy an electric bike online from Electric Dirt Bike Australia. Our e bike range covers fat tyre e-bikes and beach cruisers, Super73 electric motos, RTR off-road electric bikes and road-registered electric mopeds, from ${min.toLocaleString()} to ${max.toLocaleString()} AUD. Every electric bike ships Australia-wide from Mittagong NSW with a 12-month Australian warranty.
             </p>
             <div className="flex flex-wrap gap-3 pt-2 text-xs text-slate-300">
-              {['12-Month AU Warranty', 'Free Freight Over $1,500', '10% Crypto & PayID Discount', 'Ships Australia-Wide'].map((t) => (
+              {['12-Month AU Warranty', 'Free Freight Over $500', '10% Crypto & PayID Discount', 'Ships Australia-Wide'].map((t) => (
                 <span key={t} className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
                   <CheckCircle className="w-3.5 h-3.5 text-emerald-400" />{t}
                 </span>

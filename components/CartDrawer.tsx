@@ -1,5 +1,6 @@
 'use client';
 
+import { SHOP } from '@/src/config/site';
 import React, { useState, useRef } from 'react';
 import { X, Trash2, Plus, Minus, ArrowRight, Truck, Zap, MessageSquare, AlertCircle } from 'lucide-react';
 import { useCart } from '@/lib/cartContext';
@@ -438,6 +439,7 @@ export function CartDrawer() {
   } = useCart();
 
   const [checkoutMode, setCheckoutMode] = useState<'cart' | 'checkout'>('cart');
+  const belowMin = subtotal < SHOP.minOrder;
 
   if (!isCartOpen) return null;
 
@@ -621,8 +623,15 @@ export function CartDrawer() {
               </div>
             </div>
 
+            {belowMin && (
+              <p className="text-xs font-bold text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
+                Minimum order is ${SHOP.minOrder} AUD. Add ${(SHOP.minOrder - subtotal).toLocaleString()} AUD more to check out.
+              </p>
+            )}
+
             <button
               type="button"
+              disabled={belowMin}
               onClick={() => {
                 const url = waOrderLink({
                   ref: generateOrderRef(),
@@ -634,7 +643,7 @@ export function CartDrawer() {
                 });
                 window.open(url, '_blank');
               }}
-              className="w-full py-3.5 px-4 bg-[#25D366] hover:bg-[#20BA5A] text-white font-extrabold rounded-xl text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/30 transition-transform active:scale-95"
+              className="disabled:opacity-50 disabled:cursor-not-allowed w-full py-3.5 px-4 bg-[#25D366] hover:bg-[#20BA5A] text-white font-extrabold rounded-xl text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/30 transition-transform active:scale-95"
             >
               <MessageSquare className="w-5 h-5" />
               Order via WhatsApp · Instant
@@ -642,8 +651,9 @@ export function CartDrawer() {
 
             <button
               type="button"
+              disabled={belowMin}
               onClick={() => setCheckoutMode('checkout')}
-              className="w-full py-3 px-4 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-xl text-sm flex items-center justify-center gap-2 transition-colors"
+              className="disabled:opacity-50 disabled:cursor-not-allowed w-full py-3 px-4 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-xl text-sm flex items-center justify-center gap-2 transition-colors"
             >
               <span>Fill Order Form</span>
               <ArrowRight className="w-4 h-4" />

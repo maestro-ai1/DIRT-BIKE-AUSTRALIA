@@ -1883,8 +1883,8 @@ export const CONTACT = {
 };
 
 export const SHOP = {
-  minOrder: 500,
-  freeShippingThreshold: 1500,
+  minOrder: 250,
+  freeShippingThreshold: 500,
   shippingFee: 200,
   cryptoDiscount: 10,
   paymentMethods: ['crypto', 'payid', 'bank-transfer'],
@@ -1955,7 +1955,7 @@ export const BRAND = {
     { year: 2021, event: 'Established in Mittagong NSW 2575 with our dedicated electric motorcycle testing and assembly facility.' },
     { year: 2022, event: 'Secured direct manufacturer distribution agreements for Sur-Ron and Talaria platforms in Australia.' },
     { year: 2023, event: 'Introduced in-house 72V high-discharge Molicel battery assembly and smart BMS engineering for extreme bush endurance.' },
-    { year: 2024, event: 'Expanded nationwide free heavy-freight network for all bike purchases exceeding $1,500 AUD.' },
+    { year: 2024, event: 'Expanded nationwide free heavy-freight network for all bike purchases exceeding $500 AUD.' },
     { year: 2025, event: 'Became an authorized certified dealer for Stark Varg 80HP Swedish electric motocross competition bikes in NSW.' },
     { year: 2026, event: 'Surpassed 1,200 Australian riders equipped with zero-emission high-performance electric trail machinery.' },
   ],
@@ -2119,7 +2119,7 @@ export const FAQ = [
   },
   {
     question: 'How are electric dirt bikes shipped across Australia?',
-    answer: 'Every bike is packaged inside a heavy-duty steel-reinforced transport crate with custom foam brackets to eliminate transit damage. We dispatch Aus-wide via specialized tailgate freight carriers directly from our Southern Highlands NSW 2575 warehouse. Delivery is 100% FREE on all bike orders over $1,500 AUD.',
+    answer: 'Every bike is packaged inside a heavy-duty steel-reinforced transport crate with custom foam brackets to eliminate transit damage. We dispatch Aus-wide via specialized tailgate freight carriers directly from our Southern Highlands NSW 2575 warehouse. Delivery is 100% FREE on all bike orders over $500 AUD.',
   },
   {
     question: 'What warranty is included with my purchase?',

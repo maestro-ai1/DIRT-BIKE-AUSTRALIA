@@ -31,13 +31,13 @@ If you need a bike you can register, look at the [NIU NQi GT](${D}/shop/niu-nqi-
 If you want a pedal-assist bike for paths and roads, browse our [electric bikes](${D}/electric-bikes/) and [fat tyre e-bikes](${D}/electric-fat-tyre-bikes/). These are limited to 250 watts of continuous power in most states, which is why they are priced and specified differently from the off-road bikes above.
 
 ### What to Check Before You Buy
-Check the rider weight and height range, the warranty length, where the bike can legally be ridden, spare parts and battery availability, and who supports the bike after sale. Every EDBA-supplied bike carries a 12-month Australian warranty, with free freight on orders over $1,500, and some supplier products carry their own warranty terms shown on the product page. Questions are welcome on our [contact page](${D}/contact/).`,
+Check the rider weight and height range, the warranty length, where the bike can legally be ridden, spare parts and battery availability, and who supports the bike after sale. Every EDBA-supplied bike carries a 12-month Australian warranty, with free freight on orders over $500, and some supplier products carry their own warranty terms shown on the product page. Questions are welcome on our [contact page](${D}/contact/).`,
     faqs: [
       { q: 'What is the best electric bike in Australia?', a: `It depends on where and how you ride. The [Sur-Ron Light Bee X](${D}/shop/sur-ron-light-bee-x/) suits trails, the [Talaria Sting R MX4](${D}/shop/talaria-sting-r-mx4/) suits hills and heavier riders, the [Stark Varg EX](${D}/shop/stark-varg-ex-80hp/) suits motocross, and registered mopeds suit road use.` },
       { q: 'What is the best cheap electric bike?', a: `The [Razor MX650](${D}/shop/razor-mx650-electric-kids/) at $899 is the lowest-cost dirt-bike style option in this guide. See the [cheap electric dirt bikes](${D}/electric-dirt-bikes/cheap/) page for other low-priced models.` },
       { q: 'What is the best electric bike for kids?', a: `Match the bike to age and height: the [EDBA Moto 50](${D}/shop/edba-moto-50-kids-beginner/) for ages 3 to 6, the [KTM SX-E 5](${D}/shop/ktm-sx-e-5-youth-electric/) or [Husqvarna EE 5](${D}/shop/husqvarna-ee-5-youth-electric/) for ages 4 to 10, and the [OSET 20.0](${D}/shop/oset-20-0-racing-junior/) for ages 6 to 14.` },
       { q: 'Can I ride these electric bikes on the road?', a: `The dirt bikes in this guide are for private property and designated off-road areas. Registered electric mopeds such as the [NIU NQi GT](${D}/shop/niu-nqi-gt-electric-moped/) are intended for road use with the right licence.` },
-      { q: 'Do these bikes come with a warranty?', a: `EDBA-supplied e-motos and accessories carry a 12-month Australian warranty, and some supplier products list their own terms on the product page. Free freight applies to orders over $1,500.` },
+      { q: 'Do these bikes come with a warranty?', a: `EDBA-supplied e-motos and accessories carry a 12-month Australian warranty, and some supplier products list their own terms on the product page. Free freight applies to orders over $500.` },
     ],
   },
 
@@ -71,7 +71,7 @@ The Sting R MX4 is a high-performance recreational vehicle for private property 
 ### Verdict
 The Sting R MX4 is a strong choice for riders who want more power, a bigger battery and a sealed drivetrain, and who accept a heavier bike. If you prioritise light weight and a lower price, compare it with the Light Bee X. Ask our Mittagong team on the [contact page](${D}/contact/) if you want help choosing.`,
     faqs: [
-      { q: 'How much is the Talaria Sting R MX4 in Australia?', a: `The [Talaria Sting R MX4](${D}/shop/talaria-sting-r-mx4/) is $7,290 with a 12-month Australian warranty. Freight is free on orders over $1,500, and crypto or PayID payments receive a 10 percent discount.` },
+      { q: 'How much is the Talaria Sting R MX4 in Australia?', a: `The [Talaria Sting R MX4](${D}/shop/talaria-sting-r-mx4/) is $7,290 with a 12-month Australian warranty. Freight is free on orders over $500, and crypto or PayID payments receive a 10 percent discount.` },
       { q: 'How fast is the Talaria Sting R MX4?', a: `It lists an unrestricted top speed of 85 km/h and 8kW of peak power. Speeds on a trail will be lower and depend on rider weight, terrain and mode.` },
       { q: 'What is the range of the Talaria Sting R MX4?', a: `The listed range is up to 110 km from the 60V 45Ah (2,700Wh) battery. This is a manufacturer maximum, and real range depends on terrain, speed and rider weight.` },
       { q: 'Is the Talaria Sting better than the Sur-Ron Light Bee X?', a: `The Talaria has more power, a bigger battery and a sealed gearbox, while the [Sur-Ron Light Bee X](${D}/shop/sur-ron-light-bee-x/) is lighter at 50 kg and $800 cheaper. Our [comparison guide](${D}/blog/sur-ron-vs-talaria-australia-buyers-guide/) explains which suits which rider.` },
@@ -104,13 +104,13 @@ Registered electric mopeds and motorcycles run from $5,490 to $8,990. The [Super
 A spare battery is the largest extra. A genuine [Sur-Ron 60V 40Ah pack](${D}/shop/sur-ron-oem-60v-40ah-replacement/) is $1,790 and a [Talaria 60V 45Ah pack](${D}/shop/talaria-oem-60v-45ah-replacement/) is $1,890. A [10A fast charger](${D}/shop/10a-compact-touring-charger/) is $240. Add protective gear, a stand, a helmet, tyres over time and, if you want it, insurance (see our [insurance guide](${D}/blog/electric-dirt-bike-insurance-australia-guide/)). Browse [accessories](${D}/accessories/) and [batteries](${D}/electric-bike-batteries/).
 
 ### What Is Included in the Price
-Every EDBA-supplied bike includes a 12-month Australian warranty, and some supplier products list their own terms on the product page. Freight is free on orders over $1,500, and paying with crypto or PayID gives a 10 percent discount. Read our [payment options guide](${D}/blog/electric-dirt-bike-finance-payment-plans-australia/) for how to pay, and the [cheap electric dirt bikes](${D}/electric-dirt-bikes/cheap/) page if budget is your priority.`,
+Every EDBA-supplied bike includes a 12-month Australian warranty, and some supplier products list their own terms on the product page. Freight is free on orders over $500, and paying with crypto or PayID gives a 10 percent discount. Read our [payment options guide](${D}/blog/electric-dirt-bike-finance-payment-plans-australia/) for how to pay, and the [cheap electric dirt bikes](${D}/electric-dirt-bikes/cheap/) page if budget is your priority.`,
     faqs: [
       { q: 'How much does an electric dirt bike cost in Australia?', a: `Prices in our range run from $699 to $18,990. Adult trail bikes such as the [Sur-Ron Light Bee X](${D}/shop/sur-ron-light-bee-x/) at $6,490 and [Talaria Sting R MX4](${D}/shop/talaria-sting-r-mx4/) at $7,290 sit in the middle.` },
       { q: 'What is the cheapest electric dirt bike?', a: `The [Razor MX650](${D}/shop/razor-mx650-electric-kids/) is $899 and electric balance bikes start at $699. See [cheap electric dirt bikes](${D}/electric-dirt-bikes/cheap/) for more low-cost options.` },
       { q: 'Why do some electric dirt bikes cost so much more?', a: `Price follows battery capacity, motor power, suspension and brakes, and brand. Motocross machines like the [Stark Varg EX](${D}/shop/stark-varg-ex-80hp/) at $18,990 use competition-grade parts.` },
       { q: 'What other costs should I budget for?', a: `A spare battery ($1,790 to $1,890 for genuine Sur-Ron or Talaria packs), a fast charger ($240), protective gear, tyres and optional insurance. Browse [accessories](${D}/accessories/).` },
-      { q: 'Is there a discount for paying with crypto?', a: `Yes, paying with crypto (BTC or USDT) or PayID gives an instant 10 percent discount. Free freight applies to orders over $1,500.` },
+      { q: 'Is there a discount for paying with crypto?', a: `Yes, paying with crypto (BTC or USDT) or PayID gives an instant 10 percent discount. Free freight applies to orders over $500.` },
     ],
   },
 
@@ -123,8 +123,8 @@ Customers can pay by bank transfer and PayID, and by crypto (Bitcoin and USDT). 
 ### The 10 Percent Discount
 Paying with crypto or PayID gives an instant 10 percent discount on the order. On a $6,490 [Sur-Ron Light Bee X](${D}/shop/sur-ron-light-bee-x/), that is a saving of $649. On a $7,290 [Talaria Sting R MX4](${D}/shop/talaria-sting-r-mx4/) the saving is $729. The discount is applied at checkout. See the [FAQ](${D}/faq/) for more detail on how crypto payment works.
 
-### Free Freight Over $1,500
-Freight is free on orders over $1,500, which covers most bikes in the range. For orders under $1,500, shipping is quoted at checkout. Read the [shipping and delivery page](${D}/shipping-and-delivery/) for delivery information and the [returns policy](${D}/returns-policy/) for return terms.
+### Free Freight Over $500
+Freight is free on orders over $500, which covers most bikes in the range. For orders under $500, shipping is quoted at checkout. Read the [shipping and delivery page](${D}/shipping-and-delivery/) for delivery information and the [returns policy](${D}/returns-policy/) for return terms.
 
 ### Arranging Finance Through a Third Party
 Electric Dirt Bike Australia does not operate a finance product. Some customers arrange personal loans, consumer finance or novated leases independently, then pay us by bank transfer once the loan is approved. If you plan to do this, ask us for a written quote showing the bike price, freight and any discount, then take it to your lender. Compare interest rates, fees and total repayment amounts, and only borrow what you can afford to repay. The Australian Government's MoneySmart website publishes independent guidance on borrowing, and you can ask a licensed adviser about your own situation.
@@ -141,7 +141,7 @@ Besides the bike, budget for a spare battery if you want longer rides, a fast ch
       { q: 'Does Electric Dirt Bike Australia offer finance?', a: `No. We do not provide in-house finance. Some customers arrange third-party finance independently and then pay by bank transfer. Ask for a written quote on our [contact page](${D}/contact/) to take to a lender.` },
       { q: 'What payment methods do you accept?', a: `Bank transfer, PayID and crypto (Bitcoin and USDT). The options are shown at checkout.` },
       { q: 'How does the crypto and PayID discount work?', a: `Paying with crypto or PayID gives an instant 10 percent discount, for example $649 off a $6,490 [Sur-Ron Light Bee X](${D}/shop/sur-ron-light-bee-x/). The discount is applied at checkout.` },
-      { q: 'Is freight free?', a: `Freight is free on orders over $1,500. Smaller orders are quoted shipping at checkout. See the [shipping and delivery page](${D}/shipping-and-delivery/).` },
+      { q: 'Is freight free?', a: `Freight is free on orders over $500. Smaller orders are quoted shipping at checkout. See the [shipping and delivery page](${D}/shipping-and-delivery/).` },
       { q: 'Can I get a written quote before I pay?', a: `Yes. Contact our team through the [contact page](${D}/contact/) with the model and your postcode, and we will send a quote showing the price, freight and any discount.` },
     ],
   },

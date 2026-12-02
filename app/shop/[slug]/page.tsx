@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = productSeoTitle(product);
   const ampProduct = (product as { source?: string }).source === 'ampd-bros';
   const oldProduct = (product as { source?: string }).source === 'old-site';
-  const offer = ampProduct || oldProduct ? 'Ships Australia-wide.' : 'Free freight over $1,500, 12-month warranty.';
+  const offer = ampProduct || oldProduct ? 'Ships Australia-wide.' : 'Free freight over $500, 12-month warranty.';
   const description = productSeoDescription(product, offer);
   const descRaw = description;
 
@@ -108,7 +108,7 @@ export default async function ProductDetailPage({ params }: Props) {
           returnMethod: 'https://schema.org/ReturnByMail',
           returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
         },
-        // Published freight policy: free over $1,500 AUD, flat $200 below that. Dispatch within 2 business days, delivery 1 to 8 business days by region.
+        // Published freight policy: free over $500 AUD, flat $200 below that. Dispatch within 2 business days, delivery 1 to 8 business days by region.
         shippingDetails: {
           '@type': 'OfferShippingDetails',
           shippingRate: { '@type': 'MonetaryAmount', value: product.price > SHOP.freeShippingThreshold ? 0 : SHOP.shippingFee, currency: 'AUD' },

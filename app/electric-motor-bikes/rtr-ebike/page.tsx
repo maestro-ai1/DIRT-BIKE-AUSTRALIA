@@ -75,7 +75,7 @@ export default function RtrEbikePage() {
     { icon: CheckCircle, color: 'text-emerald-500', title: 'Off-Road Riding', desc: 'Built for private property and designated off-road areas. Not registered for public roads.' },
     { icon: ShieldCheck, color: 'text-sky-500', title: 'Know Your State Rules', desc: 'Rules for off-road vehicles vary by state. Check land access and local rules before you ride.' },
     { icon: Zap, color: 'text-orange-500', title: 'Charge at Home', desc: 'Charge from a standard Australian 240V power point. No fuel, oil or carburettor servicing.' },
-    { icon: MapPin, color: 'text-purple-500', title: 'Nationwide Free Delivery', desc: 'Free crate freight to all mainland capital cities and most regional centres on orders over $1,500.' },
+    { icon: MapPin, color: 'text-purple-500', title: 'Nationwide Free Delivery', desc: 'Free crate freight to all mainland capital cities and most regional centres on orders over $500.' },
   ];
 
   return (
@@ -104,7 +104,7 @@ export default function RtrEbikePage() {
               RTR (Ready To Rip) electric bikes are built for off-road riding on private property and designated off-road areas. Prices are shown up front, bikes ship Australia-wide from Mittagong NSW, and our workshop supports what we sell. Not registered for public roads.
             </p>
             <div className="flex flex-wrap gap-3 pt-2 text-xs text-slate-300">
-              {['Off-Road Use', 'Prices Shown Up Front', 'Free AU-Wide Freight Over $1,500', '10% Crypto Discount'].map((t) => (
+              {['Off-Road Use', 'Prices Shown Up Front', 'Free AU-Wide Freight Over $500', '10% Crypto Discount'].map((t) => (
                 <span key={t} className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
                   <CheckCircle className="w-3.5 h-3.5 text-emerald-400" />{t}
                 </span>

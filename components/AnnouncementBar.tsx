@@ -7,7 +7,7 @@ import Link from 'next/link';
 const ANNOUNCEMENTS = [
   {
     icon: Truck,
-    text: 'FREE AUSTRALIA-WIDE FREIGHT ON BIKES & ORDERS OVER $1,500 AUD',
+    text: 'FREE AUSTRALIA-WIDE FREIGHT ON BIKES & ORDERS OVER $500 AUD',
     badge: 'FREE DELIVERY',
     link: '/shipping-and-delivery/',
   },

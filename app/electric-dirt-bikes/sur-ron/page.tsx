@@ -32,8 +32,8 @@ export default function SurRonPage() {
       crumbs={[{ name: 'Electric Dirt Bikes', href: '/electric-dirt-bikes/' }, { name: 'Sur-Ron for Sale' }]}
       eyebrow="Sur-Ron Electric Bikes"
       h1={seo.h1 as string}
-      intro={`Looking for a Surron for sale in Australia? Electric Dirt Bike Australia lists four Sur-Ron electric bikes with the full price shown: the Light Bee X from ${money(lbx?.price ?? lo)}, then the Storm Bee MX, the Ultra Bee and the Storm Bee Enduro up to ${money(hi)} AUD. Every bike ships from Australian stock with free freight over $1,500 and a 12-month warranty. Pay with crypto or PayID for 10% off.`}
-      chips={['Genuine Australian Stock', '12-Month Warranty', 'Free Freight Over $1,500', '10% Crypto & PayID Discount']}
+      intro={`Looking for a Surron for sale in Australia? Electric Dirt Bike Australia lists four Sur-Ron electric bikes with the full price shown: the Light Bee X from ${money(lbx?.price ?? lo)}, then the Storm Bee MX, the Ultra Bee and the Storm Bee Enduro up to ${money(hi)} AUD. Every bike ships from Australian stock with free freight over $500 and a 12-month warranty. Pay with crypto or PayID for 10% off.`}
+      chips={['Genuine Australian Stock', '12-Month Warranty', 'Free Freight Over $500', '10% Crypto & PayID Discount']}
       groups={[
         { id: 'bikes', heading: 'Sur-Ron Electric Bikes for Sale', blurb: 'Light Bee X for trail riding, Storm Bee for motocross and enduro, Ultra Bee for high-power off-road use. Prices are in AUD.', slugs: bikes.map((p) => p.slug) },
         { id: 'power', heading: 'Sur-Ron Batteries & Chargers', blurb: 'Replacement and upgrade packs and a fast charger for 60V Sur-Ron bikes. Check compatibility on each product page.', slugs: POWER },
@@ -47,7 +47,7 @@ export default function SurRonPage() {
         { href: '/blog/electric-trail-bike-australia-guide/', label: 'Electric trail bike guide' },
       ]}
       faqs={[
-        { q: 'Where can I buy a Surron in Australia?', a: `Electric Dirt Bike Australia sells the Sur-Ron Light Bee X, Storm Bee MX, Ultra Bee and Storm Bee Enduro online, from ${money(lo)} to ${money(hi)} AUD. Add your bike to the cart, pay by card, crypto or PayID, and it ships Australia-wide from our Mittagong NSW base. Free freight applies on orders over $1,500.` },
+        { q: 'Where can I buy a Surron in Australia?', a: `Electric Dirt Bike Australia sells the Sur-Ron Light Bee X, Storm Bee MX, Ultra Bee and Storm Bee Enduro online, from ${money(lo)} to ${money(hi)} AUD. Add your bike to the cart, pay by card, crypto or PayID, and it ships Australia-wide from our Mittagong NSW base. Free freight applies on orders over $500.` },
         { q: 'What is the Sur-Ron electric bike price in Australia?', a: `Current prices: ${bikes.map((p) => `${short(p.name)} ${money(p.price)}`).join(', ')}. Prices are in AUD and can change, so check the product page before you order.` },
         { q: 'How much is the Surron Light Bee X in Australia?', a: `The Sur-Ron Light Bee X is ${money(lbx?.price ?? 0)} AUD${lbx?.compareAtPrice ? ` (listed at ${money(lbx.compareAtPrice)} before the discount)` : ''}. It has a 6kW peak motor and a 60V 40Ah battery. A genuine OEM replacement battery is ${money(oem?.price ?? 0)}.` },
         { q: 'Do you offer a warranty on Sur-Ron bikes?', a: 'Yes. Sur-Ron bikes and accessories supplied by Electric Dirt Bike Australia carry a 12-month Australian warranty. See the warranty and service page for what is covered and how to make a claim.' },

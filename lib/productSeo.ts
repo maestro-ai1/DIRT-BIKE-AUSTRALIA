@@ -2,7 +2,7 @@
 // Product tags (20 per product): product-name tags (incl. for sale / buy / price) plus Commercial-intent keywords and product Q&A (8+ per product).
 // Allocation rule: Transactional + Commercial Semrush keywords -> product tags and product Q&A.
 // Every fact in an answer comes from the product's own data (price, specs) or from site policy
-// (12-month warranty, free freight over $1,500, 10% crypto/PayID discount, Mittagong NSW dispatch). Nothing is invented.
+// (12-month warranty, free freight over $500, 10% crypto/PayID discount, Mittagong NSW dispatch). Nothing is invented.
 // Tag keyword pools below are all taken from the Semrush AU export (25 Sep 2026); volumes are in comments.
 
 import { SHOP } from '@/src/config/site';
@@ -377,7 +377,7 @@ export function getProductFaqs(p: P): ProductFaq[] {
   const short = shortName(p.name);
   const price = money(p.price);
   const crypto = money(Math.round(p.price * (1 - SHOP.cryptoDiscount / 100)));
-  const free = p.price > 1500;
+  const free = p.price >= SHOP.freeShippingThreshold;
   const was = p.compareAtPrice && p.compareAtPrice > p.price ? ` (was ${money(p.compareAtPrice)}, a saving of ${money(p.compareAtPrice - p.price)})` : '';
   const topSpeed = spec(p, 'topSpeed'), range = spec(p, 'range'), battery = spec(p, 'battery'), power = spec(p, 'motorPeak'), weight = spec(p, 'weight');
   const charge = spec(p, 'chargeTime'), torque = spec(p, 'torque'), age = spec(p, 'riderAge'), legal = spec(p, 'legal'), safety = spec(p, 'safety');
@@ -412,7 +412,7 @@ export function getProductFaqs(p: P): ProductFaq[] {
   const amp = ampd || old;
   if (old) q(where[kind], `The ${short} is for sale at Electric Dirt Bike Australia for ${price} AUD${was}. ${p.shipping} Add it to your cart on this page and complete checkout, or message us on WhatsApp with questions first.`);
   else if (ampd) q(where[kind], `The ${short} is for sale at Electric Dirt Bike Australia for ${price} AUD${was}. It is supplied and shipped by Ampd Bros from the Gold Coast, QLD, with delivery Australia-wide. Add it to your cart on this page and put your frame, colour and road-compliant or off-road choice in the order note at checkout.`);
-  else q(where[kind], `The ${short} is for sale at Electric Dirt Bike Australia for ${price} AUD${was}. We dispatch Australia-wide from our Mittagong NSW 2575 workshop${free ? ', and freight is free because the order is over $1,500 AUD' : ' (free freight applies to orders over $1,500 AUD)'}. Add it to your cart on this page, or message us on WhatsApp to check stock and delivery to your postcode.`);
+  else q(where[kind], `The ${short} is for sale at Electric Dirt Bike Australia for ${price} AUD${was}. We dispatch Australia-wide from our Mittagong NSW 2575 workshop${free ? ', and freight is free because the order is over $500 AUD' : ' (free freight applies to orders over $500 AUD)'}. Add it to your cart on this page, or message us on WhatsApp to check stock and delivery to your postcode.`);
 
   // Price
   q(`How much is the ${short} in Australia?`, `The ${short} costs ${price} AUD including GST${was}. Pay with crypto or PayID and you save ${SHOP.cryptoDiscount}%, which brings the price to ${crypto} AUD. A full tax invoice is issued with every order.`);
@@ -435,14 +435,14 @@ export function getProductFaqs(p: P): ProductFaq[] {
     q(`Do I need a licence or registration to ride the ${short}?`, `${amp && p.legalNote ? p.legalNote : legal ? `${legal}.` : 'See the specifications on this page.'} Rules can vary by state, so check with your state transport authority and read our electric bike laws guide.`);
     if (range || battery) q(`How far can the ${short} go on a charge?`, `${range ? `Listed range is ${range}. ` : ''}${battery ? `The battery is ${battery}. ` : ''}Real-world range depends on assist level, rider weight and terrain.`);
     q(`What are the key specifications of the ${short} e bike?`, `${[power && `Motor: ${power}`, topSpeed && `Speed: ${topSpeed}`, spec(p, 'gears') && `Gears: ${spec(p, 'gears')}`, weight && `Weight: ${weight}`].filter(Boolean).join('. ')}.`);
-    q(`Can I buy the ${short} in Sydney, Melbourne, Brisbane or Perth?`, amp ? old ? `Yes. We deliver to every state, including Sydney, Melbourne, Brisbane, Perth and Adelaide. ${p.shipping}` : `Yes. We deliver to every state, including Sydney, Melbourne, Brisbane, Perth and Adelaide. Supplier delivery estimates for bikes run from 2-6 days (QLD) to up to 16 days (WA/TAS).` : `Yes. We deliver electric bikes to every state from Mittagong NSW, including Sydney, Melbourne, Brisbane, Perth and Adelaide. ${free ? 'Freight is free on this order.' : 'Free freight applies to orders over $1,500 AUD.'}`);
+    q(`Can I buy the ${short} in Sydney, Melbourne, Brisbane or Perth?`, amp ? old ? `Yes. We deliver to every state, including Sydney, Melbourne, Brisbane, Perth and Adelaide. ${p.shipping}` : `Yes. We deliver to every state, including Sydney, Melbourne, Brisbane, Perth and Adelaide. Supplier delivery estimates for bikes run from 2-6 days (QLD) to up to 16 days (WA/TAS).` : `Yes. We deliver electric bikes to every state from Mittagong NSW, including Sydney, Melbourne, Brisbane, Perth and Adelaide. ${free ? 'Freight is free on this order.' : 'Free freight applies to orders over $500 AUD.'}`);
     if (amp && spec(p, 'options')) q(`What frame and colour options does the ${short} come in?`, `${spec(p, 'options')} Add your choice in the order note at checkout.`);
     if (amp && spec(p, 'maxLoading')) q(`What is the maximum rider weight for the ${short}?`, `The listed maximum load is ${spec(p, 'maxLoading')}.${spec(p, 'seatHeight') ? ` Seat height is ${spec(p, 'seatHeight')}.` : ''}`);
   } else if (kind === 'moped') {
     q(`Is the ${short} road legal in Australia?`, `${legal ? `${legal}.` : 'See the specifications on this page.'} Registration and licence rules vary by state, so check with your state transport authority before you ride.`);
     if (range || battery) q(`What is the range of the ${short}?`, `${range ? `Listed range is ${range}. ` : ''}${battery ? `The battery is ${battery}. ` : ''}Range varies with speed, load and conditions.`);
     q(`What are the specifications of the ${short} electric moped?`, `${[power && `Motor: ${power}`, topSpeed && `Top speed: ${topSpeed}`, weight && `Weight: ${weight}`, spec(p, 'connectivity') && `Connectivity: ${spec(p, 'connectivity')}`].filter(Boolean).join('. ')}.`);
-    q(`Do you deliver the ${short} electric motorbike to Sydney, Melbourne, Brisbane and Perth?`, `Yes. We deliver to every state from Mittagong NSW. ${free ? 'Freight is free on this order.' : 'Free freight applies to orders over $1,500 AUD.'}`);
+    q(`Do you deliver the ${short} electric motorbike to Sydney, Melbourne, Brisbane and Perth?`, `Yes. We deliver to every state from Mittagong NSW. ${free ? 'Freight is free on this order.' : 'Free freight applies to orders over $500 AUD.'}`);
   } else if (kind === 'emoto') {
     q(`Is the ${short} an electric dirt bike or an e bike?`, `The ${short} is a moto-style electric bike${power ? ` with ${power}` : ''}${battery ? ` and a ${battery} battery` : ''}. See the specifications on this page. Rules on where each electric bike can be ridden vary by state, so check with your state transport authority before you ride.`);
     if (range) q(`How far does the ${short} go?`, `Listed range is ${range}. Real range depends on assist mode, terrain and rider weight.`);
@@ -463,7 +463,7 @@ export function getProductFaqs(p: P): ProductFaq[] {
   // Common closing set (payment, delivery, warranty, returns)
   q(`Can I pay for the ${short} with crypto or PayID?`, `Yes. Choose crypto or PayID at checkout and ${SHOP.cryptoDiscount}% comes off the price, so the ${short} is ${crypto} AUD instead of ${price} AUD.`);
   if (amp) q(`Do you deliver the ${short} Australia-wide?`, `Yes. ${p.shipping}`);
-  else q(`Do you deliver the ${short} Australia-wide?`, `Yes. We ship from Mittagong NSW 2575 to every state, including Sydney, Melbourne, Brisbane, Perth and Adelaide. ${free ? 'This order qualifies for free freight (orders over $1,500 AUD).' : 'Free freight applies to orders over $1,500 AUD. See Shipping & Delivery for freight on smaller orders.'}`);
+  else q(`Do you deliver the ${short} Australia-wide?`, `Yes. We ship from Mittagong NSW 2575 to every state, including Sydney, Melbourne, Brisbane, Perth and Adelaide. ${free ? 'This order qualifies for free freight (orders over $500 AUD).' : 'Free freight applies to orders over $500 AUD. See Shipping & Delivery for freight on smaller orders.'}`);
   if (kind === 'battery' || kind === 'charger' || kind === 'part') {
     q(`What are the returns and warranty terms for the ${short}?`, `Our returns policy offers 7-day returns under Australian Consumer Law. Warranty details are on the Warranty & Service page.`);
   } else {
@@ -547,7 +547,7 @@ export function productSeoDescription(p: P, offer: string): string {
   let out = `${head} ${blurb}`.trim();
   if (out.length > MAX) out = out.slice(0, MAX - 1).replace(/[\s,;:-]+\S*$/, '').replace(/[\s,;:.-]+$/, '') + '.';
   else if (out.length + offer.length + 1 <= MAX) out = `${out} ${offer}`;
-  const pad = ' Free freight over $1,500, 12-month warranty.';
+  const pad = ' Free freight over $500, 12-month warranty.';
   if (out.length < 110 && out.length + pad.length <= MAX) out += pad;
   return out;
 }

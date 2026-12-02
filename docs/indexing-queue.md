@@ -16,6 +16,8 @@ Method: GSC Overview -> search icon -> paste URL -> Enter -> wait ~12 s -> if "U
 - [x] 2026-11-02 Merchant listings SKU warning (1 item, Fatboy DNA V3, old Oct 13 crawl): live SKU already capped at 50 chars, no collisions; VALIDATE FIX submitted, validation started 11/2/26.
 - Product pages re-optimised 2026-10-29 (10 clickable tags, 5 secondaries); IndexNow sent (375 URLs).
 
+- [x] 2026-11-29 ABN removal deployed (6ae34bd); IndexNow rotated key edba16c44665bcda2feaindexnow, 342 URLs sent (Bing 200, api.indexnow.org 200). GSC Google requests NOT done: Chrome profile genydreder@gmail.com has no access to the property (needs the owner account).
+
 ## Queue (in priority order)
 - NOTE 2026-11-02: GSC request quota still Exceeded (resets on Google clock). Confirmed ON GOOGLE by live inspection: ebox-dragster, surron, rtr-lite, dirt-bikes-for-sale, e-ride-pro review, fatboy-scrambler-v3-ultra. NOT on Google (Discovered, currently not indexed) - request FIRST when quota returns, in this order:
 - [ ] /shop/talaria-dragon-enduro/

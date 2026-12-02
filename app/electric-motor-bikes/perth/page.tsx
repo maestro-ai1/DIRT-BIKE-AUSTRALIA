@@ -103,7 +103,7 @@ export default function ElectricMotorBikesPerthPage() {
         <div className="bg-slate-900 text-white rounded-3xl p-6 sm:p-12 mb-12 border border-slate-800 shadow-xl">
           <div className="max-w-3xl space-y-4">
             <span className="px-3 py-1 rounded-full bg-purple-500/20 text-purple-400 text-xs font-bold uppercase tracking-wider border border-purple-400/30 inline-block">
-              Electric Bikes Perth · Free WA Delivery Over $1,500
+              Electric Bikes Perth · Free WA Delivery Over $500
             </span>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
               {seo.h1}
@@ -113,7 +113,7 @@ export default function ElectricMotorBikesPerthPage() {
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
               {[
-                { icon: Truck, color: 'text-emerald-400', text: 'Free Freight Over $1,500' },
+                { icon: Truck, color: 'text-emerald-400', text: 'Free Freight Over $500' },
                 { icon: MapPin, color: 'text-purple-400', text: 'All Perth Suburbs' },
                 { icon: ShieldCheck, color: 'text-sky-400', text: '12-Month AU Warranty' },
                 { icon: CheckCircle, color: 'text-orange-400', text: '5–8 Day WA Delivery' },
@@ -142,8 +142,8 @@ export default function ElectricMotorBikesPerthPage() {
               <p>Bunbury, Geraldton, Kalgoorlie, Broome, Albany, Esperance, Port Hedland, and other regional centres. Contact us for remote area freight quotes.</p>
             </div>
             <div className="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
-              <h3 className="font-bold text-slate-900">Free Freight on All Orders Over $1,500</h3>
-              <p>All bike orders over $1,500 AUD ship free Australia-wide including Perth. No hidden freight surcharges for Western Australia. Insured and tracked from dispatch.</p>
+              <h3 className="font-bold text-slate-900">Free Freight on All Orders Over $500</h3>
+              <p>All bike orders over $500 AUD ship free Australia-wide including Perth. No hidden freight surcharges for Western Australia. Insured and tracked from dispatch.</p>
             </div>
           </div>
           <div className="mt-5 p-4 bg-sky-50 rounded-xl border border-sky-100 text-xs text-sky-800">
@@ -157,7 +157,7 @@ export default function ElectricMotorBikesPerthPage() {
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
               Top Electric Bikes for Perth Riders ({products.length} Models)
             </h2>
-            <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Every model ships free to Perth on orders over $1,500 with insured tracking.</p>
+            <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Every model ships free to Perth on orders over $500 with insured tracking.</p>
           </div>
           <ProductPager groups={[{ items: products }]} />
         </div>
@@ -174,7 +174,7 @@ export default function ElectricMotorBikesPerthPage() {
           <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 border-b border-slate-100 pb-4">Electric Bikes Perth — FAQ</h2>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-2 items-start">
             {[
-              { q: 'Do you ship electric motor bikes to Perth and Western Australia?', a: 'Yes. We ship to all Perth suburbs and regional WA. All orders over $1,500 ship free with insured heavy-vehicle freight and real-time tracking. Standard delivery time to Perth metro is 5–8 business days.' },
+              { q: 'Do you ship electric motor bikes to Perth and Western Australia?', a: 'Yes. We ship to all Perth suburbs and regional WA. All orders over $500 ship free with insured heavy-vehicle freight and real-time tracking. Standard delivery time to Perth metro is 5–8 business days.' },
               { q: 'Are electric bikes legal in Perth and Western Australia?', a: 'Pedal-assist e-bikes under 250W and 25 km/h are legal on WA roads and shared paths with no registration or licence required. Electric mopeds and motorcycles over 250W require registration under WA DoT rules. Off-road electric dirt bikes are for private property and designated off-road venues.' },
               { q: 'Can I pick up an electric bike from a Perth store?', a: 'We currently dispatch from our Mittagong NSW warehouse. Customers in Perth can arrange freight delivery to any address. Contact us on WhatsApp for ETA confirmation before ordering. Perth delivery is typically 5–8 business days by road freight.' },
               { q: 'Where can I ride an electric dirt bike in Perth?', a: 'Off-road electric dirt bikes are permitted at designated off-road vehicle parks around Perth including the Gnangara Off-Road Vehicle Area, Bullsbrook, and other private property with landowner permission. Check with WA DMIRS for current approved sites.' },

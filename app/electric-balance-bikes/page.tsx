@@ -28,8 +28,8 @@ export default function ElectricBalanceBikesPage() {
       crumbs={[{ name: 'Electric Bikes', href: '/electric-bikes/' }, { name: 'Electric Balance Bikes' }]}
       eyebrow="Kids Electric Balance Bikes"
       h1={seo.h1 as string}
-      intro={`Shopping for an electric balance bike in Australia? We stock ${bikes.length} kids electric balance bikes and e-BMX bikes from ${money(lo)} to ${money(hi)} AUD, from Apollo, GoBike, Flight Risk, YCF, DHZ and Wired Bikes. Start young riders on a 12 inch model and step up to 16, 20 and 24 inch e-bikes as they grow. Every listing shows price, motor power and key specs. Free freight over $1,500 and 10% off with crypto or PayID.`}
-      chips={['Price And Specs Shown', 'Sizes From 12 To 24 Inch', 'Free Freight Over $1,500', '10% Crypto & PayID Discount']}
+      intro={`Shopping for an electric balance bike in Australia? We stock ${bikes.length} kids electric balance bikes and e-BMX bikes from ${money(lo)} to ${money(hi)} AUD, from Apollo, GoBike, Flight Risk, YCF, DHZ and Wired Bikes. Start young riders on a 12 inch model and step up to 16, 20 and 24 inch e-bikes as they grow. Every listing shows price, motor power and key specs. Free freight over $500 and 10% off with crypto or PayID.`}
+      chips={['Price And Specs Shown', 'Sizes From 12 To 24 Inch', 'Free Freight Over $500', '10% Crypto & PayID Discount']}
       groups={[
         { id: 'small', heading: `Electric Balance Bikes Under ${money(1300)}`, blurb: 'Light electric balance bikes for toddlers and young kids learning balance and throttle control.', slugs: small.map((p) => p.slug) },
         { id: 'big', heading: 'Kids Electric BMX and Step-Up Electric Bikes', blurb: 'Larger kids and teen electric bikes with bigger motors and suspension for confident riders.', slugs: big.map((p) => p.slug) },
@@ -43,7 +43,7 @@ export default function ElectricBalanceBikesPage() {
         { href: '/blog/childrens-dirt-bike-electric-sizing-safety-guide/', label: 'Childrens dirt bike sizing and safety guide' },
       ]}
       faqs={[
-        { q: 'Where can I buy an electric balance bike in Australia?', a: `Electric Dirt Bike Australia sells kids electric balance bikes online from ${money(lo)} to ${money(hi)} AUD. Add the bike to your cart and pay by card, crypto or PayID. Free freight applies on orders over $1,500.` },
+        { q: 'Where can I buy an electric balance bike in Australia?', a: `Electric Dirt Bike Australia sells kids electric balance bikes online from ${money(lo)} to ${money(hi)} AUD. Add the bike to your cart and pay by card, crypto or PayID. Free freight applies on orders over $500.` },
         { q: 'How much does an electric balance bike cost?', a: `Our electric balance bikes start at ${money(lo)} for the Apollo RXF DNA 16 inch. Larger kids e-bikes and e-BMX bikes cost more, up to ${money(hi)}.` },
         { q: 'What size electric balance bike should I choose?', a: 'Choose by your child\'s height and confidence. 12 inch models suit the youngest riders, and 16, 20 and 24 inch models suit growing kids and teens. Check the listed age range and weight limit on each product page.' },
         { q: 'Are electric balance bikes safe for toddlers?', a: 'Pick a low-power model with a limited top speed, supervise riding, and always use a helmet and protective gear. Read the manufacturer manual before the first ride.' },

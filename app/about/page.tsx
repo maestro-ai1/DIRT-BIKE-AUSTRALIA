@@ -133,7 +133,7 @@ export default function AboutPage() {
             </h3>
 
             <p>
-              Shipping high-powered electric dirt bikes requires specialized handling. We partner with Australia&apos;s premier heavy-freight carriers equipped with hydraulic tailgate trucks. Each bike is securely bolted inside a steel-reinforced transit crate, ensuring it arrives at your home or depot in immaculate, showroom condition. All bike orders over $1,500 AUD include <strong>100% FREE freight</strong> across Australian mainland metropolitan and regional centers.
+              Shipping high-powered electric dirt bikes requires specialized handling. We partner with Australia&apos;s premier heavy-freight carriers equipped with hydraulic tailgate trucks. Each bike is securely bolted inside a steel-reinforced transit crate, ensuring it arrives at your home or depot in immaculate, showroom condition. All bike orders over $500 AUD include <strong>100% FREE freight</strong> across Australian mainland metropolitan and regional centers.
             </p>
           </div>
 

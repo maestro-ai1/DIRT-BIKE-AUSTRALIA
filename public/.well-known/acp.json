@@ -13,8 +13,8 @@
     "ordering": "human-assisted",
     "payment_methods": ["crypto-BTC", "crypto-USDT", "payid", "bank-transfer"],
     "currency": "AUD",
-    "minimum_order_usd": "500",
-    "free_shipping_threshold_usd": "1500"
+    "minimum_order_usd": "250",
+    "free_shipping_threshold_usd": "500"
   },
   "contact": {
     "whatsapp": "https://wa.me/61420128746",

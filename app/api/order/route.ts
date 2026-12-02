@@ -1,4 +1,5 @@
 ﻿import { NextResponse } from 'next/server';
+import { SHOP } from '@/src/config/site';
 import { after } from 'next/server';
 import { saveOrder } from '@/lib/orderStore';
 import { sendMail } from '@/lib/mailer';
@@ -28,6 +29,11 @@ export async function POST(request: Request) {
 
     if (!customerName || !items || items.length === 0) {
       return NextResponse.json({ error: 'Missing required order details' }, { status: 400 });
+    }
+
+    const itemsTotal = (items as Array<{ price?: number; qty?: number }>).reduce((s, i) => s + (Number(i.price) || 0) * (Number(i.qty) || 1), 0);
+    if (itemsTotal < SHOP.minOrder) {
+      return NextResponse.json({ error: `Minimum order is $${SHOP.minOrder} AUD` }, { status: 400 });
     }
 
     const orderRef = ref || generateOrderRef();

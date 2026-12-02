@@ -31,8 +31,8 @@ export default function CheapElectricDirtBikesPage() {
       crumbs={[{ name: 'Electric Dirt Bikes', href: '/electric-dirt-bikes/' }, { name: 'Cheap Electric Dirt Bikes' }]}
       eyebrow="Budget Electric Dirt Bikes"
       h1={seo.h1 as string}
-      intro={`Shopping for cheap electric dirt bikes? Our lowest-priced youth electric dirt bikes start at ${money(youthLo)}, and our lowest-priced adult electric dirt bike is ${money(adultLo)} AUD. Adult models in this range run up to ${money(adultHi)} for the Segway X260, and electric pit bikes start lower on our electric pit bikes page. We list real specifications and prices, with a 12-month warranty and free freight over $1,500. We do not sell unbranded budget bikes.`}
-      chips={['Prices Shown Up Front', '12-Month Warranty', 'Free Freight Over $1,500', '10% Crypto & PayID Discount']}
+      intro={`Shopping for cheap electric dirt bikes? Our lowest-priced youth electric dirt bikes start at ${money(youthLo)}, and our lowest-priced adult electric dirt bike is ${money(adultLo)} AUD. Adult models in this range run up to ${money(adultHi)} for the Segway X260, and electric pit bikes start lower on our electric pit bikes page. We list real specifications and prices, with a 12-month warranty and free freight over $500. We do not sell unbranded budget bikes.`}
+      chips={['Prices Shown Up Front', '12-Month Warranty', 'Free Freight Over $500', '10% Crypto & PayID Discount']}
       groups={[
         { id: 'youth', heading: 'Cheap Electric Dirt Bikes for Kids', blurb: 'Entry-level youth bikes for first-time riders on private property.', slugs: YOUTH },
         { id: 'teen', heading: 'Youth Racing Electric Dirt Bikes', blurb: 'Step-up youth bikes with quick-swap batteries and more power.', slugs: TEEN },

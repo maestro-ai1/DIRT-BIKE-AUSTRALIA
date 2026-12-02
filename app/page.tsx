@@ -69,8 +69,8 @@ const HOME_CATEGORIES = [
   { href: '/electric-motor-bikes/kids/', title: 'Kids Electric Bikes & Motorbikes', text: 'Childs electric motorcycles and childrens electric dirt bikes for ages 3–16.', img: '/images/categories/kids-electric-bikes-motorbikes.webp', alt: 'KTM SX-E 5 kids electric dirt bike for sale' },
   { href: '/electric-bikes/', title: 'Electric Bikes for Sale', text: 'Fat tyre e-bikes, Super73 e-motos, RTR bikes and road-legal electric mopeds in one place.', img: '/images/categories/electric-bikes-for-sale.webp', alt: 'Fatboy Harlem electric fat tyre bike for sale in Australia' },
   { href: '/electric-motor-bikes/commuter-mopeds/', title: 'Electric Mopeds', text: 'Road-legal, LAMS-approved electric mopeds and commuter e-bikes.', img: '/images/categories/electric-mopeds.webp', alt: 'NIU NQi GT road-registered electric moped' },
-  { href: '/electric-motor-bikes/rtr-ebike/', title: 'RTR eBike', text: 'RTR eBike range with prices, specs and free freight over $1,500.', img: '/images/categories/rtr-ebike.webp', alt: 'RTR eBike ETM RTR Sport electric bike for sale' },
-  { href: '/electric-balance-bikes/', title: 'Electric Balance Bikes', text: 'Kids electric balance bikes with adjustable speed, from $699 with free freight over $1,500.', img: '/images/categories/electric-balance-bikes.webp', alt: 'Apollo RXF electric balance bike for kids' },
+  { href: '/electric-motor-bikes/rtr-ebike/', title: 'RTR eBike', text: 'RTR eBike range with prices, specs and free freight over $500.', img: '/images/categories/rtr-ebike.webp', alt: 'RTR eBike ETM RTR Sport electric bike for sale' },
+  { href: '/electric-balance-bikes/', title: 'Electric Balance Bikes', text: 'Kids electric balance bikes with adjustable speed, from $699 with free freight over $500.', img: '/images/categories/electric-balance-bikes.webp', alt: 'Apollo RXF electric balance bike for kids' },
   { href: '/electric-motocross-bikes/', title: 'Electric Motocross Bikes', text: 'Competition electric motocross bikes including the Stark Varg and Sur-Ron Storm Bee MX.', img: '/images/categories/electric-motocross-bikes.webp', alt: 'Stark Varg electric motocross bike for sale' },
   { href: '/electric-fat-tyre-bikes/', title: 'Electric Fat Tyre Bikes', text: 'Fat tyre e-bikes and electric beach cruisers: ACE, Stubbie, Chubbie and Riptide.', img: '/images/categories/electric-fat-tyre-bikes.webp', alt: 'Stubbie fat tyre electric bike and beach cruiser' },
   { href: '/electric-mini-bikes/', title: 'Mini Electric Bikes', text: 'Compact mini e bikes with 16-inch wheels and a 48V 15Ah battery.', img: '/images/categories/mini-electric-bikes.webp', alt: 'Mini electric dirt bike for teens and smaller riders' },
@@ -157,7 +157,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
           <ul className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-2 text-xs text-slate-800">
             {[
-              { icon: Truck, title: 'Free Nationwide Freight', note: 'Bike orders over $1,500 AUD' },
+              { icon: Truck, title: 'Free Nationwide Freight', note: 'Bike orders over $500 AUD' },
               { icon: ShieldCheck, title: '12-Mo Factory Warranty', note: 'Genuine stock & statutory backing' },
               { icon: Zap, title: '10% Crypto & PayID Discount', note: 'Instant checkout discount on BTC/USDT' },
               { icon: Wrench, title: 'Mittagong NSW Workshop', note: 'Real technicians, parts & support' },
@@ -184,7 +184,7 @@ export default function HomePage() {
               Buy an Electric Dirt Bike in Australia
             </h2>
             <p className="text-xs sm:text-sm text-slate-700 mt-1.5 leading-relaxed">
-              Electric Dirt Bike Australia sells electric dirt bikes for sale online, along with electric motorbikes, kids electric bikes, e-bikes and electric mopeds. Every bike ships Australia-wide from our Mittagong NSW 2575 workshop with a 12-month Australian warranty and free freight on orders over $1,500. Choose a category to compare models and prices.
+              Electric Dirt Bike Australia sells electric dirt bikes for sale online, along with electric motorbikes, kids electric bikes, e-bikes and electric mopeds. Every bike ships Australia-wide from our Mittagong NSW 2575 workshop with a 12-month Australian warranty and free freight on orders over $500. Choose a category to compare models and prices.
             </p>
           </div>
           <SlideShow label="Bike categories slideshow" intervalMs={4500}>

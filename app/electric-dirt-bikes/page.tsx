@@ -137,7 +137,7 @@ export default function ElectricDirtBikesPage() {
             <div className="flex flex-wrap gap-4 pt-2 text-xs text-slate-300">
               <span className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
                 <CheckCircle className="w-4 h-4 text-emerald-400" />
-                Free Aus-Wide Freight Over $1,500
+                Free Aus-Wide Freight Over $500
               </span>
               <span className="flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
                 <ShieldCheck className="w-4 h-4 text-sky-400" />
@@ -186,7 +186,7 @@ export default function ElectricDirtBikesPage() {
               The most popular electric dirt bikes for sale in Australia are the <Link href="/shop/sur-ron-light-bee-x/" className="text-sky-600 hover:underline font-medium">Sur-Ron Light Bee X</Link> (50 kg, 75 km/h, $6,490 AUD), the <Link href="/shop/talaria-sting-r-mx4/" className="text-sky-600 hover:underline font-medium">Talaria Sting R MX4</Link> (sealed gearbox, 85 km/h, $7,290 AUD), and the <Link href="/shop/stark-varg-ex-80hp/" className="text-sky-600 hover:underline font-medium">Stark Varg EX 80HP</Link> for motocross competition ($18,990 AUD). For pure trail riding, the <Link href="/shop/e-ride-pro-sr/" className="text-sky-600 hover:underline font-medium">E-Ride Pro SR</Link> and <Link href="/shop/stealth-b-52-bomber/" className="text-sky-600 hover:underline font-medium">Stealth B-52 Bomber</Link> offer longer-range off-road performance across Australian terrain.
             </p>
             <p>
-              All electric dirt bikes purchased from Electric Dirt Bike Australia include <strong>free crate freight</strong> on orders over $1,500 AUD, a <strong>12-month Australian factory warranty</strong>, and expert after-sales support from our Mittagong NSW 2575 workshop. Prefer to buy with Bitcoin, USDT or Ethereum? Select Crypto at checkout for an instant <strong>10% discount</strong>.
+              All electric dirt bikes purchased from Electric Dirt Bike Australia include <strong>free crate freight</strong> on orders over $500 AUD, a <strong>12-month Australian factory warranty</strong>, and expert after-sales support from our Mittagong NSW 2575 workshop. Prefer to buy with Bitcoin, USDT or Ethereum? Select Crypto at checkout for an instant <strong>10% discount</strong>.
             </p>
             <div className="flex flex-wrap gap-2 pt-2">
               <Link href="/brands/" className="text-xs font-medium px-3 py-1.5 bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-sky-700 rounded-lg border border-slate-200 transition-colors">Browse All Brands →</Link>
