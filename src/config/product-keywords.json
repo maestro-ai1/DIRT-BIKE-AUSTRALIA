@@ -286,20 +286,23 @@
  },
  "rfn-ares-rally-pro": {
   "primary": {
-   "keyword": "RFN Ares Rally Pro",
-   "source": "name"
+   "keyword": "rfn ares rally",
+   "volume": 30,
+   "kd": 6,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "RFN Ares Rally Pro for sale",
-    "source": "name"
-   },
    {
     "keyword": "RFN Ares Rally Pro price",
     "source": "name"
    },
    {
     "keyword": "buy RFN Ares Rally Pro",
+    "source": "name"
+   },
+   {
+    "keyword": "RFN Ares Rally Pro for sale",
     "source": "name"
    },
    {
@@ -332,7 +335,20 @@
     "keyword": "RFN Ares Rally Pro finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "RFN Ares Rally Pro",
+   "title": "RFN Ares Rally Pro | $8,490",
+   "meta": "RFN Ares Rally Pro, motor 12,500 Watts, battery 74V 35Ah LG Chem Cells, $8,490 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the RFN Ares Rally Pro?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "talaria-xxx-black-edition": {
   "primary": {
@@ -516,20 +532,24 @@
  },
  "e-ride-pro-sr": {
   "primary": {
-   "keyword": "E-Ride Pro-SR",
-   "source": "name"
+   "keyword": "e ride pro sr",
+   "volume": 480,
+   "kd": 15,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "E-Ride Pro-SR for sale",
-    "source": "name"
-   },
    {
     "keyword": "E-Ride Pro-SR price",
     "source": "name"
    },
    {
     "keyword": "buy E-Ride Pro-SR",
+    "source": "name"
+   },
+   {
+    "keyword": "E-Ride Pro-SR for sale",
     "source": "name"
    },
    {
@@ -562,24 +582,41 @@
     "keyword": "E-Ride Pro-SR finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "E-Ride Pro-SR",
+   "title": "E-Ride Pro-SR | $9,990",
+   "meta": "E-Ride Pro-SR, motor 15,000 Watts, battery 72V 45Ah High-Discharge, $9,990 AUD. Order online, delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the E-Ride Pro-SR?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "rawrr-mantis-72v": {
   "primary": {
-   "keyword": "Rawrr Mantis 72V High-Output Trail Bike",
-   "source": "name"
+   "keyword": "rawrr mantis",
+   "volume": 320,
+   "kd": 21,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Rawrr Mantis 72V High-Output Trail Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Rawrr Mantis 72V High-Output Trail Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Rawrr Mantis 72V High-Output Trail Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Rawrr Mantis 72V High-Output Trail Bike for sale",
     "source": "name"
    },
    {
@@ -612,24 +649,41 @@
     "keyword": "Rawrr Mantis 72V High-Output Trail Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Rawrr Mantis 72V High-Output Trail Bike",
+   "title": "Rawrr Mantis 72V High-Output Trail Bike | $8,190",
+   "meta": "Rawrr Mantis 72V High-Output Trail Bike, motor 10,000 Watts, battery 72V 35Ah, $8,190 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Rawrr Mantis 72V High-Output Trail Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "talaria-dragon-enduro": {
   "primary": {
-   "keyword": "Talaria Dragon Full-Size Enduro",
-   "source": "name"
+   "keyword": "talaria dragon",
+   "volume": 50,
+   "kd": 27,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Talaria Dragon Full-Size Enduro for sale",
-    "source": "name"
-   },
    {
     "keyword": "Talaria Dragon Full-Size Enduro price",
     "source": "name"
    },
    {
     "keyword": "buy Talaria Dragon Full-Size Enduro",
+    "source": "name"
+   },
+   {
+    "keyword": "Talaria Dragon Full-Size Enduro for sale",
     "source": "name"
    },
    {
@@ -662,7 +716,20 @@
     "keyword": "Talaria Dragon Full-Size Enduro finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Talaria Dragon Full-Size Enduro",
+   "title": "Talaria Dragon Full-Size Enduro | $13,990",
+   "meta": "Talaria Dragon Full-Size Enduro, motor 28,000 Watts, battery 88V 58Ah High Discharge, $13,990 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Talaria Dragon Full-Size Enduro?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "sur-ron-storm-bee-enduro": {
   "primary": {
@@ -741,20 +808,24 @@
  },
  "segway-x260-dirt-ebike": {
   "primary": {
-   "keyword": "Segway Powersports X260 Electric Dirt eBike",
-   "source": "name"
+   "keyword": "segway x260",
+   "volume": 320,
+   "kd": 17,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Segway Powersports X260 Electric Dirt eBike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Segway Powersports X260 Electric Dirt eBike price",
     "source": "name"
    },
    {
     "keyword": "buy Segway Powersports X260 Electric Dirt eBike",
+    "source": "name"
+   },
+   {
+    "keyword": "Segway Powersports X260 Electric Dirt eBike for sale",
     "source": "name"
    },
    {
@@ -787,24 +858,41 @@
     "keyword": "Segway Powersports X260 Electric Dirt eBike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Segway X260: Segway Powersports X260 Electric Dirt eBike",
+   "title": "Segway X260: Dirt eBike | $6,790",
+   "meta": "Segway X260: Segway Powersports X260 Electric Dirt eBike, motor 5,000 Watts, battery 60V 32Ah Lithium-ion, $6,790 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Segway X260: how much is the Segway Powersports X260 Electric Dirt eBike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "segway-x160-compact": {
   "primary": {
-   "keyword": "Segway Powersports X160 Compact Youth Dirt Bike",
-   "source": "name"
+   "keyword": "segway x160",
+   "volume": 140,
+   "kd": 10,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Segway Powersports X160 Compact Youth Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Segway Powersports X160 Compact Youth Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Segway Powersports X160 Compact Youth Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Segway Powersports X160 Compact Youth Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -837,24 +925,41 @@
     "keyword": "Segway Powersports X160 Compact Youth Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Segway X160: Segway Powersports X160 Compact Youth Dirt Bike",
+   "title": "Segway X160: Compact | $4,690",
+   "meta": "Segway X160: Segway Powersports X160 Compact Youth Dirt Bike, motor 3,000 Watts, battery 48V 20Ah Lithium, $4,690 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Segway X160: how much is the Segway Powersports X160 Compact Youth Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "caofen-f80-dual-sport": {
   "primary": {
-   "keyword": "Caofen F80 Dual Sport Electric Dirt Bike",
-   "source": "name"
+   "keyword": "caofen f80",
+   "volume": 40,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Caofen F80 Dual Sport Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Caofen F80 Dual Sport Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Caofen F80 Dual Sport Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Caofen F80 Dual Sport Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -887,7 +992,20 @@
     "keyword": "Caofen F80 Dual Sport Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Caofen F80 Dual Sport Electric Dirt Bike",
+   "title": "Caofen F80 Dual Sport Electric Dirt Bike | $8,290",
+   "meta": "Caofen F80 Dual Sport Electric Dirt Bike, motor 8,000 Watts, battery 72V 48Ah Immersion Cooled, $8,290 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Caofen F80 Dual Sport Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "arctic-leopard-e-xe-880": {
   "primary": {
@@ -975,20 +1093,23 @@
  },
  "stealth-b-52-bomber": {
   "primary": {
-   "keyword": "Stealth B-52 Bomber Australian Electric Moto",
-   "source": "name"
+   "keyword": "stealth bomber electric bike",
+   "volume": 210,
+   "kd": 8,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Stealth B-52 Bomber Australian Electric Moto for sale",
-    "source": "name"
-   },
    {
     "keyword": "Stealth B-52 Bomber Australian Electric Moto price",
     "source": "name"
    },
    {
     "keyword": "buy Stealth B-52 Bomber Australian Electric Moto",
+    "source": "name"
+   },
+   {
+    "keyword": "Stealth B-52 Bomber Australian Electric Moto for sale",
     "source": "name"
    },
    {
@@ -1021,24 +1142,40 @@
     "keyword": "Stealth B-52 Bomber Australian Electric Moto finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Stealth Bomber Electric Bike: Stealth B-52 Bomber Australian Electric Moto",
+   "title": "Stealth Bomber Electric Bike: B-52 | $12,990",
+   "meta": "Stealth Bomber Electric Bike: Stealth B-52 Bomber Australian Electric Moto, motor 5,200 Watts, $12,990 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Stealth Bomber Electric Bike: how much is the Stealth B-52 Bomber Australian Electric Moto?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "stealth-f-37-trail-fighter": {
   "primary": {
-   "keyword": "Stealth F-37 Dual-Sport Trail Fighter",
-   "source": "name"
+   "keyword": "stealth electric bike",
+   "volume": 110,
+   "kd": 28,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Stealth F-37 Dual-Sport Trail Fighter for sale",
-    "source": "name"
-   },
    {
     "keyword": "Stealth F-37 Dual-Sport Trail Fighter price",
     "source": "name"
    },
    {
     "keyword": "buy Stealth F-37 Dual-Sport Trail Fighter",
+    "source": "name"
+   },
+   {
+    "keyword": "Stealth F-37 Dual-Sport Trail Fighter for sale",
     "source": "name"
    },
    {
@@ -1071,7 +1208,20 @@
     "keyword": "Stealth F-37 Dual-Sport Trail Fighter finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Stealth Electric Bike: Stealth F-37 Dual-Sport Trail Fighter",
+   "title": "Stealth Electric Bike: F-37 Trail Fighter | $10,490",
+   "meta": "Stealth Electric Bike: Stealth F-37 Dual-Sport Trail Fighter, motor 3,700 Watts, battery 2.0kWh Lithium Pack, $10,490 AUD. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Stealth Electric Bike: how much is the Stealth F-37 Dual-Sport Trail Fighter?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "super73-rx-mojave": {
   "primary": {
@@ -1141,20 +1291,24 @@
  },
  "super73-s2-adventure": {
   "primary": {
-   "keyword": "Super73-S2 Adventure Series Moto Cruiser",
-   "source": "name"
+   "keyword": "super73 s2",
+   "volume": 30,
+   "kd": 28,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Super73-S2 Adventure Series Moto Cruiser for sale",
-    "source": "name"
-   },
    {
     "keyword": "Super73-S2 Adventure Series Moto Cruiser price",
     "source": "name"
    },
    {
     "keyword": "buy Super73-S2 Adventure Series Moto Cruiser",
+    "source": "name"
+   },
+   {
+    "keyword": "Super73-S2 Adventure Series Moto Cruiser for sale",
     "source": "name"
    },
    {
@@ -1187,24 +1341,41 @@
     "keyword": "Super73-S2 Adventure Series Moto Cruiser finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Super73-S2 Adventure Series Moto Cruiser",
+   "title": "Super73-S2 Adventure Series Moto Cruiser | $4,990",
+   "meta": "Super73-S2 Adventure Series Moto Cruiser, motor 2,000 Watts peak, battery 960Wh Lithium-ion, $4,990 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Super73-S2 Adventure Series Moto Cruiser?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "velimotor-vmx08-carbon": {
   "primary": {
-   "keyword": "Velimotor VMX08 Ultra-Light Carbon Electric Dirt Bike",
-   "source": "name"
+   "keyword": "velimotor",
+   "volume": 20,
+   "kd": 22,
+   "intent": "N",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Velimotor VMX08 Ultra-Light Carbon Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Velimotor VMX08 Ultra-Light Carbon Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Velimotor VMX08 Ultra-Light Carbon Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Velimotor VMX08 Ultra-Light Carbon Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -1237,24 +1408,40 @@
     "keyword": "Velimotor VMX08 Ultra-Light Carbon Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Velimotor VMX08 Ultra-Light Carbon Electric Dirt Bike",
+   "title": "Velimotor: VMX08 Carbon | $7,990",
+   "meta": "Velimotor VMX08 Ultra-Light Carbon Electric Dirt Bike, motor 8,000 Watts, battery 72V 35Ah High Discharge, $7,990 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Velimotor VMX08 Ultra-Light Carbon Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "torrot-motocross-two-junior": {
   "primary": {
-   "keyword": "Torrot Motocross Two Electric Junior Dirt Bike",
-   "source": "name"
+   "keyword": "torrot motocross",
+   "volume": 20,
+   "kd": 9,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Torrot Motocross Two Electric Junior Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Torrot Motocross Two Electric Junior Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Torrot Motocross Two Electric Junior Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Torrot Motocross Two Electric Junior Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -1287,24 +1474,40 @@
     "keyword": "Torrot Motocross Two Electric Junior Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Torrot Motocross Two Electric Junior Dirt Bike",
+   "title": "Torrot Motocross Two Electric Junior Dirt Bike | $3,690",
+   "meta": "Torrot Motocross Two Electric Junior Dirt Bike, motor 1,500 Watts, battery 48V 10.4Ah LiNiCoMn quick-swap, $3,690 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Torrot Motocross Two Electric Junior Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "kuberg-ranger-multi-purpose": {
   "primary": {
-   "keyword": "Kuberg Ranger Multi-Purpose Electric Dirt Bike",
-   "source": "name"
+   "keyword": "kuberg ranger",
+   "volume": 20,
+   "kd": 10,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Kuberg Ranger Multi-Purpose Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Kuberg Ranger Multi-Purpose Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Kuberg Ranger Multi-Purpose Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Kuberg Ranger Multi-Purpose Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -1337,7 +1540,20 @@
     "keyword": "Kuberg Ranger Multi-Purpose Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Kuberg Ranger Multi-Purpose Electric Dirt Bike",
+   "title": "Kuberg Ranger Multi-Purpose Electric Dirt Bike | $7,690",
+   "meta": "Kuberg Ranger Multi-Purpose Electric Dirt Bike, motor 14,000 Watts, battery 48V 48Ah double battery pack, $7,690 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Kuberg Ranger Multi-Purpose Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "stark-varg-ex-80hp": {
   "primary": {
@@ -1512,20 +1728,24 @@
  },
  "sur-ron-storm-bee-mx": {
   "primary": {
-   "keyword": "Sur-Ron Storm Bee MX Track Edition",
-   "source": "name"
+   "keyword": "surron storm bee",
+   "volume": 880,
+   "kd": 17,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Sur-Ron Storm Bee MX Track Edition for sale",
-    "source": "name"
-   },
    {
     "keyword": "Sur-Ron Storm Bee MX Track Edition price",
     "source": "name"
    },
    {
     "keyword": "buy Sur-Ron Storm Bee MX Track Edition",
+    "source": "name"
+   },
+   {
+    "keyword": "Sur-Ron Storm Bee MX Track Edition for sale",
     "source": "name"
    },
    {
@@ -1558,7 +1778,20 @@
     "keyword": "Sur-Ron Storm Bee MX Track Edition finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Sur-Ron Storm Bee MX Track Edition",
+   "title": "Sur-Ron Storm Bee MX Track Edition | $14,490",
+   "meta": "Sur-Ron Storm Bee MX Track Edition, motor 22,500 Watts, battery 104V 55Ah, $14,490 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Sur-Ron Storm Bee MX Track Edition?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "velimotor-vmx12-motocross": {
   "primary": {
@@ -1728,20 +1961,23 @@
  },
  "72v-50ah-long-range-battery": {
   "primary": {
-   "keyword": "72V 50Ah Long-Range Touring Lithium Battery",
-   "source": "name"
+   "keyword": "72v 50ah battery",
+   "volume": 20,
+   "kd": 5,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "72V 50Ah Long-Range Touring Lithium Battery for sale",
-    "source": "name"
-   },
    {
     "keyword": "72V 50Ah Long-Range Touring Lithium Battery price",
     "source": "name"
    },
    {
     "keyword": "buy 72V 50Ah Long-Range Touring Lithium Battery",
+    "source": "name"
+   },
+   {
+    "keyword": "72V 50Ah Long-Range Touring Lithium Battery for sale",
     "source": "name"
    },
    {
@@ -1774,7 +2010,20 @@
     "keyword": "72V 50Ah Long-Range Touring Lithium Battery finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "72V 50Ah Battery: 72V 50Ah Long-Range Touring Lithium Battery",
+   "title": "72V 50Ah Battery: Long-Range Lithium | $2,590",
+   "meta": "72V 50Ah Battery: 72V 50Ah Long-Range Touring Lithium Battery, capacity 50Ah, weight 16.5 kg, $2,590 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "72V 50Ah Battery: how much is the 72V 50Ah Long-Range Touring Lithium Battery?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "60v-53ah-high-capacity-pack": {
   "primary": {
@@ -1828,20 +2077,23 @@
  },
  "84v-45ah-extreme-voltage-battery": {
   "primary": {
-   "keyword": "84V 45Ah Extreme Voltage Race Battery Pack",
-   "source": "name"
+   "keyword": "84v battery",
+   "volume": 20,
+   "kd": 23,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "84V 45Ah Extreme Voltage Race Battery Pack for sale",
-    "source": "name"
-   },
    {
     "keyword": "84V 45Ah Extreme Voltage Race Battery Pack price",
     "source": "name"
    },
    {
     "keyword": "buy 84V 45Ah Extreme Voltage Race Battery Pack",
+    "source": "name"
+   },
+   {
+    "keyword": "84V 45Ah Extreme Voltage Race Battery Pack for sale",
     "source": "name"
    },
    {
@@ -1874,7 +2126,20 @@
     "keyword": "84V 45Ah Extreme Voltage Race Battery Pack finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "84V Battery: 84V 45Ah Extreme Voltage Race Battery Pack",
+   "title": "84V Battery: 45Ah Race Pack | $2,790",
+   "meta": "84V Battery: 84V 45Ah Extreme Voltage Race Battery Pack, capacity 45Ah, fits Torp TC1000 / EBMX X-9000 / KO Nano, $2,790 AUD. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "84V Battery: how much is the 84V 45Ah Extreme Voltage Race Battery Pack?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "sur-ron-oem-60v-40ah-replacement": {
   "primary": {
@@ -1953,20 +2218,24 @@
  },
  "talaria-oem-60v-45ah-replacement": {
   "primary": {
-   "keyword": "Talaria Genuine OEM 60V 45Ah Replacement Battery",
-   "source": "name"
+   "keyword": "talaria battery",
+   "volume": 30,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Talaria Genuine OEM 60V 45Ah Replacement Battery for sale",
-    "source": "name"
-   },
    {
     "keyword": "Talaria Genuine OEM 60V 45Ah Replacement Battery price",
     "source": "name"
    },
    {
     "keyword": "buy Talaria Genuine OEM 60V 45Ah Replacement Battery",
+    "source": "name"
+   },
+   {
+    "keyword": "Talaria Genuine OEM 60V 45Ah Replacement Battery for sale",
     "source": "name"
    },
    {
@@ -1999,7 +2268,20 @@
     "keyword": "Talaria Genuine OEM 60V 45Ah Replacement Battery finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Talaria Battery: Talaria Genuine OEM 60V 45Ah Replacement Battery",
+   "title": "Talaria Battery: OEM 60V 45Ah | $1,890",
+   "meta": "Talaria Battery: Talaria Genuine OEM 60V 45Ah Replacement Battery, capacity 45Ah, weight 12.8 kg, $1,890 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Talaria Battery: how much is the Talaria Genuine OEM 60V 45Ah Replacement Battery?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "15a-fast-charger-60v-72v": {
   "primary": {
@@ -2069,20 +2351,23 @@
  },
  "20a-ultra-fast-pit-charger": {
   "primary": {
-   "keyword": "20A Ultra Fast Pit Charger with Variable Amperage",
-   "source": "name"
+   "keyword": "72v charger",
+   "volume": 20,
+   "kd": 1,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "20A Ultra Fast Pit Charger with Variable Amperage for sale",
-    "source": "name"
-   },
    {
     "keyword": "20A Ultra Fast Pit Charger with Variable Amperage price",
     "source": "name"
    },
    {
     "keyword": "buy 20A Ultra Fast Pit Charger with Variable Amperage",
+    "source": "name"
+   },
+   {
+    "keyword": "20A Ultra Fast Pit Charger with Variable Amperage for sale",
     "source": "name"
    },
    {
@@ -2115,24 +2400,40 @@
     "keyword": "20A Ultra Fast Pit Charger with Variable Amperage finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "72V Charger: 20A Ultra Fast Pit Charger with Variable Amperage",
+   "title": "72V Charger: 20A Ultra Fast | $490",
+   "meta": "72V Charger: 20A Ultra Fast Pit Charger with Variable Amperage, output up to 20 Amps Continuous, $490 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "72V Charger: how much is the 20A Ultra Fast Pit Charger with Variable Amperage?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "10a-compact-touring-charger": {
   "primary": {
-   "keyword": "10A Compact Touring Fast Charger with AU Plug",
-   "source": "name"
+   "keyword": "electric dirt bike charger",
+   "volume": 20,
+   "kd": 5,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "10A Compact Touring Fast Charger with AU Plug for sale",
-    "source": "name"
-   },
    {
     "keyword": "10A Compact Touring Fast Charger with AU Plug price",
     "source": "name"
    },
    {
     "keyword": "buy 10A Compact Touring Fast Charger with AU Plug",
+    "source": "name"
+   },
+   {
+    "keyword": "10A Compact Touring Fast Charger with AU Plug for sale",
     "source": "name"
    },
    {
@@ -2165,7 +2466,20 @@
     "keyword": "10A Compact Touring Fast Charger with AU Plug finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Electric Dirt Bike Charger: 10A Compact Touring Fast Charger with AU Plug",
+   "title": "Electric Dirt Bike Charger: 10A Compact | $240",
+   "meta": "Electric Dirt Bike Charger: 10A Compact Touring Fast Charger with AU Plug, weight 1.2 kg, current 10 Amps, $240 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Electric Dirt Bike Charger: how much is the 10A Compact Touring Fast Charger with AU Plug?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "battery-carry-backpack-harness": {
   "primary": {
@@ -2285,20 +2599,24 @@
  },
  "qs8-s-armoured-connector-kit": {
   "primary": {
-   "keyword": "Anti-Spark QS8-S Armoured Battery Connector Kit",
-   "source": "name"
+   "keyword": "qs8 connector",
+   "volume": 30,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Anti-Spark QS8-S Armoured Battery Connector Kit for sale",
-    "source": "name"
-   },
    {
     "keyword": "Anti-Spark QS8-S Armoured Battery Connector Kit price",
     "source": "name"
    },
    {
     "keyword": "buy Anti-Spark QS8-S Armoured Battery Connector Kit",
+    "source": "name"
+   },
+   {
+    "keyword": "Anti-Spark QS8-S Armoured Battery Connector Kit for sale",
     "source": "name"
    },
    {
@@ -2331,7 +2649,20 @@
     "keyword": "Anti-Spark QS8-S Armoured Battery Connector Kit finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "QS8 Connector: Anti-Spark QS8-S Armoured Battery Connector Kit",
+   "title": "QS8 Connector: S Armoured Kit | $45",
+   "meta": "QS8 Connector: Anti-Spark QS8-S Armoured Battery Connector Kit, current 150A Continuous / 300A Peak, $45 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "QS8 Connector: how much is the Anti-Spark QS8-S Armoured Battery Connector Kit?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "torp-tc500-controller": {
   "primary": {
@@ -2410,20 +2741,24 @@
  },
  "torp-tc1000-controller": {
   "primary": {
-   "keyword": "Torp TC1000 High-Power 1000A Bluetooth Controller",
-   "source": "name"
+   "keyword": "torp tc1000",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Torp TC1000 High-Power 1000A Bluetooth Controller for sale",
-    "source": "name"
-   },
    {
     "keyword": "Torp TC1000 High-Power 1000A Bluetooth Controller price",
     "source": "name"
    },
    {
     "keyword": "buy Torp TC1000 High-Power 1000A Bluetooth Controller",
+    "source": "name"
+   },
+   {
+    "keyword": "Torp TC1000 High-Power 1000A Bluetooth Controller for sale",
     "source": "name"
    },
    {
@@ -2456,7 +2791,20 @@
     "keyword": "Torp TC1000 High-Power 1000A Bluetooth Controller finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Torp TC1000 High-Power 1000A Bluetooth Controller",
+   "title": "Torp TC1000 High-Power 1000A Bluetooth Controller | $1,890",
+   "meta": "Torp TC1000 High-Power 1000A Bluetooth Controller, $1,890 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Torp TC1000 High-Power 1000A Bluetooth Controller?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ebmx-x-9000-controller": {
   "primary": {
@@ -2526,13 +2874,20 @@
  },
  "fastace-alx13rc-inverted-fork": {
   "primary": {
-   "keyword": "Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork",
-   "source": "name"
+   "keyword": "surron forks",
+   "volume": 260,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork for sale",
-    "source": "name"
+    "keyword": "fastace fork",
+    "volume": 10,
+    "kd": 12,
+    "intent": "N",
+    "source": "bank",
+    "focus": true
    },
    {
     "keyword": "Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork price",
@@ -2543,11 +2898,11 @@
     "source": "name"
    },
    {
-    "keyword": "Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork specs",
+    "keyword": "Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork for sale",
     "source": "name"
    },
    {
-    "keyword": "Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork warranty",
+    "keyword": "Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork specs",
     "source": "name"
    }
   ],
@@ -2572,24 +2927,46 @@
     "keyword": "Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Forks: Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork",
+   "title": "Surron Forks: Fastace ALX13RC | $1,190",
+   "meta": "Surron Forks: Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork, travel 200mm, weight 4.2 kg, $1,190 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Surron Forks: how much is the Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What should I check when shopping for fastace fork?",
+     "answer": "This listing is the Fastace ALX13RC 200mm Inverted Dual-Air Downhill Fork, with travel 200mm and weight 4.2 kg. Check the specifications on this page, or message us before ordering.",
+     "href": "/shop/",
+     "label": "Browse the full shop"
+    }
+   ]
+  }
  },
  "ext-ferro-36-inverted-fork": {
   "primary": {
-   "keyword": "EXT Ferro 36 Inverted Premium Enduro Fork",
-   "source": "name"
+   "keyword": "ext ferro 36",
+   "volume": 0,
+   "kd": 9,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "EXT Ferro 36 Inverted Premium Enduro Fork for sale",
-    "source": "name"
-   },
    {
     "keyword": "EXT Ferro 36 Inverted Premium Enduro Fork price",
     "source": "name"
    },
    {
     "keyword": "buy EXT Ferro 36 Inverted Premium Enduro Fork",
+    "source": "name"
+   },
+   {
+    "keyword": "EXT Ferro 36 Inverted Premium Enduro Fork for sale",
     "source": "name"
    },
    {
@@ -2622,24 +2999,41 @@
     "keyword": "EXT Ferro 36 Inverted Premium Enduro Fork finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "EXT Ferro 36 Inverted Premium Enduro Fork",
+   "title": "EXT Ferro 36 Inverted Premium Enduro Fork | $2,690",
+   "meta": "EXT Ferro 36 Inverted Premium Enduro Fork, travel 205mm, $2,690 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the EXT Ferro 36 Inverted Premium Enduro Fork?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "formula-cura-4-brake-kit": {
   "primary": {
-   "keyword": "Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit",
-   "source": "name"
+   "keyword": "formula cura 4",
+   "volume": 30,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit for sale",
-    "source": "name"
-   },
    {
     "keyword": "Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit price",
     "source": "name"
    },
    {
     "keyword": "buy Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit",
+    "source": "name"
+   },
+   {
+    "keyword": "Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit for sale",
     "source": "name"
    },
    {
@@ -2672,24 +3066,40 @@
     "keyword": "Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit",
+   "title": "Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit | $690",
+   "meta": "Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit, $690 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Formula Cura 4 Hydraulic 4-Piston Disc Brake Kit?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "magura-mt7-pro-brake-set": {
   "primary": {
-   "keyword": "Magura MT7 Pro 4-Piston Hydraulic Brake Set",
-   "source": "name"
+   "keyword": "magura mt7",
+   "volume": 320,
+   "kd": 22,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Magura MT7 Pro 4-Piston Hydraulic Brake Set for sale",
-    "source": "name"
-   },
    {
     "keyword": "Magura MT7 Pro 4-Piston Hydraulic Brake Set price",
     "source": "name"
    },
    {
     "keyword": "buy Magura MT7 Pro 4-Piston Hydraulic Brake Set",
+    "source": "name"
+   },
+   {
+    "keyword": "Magura MT7 Pro 4-Piston Hydraulic Brake Set for sale",
     "source": "name"
    },
    {
@@ -2722,7 +3132,20 @@
     "keyword": "Magura MT7 Pro 4-Piston Hydraulic Brake Set finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Magura MT7 Pro 4-Piston Hydraulic Brake Set",
+   "title": "Magura MT7 Pro 4-Piston Hydraulic Brake Set | $740",
+   "meta": "Magura MT7 Pro 4-Piston Hydraulic Brake Set, weight 255 grams per wheel, $740 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Magura MT7 Pro 4-Piston Hydraulic Brake Set?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "220mm-floating-rotor-kit": {
   "primary": {
@@ -2776,13 +3199,20 @@
  },
  "sm-pro-platinum-16-19-wheelset": {
   "primary": {
-   "keyword": "SM Pro Platinum 16/19 Wheelset with HD Spokes",
-   "source": "name"
+   "keyword": "surron wheels",
+   "volume": 50,
+   "kd": 4,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "SM Pro Platinum 16/19 Wheelset with HD Spokes for sale",
-    "source": "name"
+    "keyword": "sm pro wheels",
+    "volume": 210,
+    "kd": 16,
+    "intent": "N",
+    "source": "bank",
+    "focus": true
    },
    {
     "keyword": "SM Pro Platinum 16/19 Wheelset with HD Spokes price",
@@ -2793,11 +3223,11 @@
     "source": "name"
    },
    {
-    "keyword": "SM Pro Platinum 16/19 Wheelset with HD Spokes specs",
+    "keyword": "SM Pro Platinum 16/19 Wheelset with HD Spokes for sale",
     "source": "name"
    },
    {
-    "keyword": "SM Pro Platinum 16/19 Wheelset with HD Spokes warranty",
+    "keyword": "SM Pro Platinum 16/19 Wheelset with HD Spokes specs",
     "source": "name"
    }
   ],
@@ -2822,24 +3252,47 @@
     "keyword": "SM Pro Platinum 16/19 Wheelset with HD Spokes finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Wheels: SM Pro Platinum 16/19 Wheelset with HD Spokes",
+   "title": "Surron Wheels: SM Pro 16/19 | $1,290",
+   "meta": "Surron Wheels: SM Pro Platinum 16/19 Wheelset with HD Spokes, $1,290 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Surron Wheels: how much is the SM Pro Platinum 16/19 Wheelset with HD Spokes?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What should I check when shopping for sm pro wheels?",
+     "answer": "This listing is the SM Pro Platinum 16/19 Wheelset with HD Spokes. Check the specifications on this page, or message us before ordering.",
+     "href": "/shop/",
+     "label": "Browse the full shop"
+    }
+   ]
+  }
  },
  "kke-18-21-enduro-wheel-kit": {
   "primary": {
-   "keyword": "KKE 18/21 Full-Size Enduro Wheel & Tyre Conversion Kit",
-   "source": "name"
+   "keyword": "surron upgrades",
+   "volume": 90,
+   "kd": 6,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "KKE 18/21 Full-Size Enduro Wheel & Tyre Conversion Kit for sale",
-    "source": "name"
-   },
    {
     "keyword": "KKE 18/21 Full-Size Enduro Wheel & Tyre Conversion Kit price",
     "source": "name"
    },
    {
     "keyword": "buy KKE 18/21 Full-Size Enduro Wheel & Tyre Conversion Kit",
+    "source": "name"
+   },
+   {
+    "keyword": "KKE 18/21 Full-Size Enduro Wheel & Tyre Conversion Kit for sale",
     "source": "name"
    },
    {
@@ -2872,24 +3325,41 @@
     "keyword": "KKE 18/21 Full-Size Enduro Wheel & Tyre Conversion Kit finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Upgrades: KKE 18/21 Full-Size Enduro Wheel & Tyre Conversion Kit",
+   "title": "Surron Upgrades: KKE 18/21 Wheels | $1,090",
+   "meta": "Surron Upgrades: KKE 18/21 Full-Size Enduro Wheel & Tyre Conversion Kit, $1,090 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Surron Upgrades: how much is the KKE 18/21 Full-Size Enduro Wheel & Tyre Conversion Kit?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "did-420-nz3-gold-chain": {
   "primary": {
-   "keyword": "DID 420 NZ3 Gold Heavy-Duty Off-Road Racing Chain",
-   "source": "name"
+   "keyword": "did 420 chain",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "DID 420 NZ3 Gold Heavy-Duty Off-Road Racing Chain for sale",
-    "source": "name"
-   },
    {
     "keyword": "DID 420 NZ3 Gold Heavy-Duty Off-Road Racing Chain price",
     "source": "name"
    },
    {
     "keyword": "buy DID 420 NZ3 Gold Heavy-Duty Off-Road Racing Chain",
+    "source": "name"
+   },
+   {
+    "keyword": "DID 420 NZ3 Gold Heavy-Duty Off-Road Racing Chain for sale",
     "source": "name"
    },
    {
@@ -2922,24 +3392,40 @@
     "keyword": "DID 420 NZ3 Gold Heavy-Duty Off-Road Racing Chain finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "DID 420 Chain: DID 420 NZ3 Gold Heavy-Duty Off-Road Racing Chain",
+   "title": "DID 420 Chain: NZ3 Gold | $95",
+   "meta": "DID 420 Chain: DID 420 NZ3 Gold Heavy-Duty Off-Road Racing Chain, pitch 420, $95 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "DID 420 Chain: how much is the DID 420 NZ3 Gold Heavy-Duty Off-Road Racing Chain?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "warp9-54t-billet-sprocket": {
   "primary": {
-   "keyword": "Warp 9 54T CNC Billet Rear Sprocket",
-   "source": "name"
+   "keyword": "warp 9 sprocket",
+   "volume": 20,
+   "kd": 2,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Warp 9 54T CNC Billet Rear Sprocket for sale",
-    "source": "name"
-   },
    {
     "keyword": "Warp 9 54T CNC Billet Rear Sprocket price",
     "source": "name"
    },
    {
     "keyword": "buy Warp 9 54T CNC Billet Rear Sprocket",
+    "source": "name"
+   },
+   {
+    "keyword": "Warp 9 54T CNC Billet Rear Sprocket for sale",
     "source": "name"
    },
    {
@@ -2972,7 +3458,20 @@
     "keyword": "Warp 9 54T CNC Billet Rear Sprocket finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Warp 9 Sprocket: Warp 9 54T CNC Billet Rear Sprocket",
+   "title": "Warp 9 Sprocket: 54T Billet | $115",
+   "meta": "Warp 9 Sprocket: Warp 9 54T CNC Billet Rear Sprocket, size 54 Tooth, $115 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Warp 9 Sprocket: how much is the Warp 9 54T CNC Billet Rear Sprocket?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "warp9-58t-extreme-sprocket": {
   "primary": {
@@ -3026,20 +3525,24 @@
  },
  "heavy-duty-skid-plate": {
   "primary": {
-   "keyword": "Billet 5mm Heavy-Duty Aluminium Skid Plate",
-   "source": "name"
+   "keyword": "surron skid plate",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Billet 5mm Heavy-Duty Aluminium Skid Plate for sale",
-    "source": "name"
-   },
    {
     "keyword": "Billet 5mm Heavy-Duty Aluminium Skid Plate price",
     "source": "name"
    },
    {
     "keyword": "buy Billet 5mm Heavy-Duty Aluminium Skid Plate",
+    "source": "name"
+   },
+   {
+    "keyword": "Billet 5mm Heavy-Duty Aluminium Skid Plate for sale",
     "source": "name"
    },
    {
@@ -3072,24 +3575,40 @@
     "keyword": "Billet 5mm Heavy-Duty Aluminium Skid Plate finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Skid Plate: Billet 5mm Heavy-Duty Aluminium Skid Plate",
+   "title": "Surron Skid Plate: 5mm Billet | $195",
+   "meta": "Surron Skid Plate: Billet 5mm Heavy-Duty Aluminium Skid Plate, $195 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Surron Skid Plate: how much is the Billet 5mm Heavy-Duty Aluminium Skid Plate?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "cnc-wide-gripper-footpegs": {
   "primary": {
-   "keyword": "CNC Aircraft Alloy Wide Gripper Footpegs",
-   "source": "name"
+   "keyword": "surron footpegs",
+   "volume": 0,
+   "kd": 2,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "CNC Aircraft Alloy Wide Gripper Footpegs for sale",
-    "source": "name"
-   },
    {
     "keyword": "CNC Aircraft Alloy Wide Gripper Footpegs price",
     "source": "name"
    },
    {
     "keyword": "buy CNC Aircraft Alloy Wide Gripper Footpegs",
+    "source": "name"
+   },
+   {
+    "keyword": "CNC Aircraft Alloy Wide Gripper Footpegs for sale",
     "source": "name"
    },
    {
@@ -3122,24 +3641,41 @@
     "keyword": "CNC Aircraft Alloy Wide Gripper Footpegs finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Footpegs: CNC Aircraft Alloy Wide Gripper Footpegs",
+   "title": "Surron Footpegs: CNC Wide | $135",
+   "meta": "Surron Footpegs: CNC Aircraft Alloy Wide Gripper Footpegs, fits Sur-Ron, Talaria, Segway, $135 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Surron Footpegs: how much is the CNC Aircraft Alloy Wide Gripper Footpegs?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "warp9-direct-mount-riser": {
   "primary": {
-   "keyword": "Warp 9 Direct-Mount Handlebar Riser & Stem Lock",
-   "source": "name"
+   "keyword": "warp 9 riser",
+   "volume": 10,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Warp 9 Direct-Mount Handlebar Riser & Stem Lock for sale",
-    "source": "name"
-   },
    {
     "keyword": "Warp 9 Direct-Mount Handlebar Riser & Stem Lock price",
     "source": "name"
    },
    {
     "keyword": "buy Warp 9 Direct-Mount Handlebar Riser & Stem Lock",
+    "source": "name"
+   },
+   {
+    "keyword": "Warp 9 Direct-Mount Handlebar Riser & Stem Lock for sale",
     "source": "name"
    },
    {
@@ -3172,24 +3708,40 @@
     "keyword": "Warp 9 Direct-Mount Handlebar Riser & Stem Lock finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Warp 9 Riser: Warp 9 Direct-Mount Handlebar Riser & Stem Lock",
+   "title": "Warp 9 Riser: Direct Mount | $145",
+   "meta": "Warp 9 Riser: Warp 9 Direct-Mount Handlebar Riser & Stem Lock, $145 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Warp 9 Riser: how much is the Warp 9 Direct-Mount Handlebar Riser & Stem Lock?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "baja-designs-squadron-headlight": {
   "primary": {
-   "keyword": "Baja Designs Squadron Pro LED High-Output Headlight Kit",
-   "source": "name"
+   "keyword": "baja designs squadron",
+   "volume": 20,
+   "kd": 6,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Baja Designs Squadron Pro LED High-Output Headlight Kit for sale",
-    "source": "name"
-   },
    {
     "keyword": "Baja Designs Squadron Pro LED High-Output Headlight Kit price",
     "source": "name"
    },
    {
     "keyword": "buy Baja Designs Squadron Pro LED High-Output Headlight Kit",
+    "source": "name"
+   },
+   {
+    "keyword": "Baja Designs Squadron Pro LED High-Output Headlight Kit for sale",
     "source": "name"
    },
    {
@@ -3222,24 +3774,41 @@
     "keyword": "Baja Designs Squadron Pro LED High-Output Headlight Kit finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Baja Designs Squadron Pro LED High-Output Headlight Kit",
+   "title": "Baja Designs Squadron: Pro LED | $360",
+   "meta": "Baja Designs Squadron Pro LED High-Output Headlight Kit, output 4,600 Lumens utilizing 4 Cree LEDs, $360 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Baja Designs Squadron Pro LED High-Output Headlight Kit?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "acerbis-x-factory-handguards": {
   "primary": {
-   "keyword": "Acerbis X-Factory Heavy Duty Aluminium Handguards",
-   "source": "name"
+   "keyword": "acerbis x factory handguards",
+   "volume": 30,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Acerbis X-Factory Heavy Duty Aluminium Handguards for sale",
-    "source": "name"
-   },
    {
     "keyword": "Acerbis X-Factory Heavy Duty Aluminium Handguards price",
     "source": "name"
    },
    {
     "keyword": "buy Acerbis X-Factory Heavy Duty Aluminium Handguards",
+    "source": "name"
+   },
+   {
+    "keyword": "Acerbis X-Factory Heavy Duty Aluminium Handguards for sale",
     "source": "name"
    },
    {
@@ -3272,24 +3841,40 @@
     "keyword": "Acerbis X-Factory Heavy Duty Aluminium Handguards finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Acerbis X Factory Handguards: Acerbis X-Factory Heavy Duty Aluminium Handguards",
+   "title": "Acerbis X Factory Handguards: Aluminium | $155",
+   "meta": "Acerbis X Factory Handguards: Acerbis X-Factory Heavy Duty Aluminium Handguards, $155 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Acerbis X Factory Handguards: how much is the Acerbis X-Factory Heavy Duty Aluminium Handguards?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "dunlop-geomax-dirt-tyre-set": {
   "primary": {
-   "keyword": "Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo",
-   "source": "name"
+   "keyword": "dunlop geomax",
+   "volume": 20,
+   "kd": 8,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo for sale",
-    "source": "name"
-   },
    {
     "keyword": "Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo price",
     "source": "name"
    },
    {
     "keyword": "buy Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo",
+    "source": "name"
+   },
+   {
+    "keyword": "Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo for sale",
     "source": "name"
    },
    {
@@ -3322,24 +3907,40 @@
     "keyword": "Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo",
+   "title": "Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo | $240",
+   "meta": "Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo, $240 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Dunlop Geomax MX33 Off-Road Tyre & HD Tube Combo?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "maxxis-maxxcross-tyre-combo": {
   "primary": {
-   "keyword": "Maxxis Maxxcross IT Desert & Hardpack Tyre Combo",
-   "source": "name"
+   "keyword": "maxxis maxxcross",
+   "volume": 20,
+   "kd": 6,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Maxxis Maxxcross IT Desert & Hardpack Tyre Combo for sale",
-    "source": "name"
-   },
    {
     "keyword": "Maxxis Maxxcross IT Desert & Hardpack Tyre Combo price",
     "source": "name"
    },
    {
     "keyword": "buy Maxxis Maxxcross IT Desert & Hardpack Tyre Combo",
+    "source": "name"
+   },
+   {
+    "keyword": "Maxxis Maxxcross IT Desert & Hardpack Tyre Combo for sale",
     "source": "name"
    },
    {
@@ -3372,24 +3973,40 @@
     "keyword": "Maxxis Maxxcross IT Desert & Hardpack Tyre Combo finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Maxxis Maxxcross IT Desert & Hardpack Tyre Combo",
+   "title": "Maxxis Maxxcross IT Desert & Hardpack Tyre Combo | $230",
+   "meta": "Maxxis Maxxcross IT Desert & Hardpack Tyre Combo, $230 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Maxxis Maxxcross IT Desert & Hardpack Tyre Combo?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "heavy-duty-folding-loading-ramp": {
   "primary": {
-   "keyword": "Heavy Duty Folding Aluminium Loading Ramp",
-   "source": "name"
+   "keyword": "motorbike loading ramp",
+   "volume": 140,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Heavy Duty Folding Aluminium Loading Ramp for sale",
-    "source": "name"
-   },
    {
     "keyword": "Heavy Duty Folding Aluminium Loading Ramp price",
     "source": "name"
    },
    {
     "keyword": "buy Heavy Duty Folding Aluminium Loading Ramp",
+    "source": "name"
+   },
+   {
+    "keyword": "Heavy Duty Folding Aluminium Loading Ramp for sale",
     "source": "name"
    },
    {
@@ -3422,17 +4039,36 @@
     "keyword": "Heavy Duty Folding Aluminium Loading Ramp finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Motorbike Loading Ramp: Heavy Duty Folding Aluminium Loading Ramp",
+   "title": "Motorbike Loading Ramp: Folding 340kg | $165",
+   "meta": "Motorbike Loading Ramp: Heavy Duty Folding Aluminium Loading Ramp, capacity 340 kg, $165 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Motorbike Loading Ramp: how much is the Heavy Duty Folding Aluminium Loading Ramp?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "pro-taper-pillow-top-grips": {
   "primary": {
-   "keyword": "Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs",
-   "source": "name"
+   "keyword": "pro taper grips",
+   "volume": 1000,
+   "kd": 9,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs for sale",
-    "source": "name"
+    "keyword": "pro taper pillow top grips",
+    "volume": 50,
+    "kd": 7,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs price",
@@ -3443,11 +4079,11 @@
     "source": "name"
    },
    {
-    "keyword": "Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs specs",
+    "keyword": "Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs for sale",
     "source": "name"
    },
    {
-    "keyword": "Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs warranty",
+    "keyword": "Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs specs",
     "source": "name"
    }
   ],
@@ -3472,17 +4108,43 @@
     "keyword": "Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Pro Taper Grips: Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs",
+   "title": "Pro Taper Grips: Pillow Top | $35",
+   "meta": "Pro Taper Grips: Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs, $35 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Pro Taper Grips: how much is the Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What should I check when shopping for pro taper pillow top grips?",
+     "answer": "This listing is the Pro Taper 7/8 Pillow Top Moto Grips & Bar End Plugs. Check the specifications on this page, or message us before ordering.",
+     "href": "/shop/",
+     "label": "Browse the full shop"
+    }
+   ]
+  }
  },
  "razor-mx650-electric-kids": {
   "primary": {
-   "keyword": "Razor MX650 Electric Kids Dirt Rocket",
-   "source": "name"
+   "keyword": "razor electric dirt bike",
+   "volume": 320,
+   "kd": 10,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Razor MX650 Electric Kids Dirt Rocket for sale",
-    "source": "name"
+    "keyword": "razor mx650",
+    "volume": 720,
+    "kd": 17,
+    "intent": "I",
+    "source": "bank",
+    "focus": true
    },
    {
     "keyword": "Razor MX650 Electric Kids Dirt Rocket price",
@@ -3493,11 +4155,11 @@
     "source": "name"
    },
    {
-    "keyword": "Razor MX650 Electric Kids Dirt Rocket specs",
+    "keyword": "Razor MX650 Electric Kids Dirt Rocket for sale",
     "source": "name"
    },
    {
-    "keyword": "Razor MX650 Electric Kids Dirt Rocket warranty",
+    "keyword": "Razor MX650 Electric Kids Dirt Rocket specs",
     "source": "name"
    }
   ],
@@ -3522,17 +4184,43 @@
     "keyword": "Razor MX650 Electric Kids Dirt Rocket finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Razor Electric Dirt Bike: Razor MX650 Electric Kids Dirt Rocket",
+   "title": "Razor Electric Dirt Bike: MX650 | $899",
+   "meta": "Razor Electric Dirt Bike: Razor MX650 Electric Kids Dirt Rocket, motor 650 Watts, battery 36V 12Ah Sealed Lead-Acid, $899 AUD. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Razor Electric Dirt Bike: how much is the Razor MX650 Electric Kids Dirt Rocket?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What should I check when shopping for razor mx650?",
+     "answer": "This listing is the Razor MX650 Electric Kids Dirt Rocket, with motor 650 Watts and battery 36V 12Ah Sealed Lead-Acid. Check the specifications on this page, or message us before ordering.",
+     "href": "/shop/",
+     "label": "Browse the full shop"
+    }
+   ]
+  }
  },
  "ktm-sx-e-5-youth-electric": {
   "primary": {
-   "keyword": "KTM SX-E 5 Youth Electric Motocross",
-   "source": "name"
+   "keyword": "ktm electric kids bike",
+   "volume": 70,
+   "kd": 25,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "KTM SX-E 5 Youth Electric Motocross for sale",
-    "source": "name"
+    "keyword": "ktm sx e5",
+    "volume": 30,
+    "kd": 0,
+    "intent": "-",
+    "source": "bank",
+    "focus": true
    },
    {
     "keyword": "KTM SX-E 5 Youth Electric Motocross price",
@@ -3543,11 +4231,11 @@
     "source": "name"
    },
    {
-    "keyword": "KTM SX-E 5 Youth Electric Motocross specs",
+    "keyword": "KTM SX-E 5 Youth Electric Motocross for sale",
     "source": "name"
    },
    {
-    "keyword": "KTM SX-E 5 Youth Electric Motocross warranty",
+    "keyword": "KTM SX-E 5 Youth Electric Motocross specs",
     "source": "name"
    }
   ],
@@ -3572,7 +4260,26 @@
     "keyword": "KTM SX-E 5 Youth Electric Motocross finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "KTM Electric Kids Bike: KTM SX-E 5 Youth Electric Motocross",
+   "title": "KTM Electric Kids Bike: SX-E 5 | $7,990",
+   "meta": "KTM Electric Kids Bike: KTM SX-E 5 Youth Electric Motocross, motor 1,100 Watts, battery 48V 2.6Ah Lithium-ion, $7,990 AUD. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "KTM Electric Kids Bike: how much is the KTM SX-E 5 Youth Electric Motocross?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What should I check when shopping for ktm sx e5?",
+     "answer": "This listing is the KTM SX-E 5 Youth Electric Motocross, with motor 1,100 Watts and battery 48V 2.6Ah Lithium-ion. Check the specifications on this page, or message us before ordering.",
+     "href": "/shop/",
+     "label": "Browse the full shop"
+    }
+   ]
+  }
  },
  "husqvarna-ee-5-youth-electric": {
   "primary": {
@@ -3651,13 +4358,20 @@
  },
  "oset-20-0-racing-junior": {
   "primary": {
-   "keyword": "OSET 20.0 Racing Junior Electric Trials Bike",
-   "source": "name"
+   "keyword": "oset electric bike",
+   "volume": 90,
+   "kd": 6,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "OSET 20.0 Racing Junior Electric Trials Bike for sale",
-    "source": "name"
+    "keyword": "oset 20",
+    "volume": 20,
+    "kd": 0,
+    "intent": "-",
+    "source": "bank",
+    "focus": true
    },
    {
     "keyword": "OSET 20.0 Racing Junior Electric Trials Bike price",
@@ -3668,11 +4382,11 @@
     "source": "name"
    },
    {
-    "keyword": "OSET 20.0 Racing Junior Electric Trials Bike specs",
+    "keyword": "OSET 20.0 Racing Junior Electric Trials Bike for sale",
     "source": "name"
    },
    {
-    "keyword": "OSET 20.0 Racing Junior Electric Trials Bike warranty",
+    "keyword": "OSET 20.0 Racing Junior Electric Trials Bike specs",
     "source": "name"
    }
   ],
@@ -3697,7 +4411,26 @@
     "keyword": "OSET 20.0 Racing Junior Electric Trials Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "OSET Electric Bike: OSET 20.0 Racing Junior Electric Trials Bike",
+   "title": "OSET Electric Bike: 20.0 Racing | $4,290",
+   "meta": "OSET Electric Bike: OSET 20.0 Racing Junior Electric Trials Bike, motor 600 Watts, battery 24V 20Ah Lithium-ion, $4,290 AUD. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "OSET Electric Bike: how much is the OSET 20.0 Racing Junior Electric Trials Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What should I check when shopping for oset 20?",
+     "answer": "This listing is the OSET 20.0 Racing Junior Electric Trials Bike, with motor 600 Watts and battery 24V 20Ah Lithium-ion. Check the specifications on this page, or message us before ordering.",
+     "href": "/shop/",
+     "label": "Browse the full shop"
+    }
+   ]
+  }
  },
  "edba-moto-50-kids-beginner": {
   "primary": {
@@ -3751,20 +4484,24 @@
  },
  "rtr-ebike-pro-commuter": {
   "primary": {
-   "keyword": "RTR eBike Pro Electric Bike",
-   "source": "name"
+   "keyword": "rtr pro",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "RTR eBike Pro Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "RTR eBike Pro Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy RTR eBike Pro Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "RTR eBike Pro Electric Bike for sale",
     "source": "name"
    },
    {
@@ -3797,7 +4534,20 @@
     "keyword": "RTR eBike Pro Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "RTR Pro: RTR eBike Pro Electric Bike",
+   "title": "RTR Pro: Commuter | $3,490",
+   "meta": "RTR Pro: RTR eBike Pro Electric Bike, battery 72V 25Ah, weight 80 kg, $3,490 AUD. Order online, delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "RTR Pro: how much is the RTR eBike Pro Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "rtr-ebike-s-classic": {
   "primary": {
@@ -3851,20 +4601,24 @@
  },
  "niu-nqi-gt-electric-moped": {
   "primary": {
-   "keyword": "NIU NQi GT Electric Moped",
-   "source": "name"
+   "keyword": "niu nqi gt",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "NIU NQi GT Electric Moped for sale",
-    "source": "name"
-   },
    {
     "keyword": "NIU NQi GT Electric Moped price",
     "source": "name"
    },
    {
     "keyword": "buy NIU NQi GT Electric Moped",
+    "source": "name"
+   },
+   {
+    "keyword": "NIU NQi GT Electric Moped for sale",
     "source": "name"
    },
    {
@@ -3897,24 +4651,41 @@
     "keyword": "NIU NQi GT Electric Moped finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "NIU NQi GT Electric Moped",
+   "title": "NIU NQi GT Electric Moped | $5,990",
+   "meta": "NIU NQi GT Electric Moped, motor 3,000 Watts, battery 72V 26Ah Dual Removable Lithium, $5,990 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the NIU NQi GT Electric Moped?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "super-soco-cpx-electric-moped": {
   "primary": {
-   "keyword": "Super Soco CPx Electric Moped",
-   "source": "name"
+   "keyword": "super soco cpx",
+   "volume": 40,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Super Soco CPx Electric Moped for sale",
-    "source": "name"
-   },
    {
     "keyword": "Super Soco CPx Electric Moped price",
     "source": "name"
    },
    {
     "keyword": "buy Super Soco CPx Electric Moped",
+    "source": "name"
+   },
+   {
+    "keyword": "Super Soco CPx Electric Moped for sale",
     "source": "name"
    },
    {
@@ -3947,24 +4718,41 @@
     "keyword": "Super Soco CPx Electric Moped finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Super Soco CPx Electric Moped",
+   "title": "Super Soco CPx Electric Moped | $5,490",
+   "meta": "Super Soco CPx Electric Moped, motor 3,000 Watts, battery 60V 30Ah Removable Lithium, $5,490 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Super Soco CPx Electric Moped?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "vmoto-soco-tc-max-electric": {
   "primary": {
-   "keyword": "Vmoto Soco TC-Max Electric Motorcycle",
-   "source": "name"
+   "keyword": "vmoto soco tc max",
+   "volume": 10,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Vmoto Soco TC-Max Electric Motorcycle for sale",
-    "source": "name"
-   },
    {
     "keyword": "Vmoto Soco TC-Max Electric Motorcycle price",
     "source": "name"
    },
    {
     "keyword": "buy Vmoto Soco TC-Max Electric Motorcycle",
+    "source": "name"
+   },
+   {
+    "keyword": "Vmoto Soco TC-Max Electric Motorcycle for sale",
     "source": "name"
    },
    {
@@ -3997,7 +4785,20 @@
     "keyword": "Vmoto Soco TC-Max Electric Motorcycle finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Vmoto Soco TC-Max Electric Motorcycle",
+   "title": "Vmoto Soco TC-Max Electric Motorcycle | $8,990",
+   "meta": "Vmoto Soco TC-Max Electric Motorcycle, motor 5,000 Watts, battery 72V Dual Removable 4.8kWh Total, $8,990 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Vmoto Soco TC-Max Electric Motorcycle?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ace-adventure-fat-tyre-electric-bike": {
   "primary": {
@@ -4051,20 +4852,23 @@
  },
  "ace-pro-dual-suspension-fat-tyre-electric-bike": {
   "primary": {
-   "keyword": "ACE PRO Electric Bike",
-   "source": "name"
+   "keyword": "fat tyre electric mountain bike",
+   "volume": 70,
+   "kd": 13,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "ACE PRO Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "ACE PRO Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy ACE PRO Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "ACE PRO Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4097,24 +4901,41 @@
     "keyword": "ACE PRO Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Fat Tyre Electric Mountain Bike: ACE PRO Electric Bike",
+   "title": "Fat Tyre Electric Mountain Bike: ACE PRO | $3,990",
+   "meta": "Fat Tyre Electric Mountain Bike: ACE PRO Electric Bike, motor 250W continuous, battery 48V 25Ah, $3,990 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Fat Tyre Electric Mountain Bike: how much is the ACE PRO Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ace-x-demon-dual-motor-fat-electric-bike": {
   "primary": {
-   "keyword": "ACE-X Demon S5 Dual Electric Bike",
-   "source": "name"
+   "keyword": "ace x demon",
+   "volume": 40,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "ACE-X Demon S5 Dual Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "ACE-X Demon S5 Dual Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy ACE-X Demon S5 Dual Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "ACE-X Demon S5 Dual Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4147,7 +4968,20 @@
     "keyword": "ACE-X Demon S5 Dual Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "ACE-X Demon S5 Dual Electric Bike",
+   "title": "ACE-X Demon S5 Dual Electric Bike | $4,990",
+   "meta": "ACE-X Demon S5 Dual Electric Bike, motor 1,000W, battery 52V 25Ah, $4,990 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the ACE-X Demon S5 Dual Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ace-mini-electric-fat-bike": {
   "primary": {
@@ -4201,20 +5035,23 @@
  },
  "ace-x-mini-pro-electric-bike": {
   "primary": {
-   "keyword": "ACE-X Mini PRO Electric Bike",
-   "source": "name"
+   "keyword": "mini electric bike for adults",
+   "volume": 70,
+   "kd": 25,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "ACE-X Mini PRO Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "ACE-X Mini PRO Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy ACE-X Mini PRO Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "ACE-X Mini PRO Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4247,7 +5084,20 @@
     "keyword": "ACE-X Mini PRO Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Mini Electric Bike for Adults: ACE-X Mini PRO Electric Bike",
+   "title": "Mini Electric Bike for Adults: ACE-X Mini PRO | $2,990",
+   "meta": "Mini Electric Bike for Adults: ACE-X Mini PRO Electric Bike, motor 250W continuous, battery 48V 15Ah, $2,990 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Mini Electric Bike for Adults: how much is the ACE-X Mini PRO Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "chubbie-v3-electric-beach-cruiser": {
   "primary": {
@@ -4335,20 +5185,23 @@
  },
  "chubbie-s-v3-electric-beach-cruiser": {
   "primary": {
-   "keyword": "CHUBBIE-S 3 Electric Bike",
-   "source": "name"
+   "keyword": "ladies electric cruiser bike",
+   "volume": 50,
+   "kd": 9,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "CHUBBIE-S 3 Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "CHUBBIE-S 3 Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy CHUBBIE-S 3 Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "CHUBBIE-S 3 Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4381,17 +5234,36 @@
     "keyword": "CHUBBIE-S 3 Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Ladies Electric Cruiser Bike: CHUBBIE-S 3 Electric Bike",
+   "title": "Ladies Electric Cruiser Bike: CHUBBIE-S 3 | $3,490",
+   "meta": "Ladies Electric Cruiser Bike: CHUBBIE-S 3 Electric Bike, motor 250W continuous, battery 48V 20Ah, $3,490 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Ladies Electric Cruiser Bike: how much is the CHUBBIE-S 3 Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "the-original-stubbie-fat-tyre-electric-bike": {
   "primary": {
-   "keyword": "Stubbie S3 Electric Bike",
-   "source": "name"
+   "keyword": "stubbie ebike",
+   "volume": 70,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Stubbie S3 Electric Bike for sale",
-    "source": "name"
+    "keyword": "original stubbie",
+    "volume": 0,
+    "kd": 8,
+    "intent": "T",
+    "source": "bank"
    },
    {
     "keyword": "Stubbie S3 Electric Bike price",
@@ -4402,11 +5274,11 @@
     "source": "name"
    },
    {
-    "keyword": "Stubbie S3 Electric Bike specs",
+    "keyword": "Stubbie S3 Electric Bike for sale",
     "source": "name"
    },
    {
-    "keyword": "Stubbie S3 Electric Bike warranty",
+    "keyword": "Stubbie S3 Electric Bike specs",
     "source": "name"
    }
   ],
@@ -4431,7 +5303,26 @@
     "keyword": "Stubbie S3 Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Stubbie eBike: Stubbie S3 Electric Bike",
+   "title": "Stubbie eBike: S3 | $2,590",
+   "meta": "Stubbie eBike: Stubbie S3 Electric Bike, motor 250W continuous, battery 48V 15Ah, $2,590 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Stubbie eBike: how much is the Stubbie S3 Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What should I check when shopping for original stubbie?",
+     "answer": "This listing is the Stubbie S3 Electric Bike, with motor 250W continuous and battery 48V 15Ah. Check the specifications on this page, or message us before ordering.",
+     "href": "/shop/",
+     "label": "Browse the full shop"
+    }
+   ]
+  }
  },
  "the-original-stubbie-s-electric-bike": {
   "primary": {
@@ -4485,20 +5376,24 @@
  },
  "riptide-electric-beach-cruiser-bike": {
   "primary": {
-   "keyword": "RIPTIDE 3 Electric Bike",
-   "source": "name"
+   "keyword": "riptide ebike",
+   "volume": 10,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "RIPTIDE 3 Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "RIPTIDE 3 Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy RIPTIDE 3 Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "RIPTIDE 3 Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4531,24 +5426,40 @@
     "keyword": "RIPTIDE 3 Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Riptide eBike: RIPTIDE 3 Electric Bike",
+   "title": "Riptide eBike: RIPTIDE 3 | $2,190",
+   "meta": "Riptide eBike: RIPTIDE 3 Electric Bike, motor 250W continuous, battery 48V 15Ah, $2,190 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Riptide eBike: how much is the RIPTIDE 3 Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "riptide-s-electric-beach-cruiser-bike": {
   "primary": {
-   "keyword": "RIPTIDE-S 3 Electric Bike",
-   "source": "name"
+   "keyword": "ebikes cruiser",
+   "volume": 110,
+   "kd": 15,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "RIPTIDE-S 3 Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "RIPTIDE-S 3 Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy RIPTIDE-S 3 Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "RIPTIDE-S 3 Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4581,24 +5492,41 @@
     "keyword": "RIPTIDE-S 3 Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "eBikes Cruiser: RIPTIDE-S 3 Electric Bike",
+   "title": "eBikes Cruiser: RIPTIDE-S 3 | $2,690",
+   "meta": "eBikes Cruiser: RIPTIDE-S 3 Electric Bike, motor 250W continuous, battery 48V 15Ah, $2,690 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "eBikes Cruiser: how much is the RIPTIDE-S 3 Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "evo-racing-16-electric-bike": {
   "primary": {
-   "keyword": "EVO Racing 16\" Electric Bike",
-   "source": "name"
+   "keyword": "evo racing electric bike",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "EVO Racing 16\" Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "EVO Racing 16\" Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy EVO Racing 16\" Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "EVO Racing 16\" Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4631,24 +5559,40 @@
     "keyword": "EVO Racing 16\" Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "EVO Racing Electric Bike: EVO Racing 16\" Electric Bike",
+   "title": "EVO Racing Electric Bike: 16 inch | $1,599",
+   "meta": "EVO Racing Electric Bike: EVO Racing 16\" Electric Bike, motor 350W brushless, battery 24V 5Ah, $1,599 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "EVO Racing Electric Bike: how much is the EVO Racing 16\" Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "evo-racing-18-kids-electric-bike": {
   "primary": {
-   "keyword": "EVO Racing 18\" Electric Bike",
-   "source": "name"
+   "keyword": "kids electric mountain bike",
+   "volume": 90,
+   "kd": 8,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "EVO Racing 18\" Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "EVO Racing 18\" Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy EVO Racing 18\" Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "EVO Racing 18\" Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4681,24 +5625,40 @@
     "keyword": "EVO Racing 18\" Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Kids Electric Mountain Bike: EVO Racing 18\" Electric Bike",
+   "title": "Kids Electric Mountain Bike: EVO Racing 18 inch | $1,999",
+   "meta": "Kids Electric Mountain Bike: EVO Racing 18\" Electric Bike, motor 500W brushless, battery 36V 5Ah, $1,999 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Kids Electric Mountain Bike: how much is the EVO Racing 18\" Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "evo-racing-20-electric-bike": {
   "primary": {
-   "keyword": "EVO Racing 20\" Electric Bike",
-   "source": "name"
+   "keyword": "youth electric bike",
+   "volume": 70,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "EVO Racing 20\" Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "EVO Racing 20\" Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy EVO Racing 20\" Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "EVO Racing 20\" Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4731,24 +5691,41 @@
     "keyword": "EVO Racing 20\" Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Youth Electric Bike: EVO Racing 20\" Electric Bike",
+   "title": "Youth Electric Bike: EVO Racing 20 inch | $2,399",
+   "meta": "Youth Electric Bike: EVO Racing 20\" Electric Bike, motor 750W brushless, battery 36V 10Ah, $2,399 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Youth Electric Bike: how much is the EVO Racing 20\" Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "lil-rippa-16-kids-fat-electric-bike": {
   "primary": {
-   "keyword": "Lil Rippa 16\" Kids Electric Bike",
-   "source": "name"
+   "keyword": "lil rippa",
+   "volume": 170,
+   "kd": 7,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Lil Rippa 16\" Kids Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Lil Rippa 16\" Kids Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Lil Rippa 16\" Kids Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Lil Rippa 16\" Kids Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4781,24 +5758,41 @@
     "keyword": "Lil Rippa 16\" Kids Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Lil Rippa 16\" Kids Electric Bike",
+   "title": "Lil Rippa 16\" Kids Electric Bike | $1,999",
+   "meta": "Lil Rippa 16\" Kids Electric Bike, motor 500W brushless hub, battery 36V 13Ah lithium, removable, $1,999 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Lil Rippa 16\" Kids Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "rfn-warrior-kids-sx-e500-electric-bike": {
   "primary": {
-   "keyword": "WARRIOR KIDS SX-E500 Electric Bike",
-   "source": "name"
+   "keyword": "rfn warrior kids sx-e500",
+   "volume": 50,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "WARRIOR KIDS SX-E500 Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "WARRIOR KIDS SX-E500 Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy WARRIOR KIDS SX-E500 Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "WARRIOR KIDS SX-E500 Electric Bike for sale",
     "source": "name"
    },
    {
@@ -4831,7 +5825,20 @@
     "keyword": "WARRIOR KIDS SX-E500 Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "RFN Warrior Kids SX-E500: WARRIOR KIDS SX-E500 Electric Bike",
+   "title": "RFN Warrior Kids SX-E500: 36V 7.5Ah | $1,899",
+   "meta": "RFN Warrior Kids SX-E500: WARRIOR KIDS SX-E500 Electric Bike, motor 500W, chain drive, $1,899 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "RFN Warrior Kids SX-E500: how much is the WARRIOR KIDS SX-E500 Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ares-rally-endurance-road-electric-dirt-bike": {
   "primary": {
@@ -5104,20 +6111,23 @@
  },
  "rfn-warrior-youth-sx-e5-electric-dirt-bike": {
   "primary": {
-   "keyword": "RFN Warrior Youth SX-E5 Electric Dirt Bike",
-   "source": "name"
+   "keyword": "youth electric dirt bike",
+   "volume": 40,
+   "kd": 6,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "RFN Warrior Youth SX-E5 Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "RFN Warrior Youth SX-E5 Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy RFN Warrior Youth SX-E5 Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "RFN Warrior Youth SX-E5 Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -5150,24 +6160,40 @@
     "keyword": "RFN Warrior Youth SX-E5 Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Youth Electric Dirt Bike: RFN Warrior Youth SX-E5 Electric Dirt Bike",
+   "title": "Youth Electric Dirt Bike: RFN Warrior SX-E5 | $4,990",
+   "meta": "Youth Electric Dirt Bike: RFN Warrior Youth SX-E5 Electric Dirt Bike, battery 48V 25Ah, top speed 40 km/h, $4,990 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Youth Electric Dirt Bike: how much is the RFN Warrior Youth SX-E5 Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "rfn-warrior-kids-sx-e250-electric-dirt-bike": {
   "primary": {
-   "keyword": "RFN Warrior Kids SX-E250 Electric Dirt Bike",
-   "source": "name"
+   "keyword": "children's electric motorcycles",
+   "volume": 260,
+   "kd": 18,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "RFN Warrior Kids SX-E250 Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "RFN Warrior Kids SX-E250 Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy RFN Warrior Kids SX-E250 Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "RFN Warrior Kids SX-E250 Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -5200,24 +6226,41 @@
     "keyword": "RFN Warrior Kids SX-E250 Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Children's Electric Motorcycles: RFN Warrior Kids SX-E250 Electric Dirt Bike",
+   "title": "Children's Electric Motorcycles | $1,599",
+   "meta": "Children's Electric Motorcycles: RFN Warrior Kids SX-E250 Electric Dirt Bike, motor 36V 250W brushless, $1,599 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Children's Electric Motorcycles: how much is the RFN Warrior Kids SX-E250 Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "rfn-warrior-pro-sx-e15-electric-bike": {
   "primary": {
-   "keyword": "RFN Warrior Pro SX-E15 Electric Bike",
-   "source": "name"
+   "keyword": "rfn warrior",
+   "volume": 110,
+   "kd": 7,
+   "intent": "N",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "RFN Warrior Pro SX-E15 Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "RFN Warrior Pro SX-E15 Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy RFN Warrior Pro SX-E15 Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "RFN Warrior Pro SX-E15 Electric Bike for sale",
     "source": "name"
    },
    {
@@ -5250,24 +6293,41 @@
     "keyword": "RFN Warrior Pro SX-E15 Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "RFN Warrior Pro SX-E15 Electric Bike",
+   "title": "RFN Warrior Pro SX-E15 Electric Bike | $7,990",
+   "meta": "RFN Warrior Pro SX-E15 Electric Bike, $7,990 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the RFN Warrior Pro SX-E15 Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ycf-w50-electric-bike": {
   "primary": {
-   "keyword": "YCF W50 Electric bike",
-   "source": "name"
+   "keyword": "ycf w50",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "YCF W50 Electric bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "YCF W50 Electric bike price",
     "source": "name"
    },
    {
     "keyword": "buy YCF W50 Electric bike",
+    "source": "name"
+   },
+   {
+    "keyword": "YCF W50 Electric bike for sale",
     "source": "name"
    },
    {
@@ -5300,24 +6360,41 @@
     "keyword": "YCF W50 Electric bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "YCF W50 Electric bike",
+   "title": "YCF W50 Electric bike | $2,899",
+   "meta": "YCF W50 Electric bike, motor 1200W, battery 48V, $2,899 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the YCF W50 Electric bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "gobike-16-inch-electric-bike-for-kids-ages-5": {
   "primary": {
-   "keyword": "GoBike 16 Inch Electric Bike for Kids Ages 5",
-   "source": "name"
+   "keyword": "gobike australia",
+   "volume": 50,
+   "kd": 8,
+   "intent": "N",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "GoBike 16 Inch Electric Bike for Kids Ages 5 for sale",
-    "source": "name"
-   },
    {
     "keyword": "GoBike 16 Inch Electric Bike for Kids Ages 5 price",
     "source": "name"
    },
    {
     "keyword": "buy GoBike 16 Inch Electric Bike for Kids Ages 5",
+    "source": "name"
+   },
+   {
+    "keyword": "GoBike 16 Inch Electric Bike for Kids Ages 5 for sale",
     "source": "name"
    },
    {
@@ -5350,7 +6427,20 @@
     "keyword": "GoBike 16 Inch Electric Bike for Kids Ages 5 finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "GoBike Australia: GoBike 16 Inch Electric Bike for Kids Ages 5",
+   "title": "GoBike Australia: 16 inch Kids | $1,399",
+   "meta": "GoBike Australia: GoBike 16 Inch Electric Bike for Kids Ages 5, weight 25 kg, $1,399 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "GoBike Australia: how much is the GoBike 16 Inch Electric Bike for Kids Ages 5?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "gobike-24-inch-electric-bike-for-teens-ages-12": {
   "primary": {
@@ -5404,20 +6494,24 @@
  },
  "gobike-20-inch-electric-bike-ages-9": {
   "primary": {
-   "keyword": "GoBike 20 Inch Electric Bike Ages 9",
-   "source": "name"
+   "keyword": "gobike electric bike",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "GoBike 20 Inch Electric Bike Ages 9 for sale",
-    "source": "name"
-   },
    {
     "keyword": "GoBike 20 Inch Electric Bike Ages 9 price",
     "source": "name"
    },
    {
     "keyword": "buy GoBike 20 Inch Electric Bike Ages 9",
+    "source": "name"
+   },
+   {
+    "keyword": "GoBike 20 Inch Electric Bike Ages 9 for sale",
     "source": "name"
    },
    {
@@ -5450,7 +6544,20 @@
     "keyword": "GoBike 20 Inch Electric Bike Ages 9 finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "GoBike Electric Bike: GoBike 20 Inch Electric Bike Ages 9",
+   "title": "GoBike Electric Bike: 20 inch | $2,399",
+   "meta": "GoBike Electric Bike: GoBike 20 Inch Electric Bike Ages 9, weight 25 kg, $2,399 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "GoBike Electric Bike: how much is the GoBike 20 Inch Electric Bike Ages 9?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ronster-rides-rtr-lite-60v": {
   "primary": {
@@ -5504,13 +6611,19 @@
  },
  "etm-rtr-sport-2026-electric-pit-bike": {
   "primary": {
-   "keyword": "ETM RTR Sport 2026 Electric Pit Bike",
-   "source": "name"
+   "keyword": "etm rtr",
+   "volume": 1600,
+   "kd": 11,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "ETM RTR Sport 2026 Electric Pit Bike for sale",
-    "source": "name"
+    "keyword": "rtr sport",
+    "volume": 110,
+    "kd": 6,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "ETM RTR Sport 2026 Electric Pit Bike price",
@@ -5521,11 +6634,11 @@
     "source": "name"
    },
    {
-    "keyword": "ETM RTR Sport 2026 Electric Pit Bike specs",
+    "keyword": "ETM RTR Sport 2026 Electric Pit Bike for sale",
     "source": "name"
    },
    {
-    "keyword": "ETM RTR Sport 2026 Electric Pit Bike warranty",
+    "keyword": "ETM RTR Sport 2026 Electric Pit Bike specs",
     "source": "name"
    }
   ],
@@ -5550,7 +6663,26 @@
     "keyword": "ETM RTR Sport 2026 Electric Pit Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "ETM RTR Sport 2026 Electric Pit Bike",
+   "title": "ETM RTR Sport 2026 Electric Pit Bike | $4,499",
+   "meta": "ETM RTR Sport 2026 Electric Pit Bike, battery 72V 25Ah, weight 80 kg, $4,499 AUD. Order online, delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the ETM RTR Sport 2026 Electric Pit Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What should I check when shopping for rtr sport?",
+     "answer": "This listing is the ETM RTR Sport 2026 Electric Pit Bike, with battery 72V 25Ah and weight 80 kg. Check the specifications on this page, or message us before ordering.",
+     "href": "/shop/",
+     "label": "Browse the full shop"
+    }
+   ]
+  }
  },
  "flight-risk-fr777": {
   "primary": {
@@ -5863,20 +6995,23 @@
  },
  "ronster-rides-the-rizzler-electric-pit-bike": {
   "primary": {
-   "keyword": "Ronster Rides The Rizzler Electric Pit Bike",
-   "source": "name"
+   "keyword": "rizzler ebike",
+   "volume": 480,
+   "kd": 8,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Ronster Rides The Rizzler Electric Pit Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Ronster Rides The Rizzler Electric Pit Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Ronster Rides The Rizzler Electric Pit Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Ronster Rides The Rizzler Electric Pit Bike for sale",
     "source": "name"
    },
    {
@@ -5909,7 +7044,20 @@
     "keyword": "Ronster Rides The Rizzler Electric Pit Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Rizzler eBike: Ronster Rides The Rizzler Electric Pit Bike",
+   "title": "Rizzler eBike: Ronster Rides | $3,199",
+   "meta": "Rizzler eBike: Ronster Rides The Rizzler Electric Pit Bike, battery 60V 26Ah, weight 60 kg, $3,199 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Rizzler eBike: how much is the Ronster Rides The Rizzler Electric Pit Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ycf-12-electric-balance-bike": {
   "primary": {
@@ -5979,20 +7127,23 @@
  },
  "ycf-16-electric-balance-bike": {
   "primary": {
-   "keyword": "YCF 16\" Electric Balance Bike",
-   "source": "name"
+   "keyword": "ycf 16",
+   "volume": 20,
+   "kd": 4,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "YCF 16\" Electric Balance Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "YCF 16\" Electric Balance Bike price",
     "source": "name"
    },
    {
     "keyword": "buy YCF 16\" Electric Balance Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "YCF 16\" Electric Balance Bike for sale",
     "source": "name"
    },
    {
@@ -6025,24 +7176,40 @@
     "keyword": "YCF 16\" Electric Balance Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "YCF 16\" Electric Balance Bike",
+   "title": "YCF 16\" Electric Balance Bike | $999",
+   "meta": "YCF 16\" Electric Balance Bike, motor 250W, top speed 16 km/h, $999 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the YCF 16\" Electric Balance Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ebox-v3-60r-electric-pit-bike-4500w-60v-purple-gold": {
   "primary": {
-   "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V Purple & Gold",
-   "source": "name"
+   "keyword": "ebox v3",
+   "volume": 880,
+   "kd": 17,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V Purple & Gold for sale",
-    "source": "name"
-   },
    {
     "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V Purple & Gold price",
     "source": "name"
    },
    {
     "keyword": "buy Ebox V3 60R Electric Pit Bike 4500W 60V Purple & Gold",
+    "source": "name"
+   },
+   {
+    "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V Purple & Gold for sale",
     "source": "name"
    },
    {
@@ -6075,7 +7242,20 @@
     "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V Purple & Gold finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Ebox V3 60R Electric Pit Bike 4500W 60V Purple & Gold",
+   "title": "Ebox V3: 60R Purple and Gold | $2,800",
+   "meta": "Ebox V3 60R Electric Pit Bike 4500W 60V Purple & Gold, motor 6.3kW, battery 60V, $2,800 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Ebox V3 60R Electric Pit Bike 4500W 60V Purple & Gold?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ebox-v3-60-electric-pit-bike-3300w-60v": {
   "primary": {
@@ -6172,20 +7352,24 @@
  },
  "crossfire-ecr2000-kids-electric-dirt-bike": {
   "primary": {
-   "keyword": "Crossfire ECR2000 Kids Electric Dirt Bike",
-   "source": "name"
+   "keyword": "crossfire bike",
+   "volume": 590,
+   "kd": 13,
+   "intent": "N",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Crossfire ECR2000 Kids Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Crossfire ECR2000 Kids Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Crossfire ECR2000 Kids Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Crossfire ECR2000 Kids Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -6218,7 +7402,20 @@
     "keyword": "Crossfire ECR2000 Kids Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Crossfire Bike: Crossfire ECR2000 Kids Electric Dirt Bike",
+   "title": "Crossfire Bike: ECR2000 Kids | $1,949",
+   "meta": "Crossfire Bike: Crossfire ECR2000 Kids Electric Dirt Bike, motor 2000W, battery 60V, $1,949 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Crossfire Bike: how much is the Crossfire ECR2000 Kids Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "dragster-60-electric-pit-bike-3300w-60v": {
   "primary": {
@@ -6306,20 +7503,23 @@
  },
  "rfn-warrior-youth-sx-e8-electric-dirt-bike": {
   "primary": {
-   "keyword": "RFN Warrior Youth SX-E8 Electric Dirt Bike",
-   "source": "name"
+   "keyword": "electric dirt bikes teens",
+   "volume": 40,
+   "kd": 4,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "RFN Warrior Youth SX-E8 Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "RFN Warrior Youth SX-E8 Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy RFN Warrior Youth SX-E8 Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "RFN Warrior Youth SX-E8 Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -6352,7 +7552,20 @@
     "keyword": "RFN Warrior Youth SX-E8 Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Electric Dirt Bikes Teens: RFN Warrior Youth SX-E8 Electric Dirt Bike",
+   "title": "Electric Dirt Bikes Teens: RFN Warrior SX-E8 | $5,990",
+   "meta": "Electric Dirt Bikes Teens: RFN Warrior Youth SX-E8 Electric Dirt Bike, motor 8kW, battery 60V 35Ah, $5,990 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Electric Dirt Bikes Teens: how much is the RFN Warrior Youth SX-E8 Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "dhz-5000e-5000w-electric-dirt-bike": {
   "primary": {
@@ -6629,20 +7842,23 @@
  },
  "wired-bikes-electric-balance-bike-mk-ii-16-pearl-white": {
   "primary": {
-   "keyword": "Wired Bikes Electric Balance Bike - Mk II 16\"Pearl White",
-   "source": "name"
+   "keyword": "wired balance bike",
+   "volume": 90,
+   "kd": 8,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Wired Bikes Electric Balance Bike - Mk II 16\"Pearl White for sale",
-    "source": "name"
-   },
    {
     "keyword": "Wired Bikes Electric Balance Bike - Mk II 16\"Pearl White price",
     "source": "name"
    },
    {
     "keyword": "buy Wired Bikes Electric Balance Bike - Mk II 16\"Pearl White",
+    "source": "name"
+   },
+   {
+    "keyword": "Wired Bikes Electric Balance Bike - Mk II 16\"Pearl White for sale",
     "source": "name"
    },
    {
@@ -6675,24 +7891,41 @@
     "keyword": "Wired Bikes Electric Balance Bike - Mk II 16\"Pearl White finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Wired Balance Bike: Wired Bikes Electric Balance Bike - Mk II 16\"Pearl White",
+   "title": "Wired Balance Bike: Mk II 16 inch | $999.95",
+   "meta": "Wired Balance Bike: Wired Bikes Electric Balance Bike - Mk II 16\"Pearl White, motor 250W, battery 36V 5.2Ah, $999.95 AUD. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Wired Balance Bike: how much is the Wired Bikes Electric Balance Bike - Mk II 16\"Pearl White?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "e-ride-pro-se-17-17-electric-dirt-bike": {
   "primary": {
-   "keyword": "E-Ride Pro SE 17/17 Electric Dirt Bike",
-   "source": "name"
+   "keyword": "e ride pro se",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "E-Ride Pro SE 17/17 Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "E-Ride Pro SE 17/17 Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy E-Ride Pro SE 17/17 Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "E-Ride Pro SE 17/17 Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -6725,7 +7958,20 @@
     "keyword": "E-Ride Pro SE 17/17 Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "E-Ride Pro SE 17/17 Electric Dirt Bike",
+   "title": "E-Ride Pro SE 17/17 Electric Dirt Bike | $5,990",
+   "meta": "E-Ride Pro SE 17/17 Electric Dirt Bike, weight 60 kg, $5,990 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the E-Ride Pro SE 17/17 Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "etm-rtr-alpha-electric-pit-bike": {
   "primary": {
@@ -6782,20 +8028,23 @@
  },
  "dhz-6000-evader-off-road-electric-dirt-bike": {
   "primary": {
-   "keyword": "DHZ 6000 Evader Off-Road Electric Dirt Bike",
-   "source": "name"
+   "keyword": "electric off road motorcycle",
+   "volume": 110,
+   "kd": 16,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "DHZ 6000 Evader Off-Road Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "DHZ 6000 Evader Off-Road Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy DHZ 6000 Evader Off-Road Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "DHZ 6000 Evader Off-Road Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -6828,24 +8077,40 @@
     "keyword": "DHZ 6000 Evader Off-Road Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Electric Off Road Motorcycle: DHZ 6000 Evader Off-Road Electric Dirt Bike",
+   "title": "Electric Off Road Motorcycle: DHZ 6000 Evader | $3,200",
+   "meta": "Electric Off Road Motorcycle: DHZ 6000 Evader Off-Road Electric Dirt Bike, weight 76 kg, $3,200 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Electric Off Road Motorcycle: how much is the DHZ 6000 Evader Off-Road Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "falcon-pro-electric-dirt-bike-72v-35ah-lg-lithium": {
   "primary": {
-   "keyword": "Falcon Pro Electric Dirt Bike 72V 35AH LG LITHIUM",
-   "source": "name"
+   "keyword": "falcon electric dirt bike",
+   "volume": 20,
+   "kd": 5,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Falcon Pro Electric Dirt Bike 72V 35AH LG LITHIUM for sale",
-    "source": "name"
-   },
    {
     "keyword": "Falcon Pro Electric Dirt Bike 72V 35AH LG LITHIUM price",
     "source": "name"
    },
    {
     "keyword": "buy Falcon Pro Electric Dirt Bike 72V 35AH LG LITHIUM",
+    "source": "name"
+   },
+   {
+    "keyword": "Falcon Pro Electric Dirt Bike 72V 35AH LG LITHIUM for sale",
     "source": "name"
    },
    {
@@ -6878,24 +8143,40 @@
     "keyword": "Falcon Pro Electric Dirt Bike 72V 35AH LG LITHIUM finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Falcon Electric Dirt Bike: Falcon Pro Electric Dirt Bike 72V 35AH LG LITHIUM",
+   "title": "Falcon Electric Dirt Bike: Pro 72V 35Ah | $5,899",
+   "meta": "Falcon Electric Dirt Bike: Falcon Pro Electric Dirt Bike 72V 35AH LG LITHIUM, battery 72V 35Ah, top speed 90 km/h, $5,899 AUD. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Falcon Electric Dirt Bike: how much is the Falcon Pro Electric Dirt Bike 72V 35AH LG LITHIUM?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "crossfire-ecr1500-kids-electric-dirt-bike": {
   "primary": {
-   "keyword": "Crossfire ECR1500 Kids Electric Dirt Bike",
-   "source": "name"
+   "keyword": "48 volt electric dirt bike for teens",
+   "volume": 30,
+   "kd": 25,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Crossfire ECR1500 Kids Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Crossfire ECR1500 Kids Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Crossfire ECR1500 Kids Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Crossfire ECR1500 Kids Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -6928,24 +8209,41 @@
     "keyword": "Crossfire ECR1500 Kids Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "48 Volt Electric Dirt Bike for Teens: Crossfire ECR1500 Kids Electric Dirt Bike",
+   "title": "48 Volt Electric Dirt Bike for Teens | $1,749",
+   "meta": "48 Volt Electric Dirt Bike for Teens: Crossfire ECR1500 Kids Electric Dirt Bike, motor 1500W, battery 48V, $1,749 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "48 Volt Electric Dirt Bike for Teens: how much is the Crossfire ECR1500 Kids Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "crossfire-ecr-3000hpu-electric-dirt-bike": {
   "primary": {
-   "keyword": "Crossfire ECR 3000HPU Electric Dirt Bike",
-   "source": "name"
+   "keyword": "crossfire ecr",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Crossfire ECR 3000HPU Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Crossfire ECR 3000HPU Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Crossfire ECR 3000HPU Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Crossfire ECR 3000HPU Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -6978,24 +8276,41 @@
     "keyword": "Crossfire ECR 3000HPU Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Crossfire ECR 3000HPU Electric Dirt Bike",
+   "title": "Crossfire ECR 3000HPU Electric Dirt Bike | $3,849",
+   "meta": "Crossfire ECR 3000HPU Electric Dirt Bike, motor 8000W, battery 72V 35Ah, $3,849 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Crossfire ECR 3000HPU Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "mxr-mxe-60v-mini-varg-electric-dirt-bike": {
   "primary": {
-   "keyword": "MXR MXE 60V Mini Varg Electric Dirt Bike",
-   "source": "name"
+   "keyword": "mxr electric dirt bike",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "MXR MXE 60V Mini Varg Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "MXR MXE 60V Mini Varg Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy MXR MXE 60V Mini Varg Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "MXR MXE 60V Mini Varg Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -7028,7 +8343,20 @@
     "keyword": "MXR MXE 60V Mini Varg Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "MXR Electric Dirt Bike: MXR MXE 60V Mini Varg Electric Dirt Bike",
+   "title": "MXR Electric Dirt Bike: MXE 60V | $2,499",
+   "meta": "MXR Electric Dirt Bike: MXR MXE 60V Mini Varg Electric Dirt Bike, motor 1600W, battery 60V 27Ah, $2,499 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "MXR Electric Dirt Bike: how much is the MXR MXE 60V Mini Varg Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "bonnell-775-mx-electric-dirt-bike": {
   "primary": {
@@ -7482,20 +8810,23 @@
  },
  "strike-shadow-48v-electric-dirt-bike": {
   "primary": {
-   "keyword": "Strike Shadow 48V Electric Dirt Bike",
-   "source": "name"
+   "keyword": "strike electric dirt bike",
+   "volume": 40,
+   "kd": 6,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Strike Shadow 48V Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Strike Shadow 48V Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Strike Shadow 48V Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Strike Shadow 48V Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -7528,7 +8859,20 @@
     "keyword": "Strike Shadow 48V Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Strike Electric Dirt Bike: Strike Shadow 48V Electric Dirt Bike",
+   "title": "Strike Electric Dirt Bike: Shadow 48V | $2,599",
+   "meta": "Strike Electric Dirt Bike: Strike Shadow 48V Electric Dirt Bike, motor 3000W, battery 48V 23.4Ah, $2,599 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Strike Electric Dirt Bike: how much is the Strike Shadow 48V Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "crossfire-ecr6500-electric-dirt-bike": {
   "primary": {
@@ -7648,20 +8992,24 @@
  },
  "fatboy-the-scrambler-v2-e-bike-52v-20ah": {
   "primary": {
-   "keyword": "Fatboy - The Scrambler V2 E Bike - 52v 20ah",
-   "source": "name"
+   "keyword": "fatboy scrambler v2",
+   "volume": 1300,
+   "kd": 19,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Fatboy - The Scrambler V2 E Bike - 52v 20ah for sale",
-    "source": "name"
-   },
    {
     "keyword": "Fatboy - The Scrambler V2 E Bike - 52v 20ah price",
     "source": "name"
    },
    {
     "keyword": "buy Fatboy - The Scrambler V2 E Bike - 52v 20ah",
+    "source": "name"
+   },
+   {
+    "keyword": "Fatboy - The Scrambler V2 E Bike - 52v 20ah for sale",
     "source": "name"
    },
    {
@@ -7694,7 +9042,20 @@
     "keyword": "Fatboy - The Scrambler V2 E Bike - 52v 20ah finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Fatboy Scrambler V2: Fatboy - The Scrambler V2 E Bike - 52v 20ah",
+   "title": "Fatboy Scrambler V2: 52V 20Ah | $3,480",
+   "meta": "Fatboy Scrambler V2: Fatboy - The Scrambler V2 E Bike - 52v 20ah, motor 500W, weight 60 kg, $3,480 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Fatboy Scrambler V2: how much is the Fatboy - The Scrambler V2 E Bike - 52v 20ah?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "fatboy-the-scrambler-v3-en15194-certified-ebike": {
   "primary": {
@@ -7773,20 +9134,23 @@
  },
  "fatboy-the-bagus-v3-en15194-certified-ebike": {
   "primary": {
-   "keyword": "Fatboy - The Bagus V3 EN15194 Certified EBike",
-   "source": "name"
+   "keyword": "fatboy bagus",
+   "volume": 1300,
+   "kd": 19,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Fatboy - The Bagus V3 EN15194 Certified EBike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Fatboy - The Bagus V3 EN15194 Certified EBike price",
     "source": "name"
    },
    {
     "keyword": "buy Fatboy - The Bagus V3 EN15194 Certified EBike",
+    "source": "name"
+   },
+   {
+    "keyword": "Fatboy - The Bagus V3 EN15194 Certified EBike for sale",
     "source": "name"
    },
    {
@@ -7819,7 +9183,20 @@
     "keyword": "Fatboy - The Bagus V3 EN15194 Certified EBike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Fatboy Bagus: Fatboy - The Bagus V3 EN15194 Certified EBike",
+   "title": "Fatboy Bagus: V3 EN15194 | $3,980",
+   "meta": "Fatboy Bagus: Fatboy - The Bagus V3 EN15194 Certified EBike, top speed 25 km/h, $3,980 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Fatboy Bagus: how much is the Fatboy - The Bagus V3 EN15194 Certified EBike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "fatboy-the-harlem-v2-e-bike-52v-20ah": {
   "primary": {
@@ -7939,20 +9316,24 @@
  },
  "fatboy-the-dna-v3-en15194-certified-electric-bike": {
   "primary": {
-   "keyword": "Fatboy The DNA V3 EN15194 Certified Electric Bike",
-   "source": "name"
+   "keyword": "fatboy dna",
+   "volume": 260,
+   "kd": 17,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Fatboy The DNA V3 EN15194 Certified Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Fatboy The DNA V3 EN15194 Certified Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Fatboy The DNA V3 EN15194 Certified Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Fatboy The DNA V3 EN15194 Certified Electric Bike for sale",
     "source": "name"
    },
    {
@@ -7985,24 +9366,40 @@
     "keyword": "Fatboy The DNA V3 EN15194 Certified Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Fatboy DNA: Fatboy The DNA V3 EN15194 Certified Electric Bike",
+   "title": "Fatboy DNA: V3 EN15194 | $2,180",
+   "meta": "Fatboy DNA: Fatboy The DNA V3 EN15194 Certified Electric Bike, motor 250W, battery 48V, $2,180 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Fatboy DNA: how much is the Fatboy The DNA V3 EN15194 Certified Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "fatboy-the-harlem-v3-en15194-certified-electric-bike": {
   "primary": {
-   "keyword": "Fatboy The Harlem V3 EN15194 Certified Electric Bike",
-   "source": "name"
+   "keyword": "fatboy harlem",
+   "volume": 720,
+   "kd": 26,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Fatboy The Harlem V3 EN15194 Certified Electric Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Fatboy The Harlem V3 EN15194 Certified Electric Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Fatboy The Harlem V3 EN15194 Certified Electric Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Fatboy The Harlem V3 EN15194 Certified Electric Bike for sale",
     "source": "name"
    },
    {
@@ -8035,7 +9432,20 @@
     "keyword": "Fatboy The Harlem V3 EN15194 Certified Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Fatboy Harlem: Fatboy The Harlem V3 EN15194 Certified Electric Bike",
+   "title": "Fatboy Harlem: V3 EN15194 | $3,380",
+   "meta": "Fatboy Harlem: Fatboy The Harlem V3 EN15194 Certified Electric Bike, top speed 25 km/h, $3,380 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Fatboy Harlem: how much is the Fatboy The Harlem V3 EN15194 Certified Electric Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "fatboy-the-bagus-v2-electric-bike-52v-20ah": {
   "primary": {
@@ -8089,20 +9499,24 @@
  },
  "dragster-60r-electric-pit-bike-4500w-60v": {
   "primary": {
-   "keyword": "Dragster 60R Electric Pit Bike 4500W 60V",
-   "source": "name"
+   "keyword": "dragster pit bike",
+   "volume": 20,
+   "kd": 0,
+   "intent": "-",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Dragster 60R Electric Pit Bike 4500W 60V for sale",
-    "source": "name"
-   },
    {
     "keyword": "Dragster 60R Electric Pit Bike 4500W 60V price",
     "source": "name"
    },
    {
     "keyword": "buy Dragster 60R Electric Pit Bike 4500W 60V",
+    "source": "name"
+   },
+   {
+    "keyword": "Dragster 60R Electric Pit Bike 4500W 60V for sale",
     "source": "name"
    },
    {
@@ -8135,7 +9549,20 @@
     "keyword": "Dragster 60R Electric Pit Bike 4500W 60V finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Dragster Pit Bike: Dragster 60R Electric Pit Bike 4500W 60V",
+   "title": "Dragster Pit Bike: 60R | $2,800",
+   "meta": "Dragster Pit Bike: Dragster 60R Electric Pit Bike 4500W 60V, battery 60V 26Ah, $2,800 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Dragster Pit Bike: how much is the Dragster 60R Electric Pit Bike 4500W 60V?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ebox-v3-72rs-electric-pit-bike-5400w-72v": {
   "primary": {
@@ -8283,20 +9710,23 @@
  },
  "dhz-electric-kids-mini-off-road-dirt-bike-36v-350w-motor": {
   "primary": {
-   "keyword": "DHZ Electric Kids Mini Off-Road Dirt Bike - 36V",
-   "source": "name"
+   "keyword": "childs electric motocross bike",
+   "volume": 30,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "DHZ Electric Kids Mini Off-Road Dirt Bike - 36V for sale",
-    "source": "name"
-   },
    {
     "keyword": "DHZ Electric Kids Mini Off-Road Dirt Bike - 36V price",
     "source": "name"
    },
    {
     "keyword": "buy DHZ Electric Kids Mini Off-Road Dirt Bike - 36V",
+    "source": "name"
+   },
+   {
+    "keyword": "DHZ Electric Kids Mini Off-Road Dirt Bike - 36V for sale",
     "source": "name"
    },
    {
@@ -8329,7 +9759,20 @@
     "keyword": "DHZ Electric Kids Mini Off-Road Dirt Bike - 36V finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Childs Electric Motocross Bike: DHZ Electric Kids Mini Off-Road Dirt Bike - 36V, 350W Motor",
+   "title": "Childs Electric Motocross Bike: DHZ Mini 36V | $899",
+   "meta": "Childs Electric Motocross Bike: DHZ Electric Kids Mini Off-Road Dirt Bike - 36V, 350W Motor, motor 350W, $899 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Childs Electric Motocross Bike: how much is the DHZ Electric Kids Mini Off-Road Dirt Bike - 36V, 350W Motor?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "dhz-16-400w-electric-balance-bike": {
   "primary": {
@@ -8383,20 +9826,23 @@
  },
  "apollo-rxf-dna-16-inch-pro-balance-bike": {
   "primary": {
-   "keyword": "Apollo RXF DNA 16 Inch Pro Balance Bike",
-   "source": "name"
+   "keyword": "apollo rxf",
+   "volume": 20,
+   "kd": 3,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Apollo RXF DNA 16 Inch Pro Balance Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Apollo RXF DNA 16 Inch Pro Balance Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Apollo RXF DNA 16 Inch Pro Balance Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Apollo RXF DNA 16 Inch Pro Balance Bike for sale",
     "source": "name"
    },
    {
@@ -8429,24 +9875,40 @@
     "keyword": "Apollo RXF DNA 16 Inch Pro Balance Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Apollo RXF DNA 16 Inch Pro Balance Bike",
+   "title": "Apollo RXF DNA 16 Inch Pro Balance Bike | $1,199",
+   "meta": "Apollo RXF DNA 16 Inch Pro Balance Bike, motor 180W, battery 24V 5Ah, $1,199 AUD. Order online, delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Apollo RXF DNA 16 Inch Pro Balance Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "apollo-rxf-dna-12-inch-pro-balance-bike": {
   "primary": {
-   "keyword": "Apollo RXF DNA 12 Inch Pro Balance Bike",
-   "source": "name"
+   "keyword": "apollo balance bike",
+   "volume": 20,
+   "kd": 7,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Apollo RXF DNA 12 Inch Pro Balance Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Apollo RXF DNA 12 Inch Pro Balance Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Apollo RXF DNA 12 Inch Pro Balance Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Apollo RXF DNA 12 Inch Pro Balance Bike for sale",
     "source": "name"
    },
    {
@@ -8479,24 +9941,40 @@
     "keyword": "Apollo RXF DNA 12 Inch Pro Balance Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Apollo Balance Bike: Apollo RXF DNA 12 Inch Pro Balance Bike",
+   "title": "Apollo Balance Bike: RXF DNA 12 inch Pro | $899",
+   "meta": "Apollo Balance Bike: Apollo RXF DNA 12 Inch Pro Balance Bike, motor 200W, top speed 15 km/h, $899 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Apollo Balance Bike: how much is the Apollo RXF DNA 12 Inch Pro Balance Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "apollo-rxf-dna-16-inch-170w-balance-bike": {
   "primary": {
-   "keyword": "Apollo RXF DNA 16 Inch 170W Balance Bike",
-   "source": "name"
+   "keyword": "kids electric balance bike",
+   "volume": 210,
+   "kd": 9,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Apollo RXF DNA 16 Inch 170W Balance Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Apollo RXF DNA 16 Inch 170W Balance Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Apollo RXF DNA 16 Inch 170W Balance Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Apollo RXF DNA 16 Inch 170W Balance Bike for sale",
     "source": "name"
    },
    {
@@ -8529,24 +10007,41 @@
     "keyword": "Apollo RXF DNA 16 Inch 170W Balance Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Kids Electric Balance Bike: Apollo RXF DNA 16 Inch 170W Balance Bike",
+   "title": "Kids Electric Balance Bike: Apollo DNA 16 inch | $749",
+   "meta": "Kids Electric Balance Bike: Apollo RXF DNA 16 Inch 170W Balance Bike, motor 170W, $749 AUD. Delivered Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Kids Electric Balance Bike: how much is the Apollo RXF DNA 16 Inch 170W Balance Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "dragster-ebx-72rs-electric-pit-bike-5400w-72v": {
   "primary": {
-   "keyword": "Dragster EBX 72RS Electric Pit Bike 5400W 72V",
-   "source": "name"
+   "keyword": "dragster bike",
+   "volume": 590,
+   "kd": 14,
+   "intent": "I",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Dragster EBX 72RS Electric Pit Bike 5400W 72V for sale",
-    "source": "name"
-   },
    {
     "keyword": "Dragster EBX 72RS Electric Pit Bike 5400W 72V price",
     "source": "name"
    },
    {
     "keyword": "buy Dragster EBX 72RS Electric Pit Bike 5400W 72V",
+    "source": "name"
+   },
+   {
+    "keyword": "Dragster EBX 72RS Electric Pit Bike 5400W 72V for sale",
     "source": "name"
    },
    {
@@ -8579,7 +10074,20 @@
     "keyword": "Dragster EBX 72RS Electric Pit Bike 5400W 72V finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Dragster Bike: Dragster EBX 72RS Electric Pit Bike 5400W 72V",
+   "title": "Dragster Bike: EBX 72RS | $3,200",
+   "meta": "Dragster Bike: Dragster EBX 72RS Electric Pit Bike 5400W 72V, $3,200 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "Dragster Bike: how much is the Dragster EBX 72RS Electric Pit Bike 5400W 72V?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "etm-rtr-lite-electric-pit-bike": {
   "primary": {
@@ -8633,13 +10141,20 @@
  },
  "dhz-2200e-electric-pit-bike": {
   "primary": {
-   "keyword": "DHZ 2200E Electric Pit Bike",
-   "source": "name"
+   "keyword": "dhz 2200e",
+   "volume": 390,
+   "kd": 10,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "DHZ 2200E Electric Pit Bike for sale",
-    "source": "name"
+    "keyword": "dhz 2200e electric bike",
+    "volume": 90,
+    "kd": 5,
+    "intent": "N",
+    "source": "bank",
+    "focus": true
    },
    {
     "keyword": "DHZ 2200E Electric Pit Bike price",
@@ -8650,11 +10165,11 @@
     "source": "name"
    },
    {
-    "keyword": "DHZ 2200E Electric Pit Bike specs",
+    "keyword": "DHZ 2200E Electric Pit Bike for sale",
     "source": "name"
    },
    {
-    "keyword": "DHZ 2200E Electric Pit Bike warranty",
+    "keyword": "DHZ 2200E Electric Pit Bike specs",
     "source": "name"
    }
   ],
@@ -8679,24 +10194,47 @@
     "keyword": "DHZ 2200E Electric Pit Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "DHZ 2200E Electric Pit Bike",
+   "title": "DHZ 2200E Electric Pit Bike | $1,850",
+   "meta": "DHZ 2200E Electric Pit Bike, motor 2200W, top speed 65 km/h, $1,850 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the DHZ 2200E Electric Pit Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What should I check when shopping for dhz 2200e electric bike?",
+     "answer": "This listing is the DHZ 2200E Electric Pit Bike, with motor 2200W and top speed 65 km/h. Check the specifications on this page, or message us before ordering.",
+     "href": "/shop/",
+     "label": "Browse the full shop"
+    }
+   ]
+  }
  },
  "bonnell-805-rx-electric-dirt-bike": {
   "primary": {
-   "keyword": "Bonnell 805 RX Electric Dirt Bike",
-   "source": "name"
+   "keyword": "bonnell 805",
+   "volume": 140,
+   "kd": 9,
+   "intent": "N",
+   "source": "bank",
+   "focus": true
   },
   "secondary": [
-   {
-    "keyword": "Bonnell 805 RX Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Bonnell 805 RX Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Bonnell 805 RX Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Bonnell 805 RX Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -8729,6 +10267,19 @@
     "keyword": "Bonnell 805 RX Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Bonnell 805 RX Electric Dirt Bike",
+   "title": "Bonnell 805 RX Electric Dirt Bike | $13,495",
+   "meta": "Bonnell 805 RX Electric Dirt Bike, motor 42kW, $13,495 AUD. Order online with delivery Australia-wide. Pay by crypto or PayID and save 10%.",
+   "faqs": [
+    {
+     "question": "How much is the Bonnell 805 RX Electric Dirt Bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  }
 }

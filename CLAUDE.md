@@ -4,7 +4,8 @@ React/Next.js App Router ecommerce site factory for Electric Dirt Bike Australia
 
 ## Non-negotiable: Golden Keyword Rule (read before ANY SEO work; never report "done" without the report)
 - One keyword = one URL across pages, products, posts and tags. Never repeat.
-- Every page, product and post: 1 primary + 5 secondary + 5 FAQ keywords, all from the Semrush AU bank (36k rows). Primary and secondaries are T (transactional) or C (commercial), KD 28 or below, highest volume first. T and C always take priority.
+- Every page and post: 1 primary + 5 secondary + 5 FAQ keywords, all from the Semrush AU bank. Primary and secondaries are T (transactional) or C (commercial), KD 28 or below, highest volume first. T and C always take priority.
+- Products (owner rule 2026-12-02): the primary keyword matters most. Primary + 1 or 2 Semrush secondaries is good; not every product can have keywords. T/C first; if none exists, use a truthful focus keyword (model name: navigational, informational or volume-only) rather than leaving the product empty. Name phrases are tags only.
 - Volume floor: 50 for pages and posts; 10 for products. A T/C keyword with a Semrush row but volume under the floor is a Tier B exception, allowed on products only when no unused Tier A keyword fits.
 - Intent, volume and KD come ONLY from Semrush rows. Product-name templates ("X for sale") are not mapping. No Semrush row = request list, never shown as mapped.
 - Before saying anything is done or pushing: run `node scripts/audit/keyword-map-report.cjs --gate`, show the owner `docs/keyword-mapping-report.html`, fix every flagged row. A hook (`scripts/audit/push-guard.cjs`) blocks `git push` and deploys on any NEW keyword failure vs `docs/keyword-gate-baseline.json` (known failures shrink as they are fixed; refresh the baseline only after fixes).

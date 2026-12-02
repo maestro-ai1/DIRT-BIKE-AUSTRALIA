@@ -215,9 +215,10 @@ const M = [
       f('What age suits the YCF electric balance bike?', 'The listing suits children aged 3 to 5, with a 170W motor and a 12 km/h listed top speed. Contact us for current stock timing.', '/shop/ycf-16-electric-balance-bike/', 'Compare the YCF 16 inch')]],
 ];
 
+const FOCUS = require('./curate-products-focus.cjs');
 const norm = (k) => String(k).toLowerCase().replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
 const compact = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '');
-const intent = (raw) => (/transactional/i.test(raw) ? 'T' : /commercial/i.test(raw) ? 'C' : /navigational/i.test(raw) ? 'N' : 'I');
+const intent = (raw) => (/transactional/i.test(raw) ? 'T' : /commercial/i.test(raw) ? 'C' : /navigational/i.test(raw) ? 'N' : /informational/i.test(raw) ? 'I' : '-');
 const file = path.join(R, 'src/config/product-keywords.json');
 const out = JSON.parse(fs.readFileSync(file, 'utf8'));
 const posts = JSON.parse(fs.readFileSync(path.join(R, 'src/config/post-keywords.json'), 'utf8'));
@@ -229,6 +230,45 @@ const owners = new Map();
 const own = (k, w) => k && owners.set(norm(k), (owners.get(norm(k)) || new Set()).add(w));
 for (const [u, s] of Object.entries(mod.exports.PAGE_SEO)) [s.main, ...s.primary].forEach((k) => own(k, 'page ' + u));
 for (const [u, s] of Object.entries(posts)) [s.primary, ...s.secondary].forEach((k) => own(k, 'post ' + u));
+// focus batch: title, H1, meta and FAQs are built from the product's own listing
+const tsLoad = {};
+function loadTs(file) { if (tsLoad[file]) return tsLoad[file].exports; const m = (tsLoad[file] = { exports: {} });
+  new Function('module', 'exports', 'require', ts.transpileModule(fs.readFileSync(file, 'utf8'), { compilerOptions: { module: 'commonjs', target: 'es2020', esModuleInterop: true } }).outputText)(m, m.exports, (r) => { if (!r.startsWith('.') && !r.startsWith('@/')) return require(r);
+    const p = r.startsWith('@/') ? path.resolve(R, r.slice(2)) : path.resolve(path.dirname(file), r); if (r.endsWith('.json')) return require(p);
+    for (const e of ['.ts', '.tsx', '/index.ts']) if (fs.existsSync(p + e)) return loadTs(p + e); return require(p); });
+  return m.exports; }
+const { PRODUCTS } = loadTs(path.join(R, 'src/config/site.ts'));
+const FACT = [['motorPeak', 'motor'], ['motor', 'motor'], ['battery', 'battery'], ['capacity', 'capacity'], ['topSpeed', 'top speed'], ['travel', 'travel'], ['weight', 'weight'], ['wheelSize', 'wheels'], ['current', 'current'], ['outputCurrent', 'output'], ['compatibility', 'fits'], ['lumens', 'output'], ['diameter', 'diameter'], ['teeth', 'teeth'], ['pitch', 'pitch'], ['length', 'length']];
+const focusSlugs = new Set();
+for (const [slug, primary, secondary, D, label] of FOCUS) {
+  const p = PRODUCTS.find((x) => x.slug === slug);
+  if (!p) { M.push([slug, primary, secondary, D, D, D, []]); continue; }
+  focusSlugs.add(slug);
+  const short = p.name.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  const price = '$' + p.price.toLocaleString('en-AU');
+  const facts = [];
+  for (const [k, l] of FACT) {
+    const v = p.specs && p.specs[k];
+    if (!v || facts.length >= 2 || facts.some((x) => x.startsWith(l))) continue;
+    let t = String(v).replace(/\s*\([^)]*\)/g, '').replace(/^Up to/, 'up to');
+    if (l === 'motor') t = t.replace(/\s+motor$/i, '');
+    facts.push((l === 'teeth' ? 'size' : l) + ' ' + t);
+  }
+  const plain = (x) => compact(x.replace(/\bfor\b/gi, ''));
+  const named = plain(short).includes(plain(D)); // product name already carries the keyword
+  const h1 = named ? short : D + ': ' + short;
+  const leads = (t) => compact(t).startsWith(compact(primary));
+  const title = [...(named && leads(short) ? [short + ' | ' + price] : []), D + ': ' + label + ' | ' + price, D + ' | ' + price, D].find((t) => t.length <= 60);
+  const tails = [' Order online with delivery Australia-wide.', ' Order online, delivered Australia-wide.', ' Delivered Australia-wide.'];
+  const lead = named && compact(short).includes(compact(primary)) ? short : D + ': ' + short;
+  const heads = [lead + (facts.length ? ', ' + facts.join(', ') : '') + ', ' + price + ' AUD.', lead + (facts[0] ? ', ' + facts[0] : '') + ', ' + price + ' AUD.', lead + ', ' + price + ' AUD.', D + ': ' + label + ', ' + price + ' AUD.', D + ', ' + price + ' AUD.'];
+  let meta = '';
+  for (const h of heads) { for (const t of [...tails.map((t) => t + ' Pay by crypto or PayID and save 10%.'), ...tails]) if ((h + t).length >= 110 && (h + t).length <= 158) { meta = h + t; break; } if (meta) break; }
+  const listing = 'This listing is the ' + short + (facts.length ? ', with ' + facts.join(' and ') : '') + '.';
+  const faqs = [f(named ? 'How much is the ' + short + '?' : D + ': how much is the ' + short + '?', BUY, '/shipping-and-delivery/', 'Shipping and delivery details'),
+    ...secondary.map((k) => f('What should I check when shopping for ' + k + '?', listing + ' Check the specifications on this page, or message us before ordering.', '/shop/', 'Browse the full shop'))];
+  M.push([slug, primary, secondary, h1, title, meta, faqs]);
+}
 const curated = new Set(M.map((m) => m[0]));
 for (const [u, s] of Object.entries(out)) if (!curated.has(u)) [s.primary, ...s.secondary].forEach((k) => own(k.keyword, 'product ' + u));
 
@@ -241,13 +281,14 @@ for (const [slug, primary, secondary, h1, title, meta, faqs] of M) {
     const e = bank.get(k);
     if (!e) { errors.push(`${slug}: not in bank: ${k}`); return {}; }
     const i = intent(e.raw);
-    if (!/[TC]/.test(i)) errors.push(`${slug}: intent ${i}: ${k}`);
-    if (e.kd > 28 || e.vol < 10) errors.push(`${slug}: KD ${e.kd} vol ${e.vol}: ${k}`);
+    const focus = focusSlugs.has(slug);
+    if (!focus && !/[TC]/.test(i)) errors.push(`${slug}: intent ${i}: ${k}`);
+    if (e.kd > 28 || (e.vol < 10 && !(focus && /[TC]/.test(i)))) errors.push(`${slug}: KD ${e.kd} vol ${e.vol}: ${k}`);
     if (owners.has(norm(k))) errors.push(`${slug}: "${k}" already owned by ${[...owners.get(norm(k))]}`);
     if (mine.has(norm(k))) errors.push(`${slug}: "${k}" also given to ${mine.get(norm(k))}`);
     mine.set(norm(k), slug);
     bankKw++;
-    return { keyword: k, volume: e.vol, kd: e.kd, intent: i, source: 'bank' };
+    return { keyword: k, volume: e.vol, kd: e.kd, intent: i, source: 'bank', ...(focus && !/[TC]/.test(i) ? { focus: true } : {}) };
   };
   const entry = { primary: info(primary), secondary: secondary.map(info), faq: out[slug].faq, curated: { h1, title, meta, faqs } };
   const short = h1.split(/[:,(]/)[0].trim();
@@ -261,7 +302,7 @@ for (const [slug, primary, secondary, h1, title, meta, faqs] of M) {
   if (!compact(title).startsWith(compact(primary))) errors.push(`${slug}: title not primary led`);
   if (meta.length < 110 || meta.length > 158) errors.push(`${slug}: meta ${meta.length}`);
   if (!compact(meta).includes(compact(primary))) errors.push(`${slug}: meta lacks primary`);
-  if (!compact(h1).includes(compact(primary))) errors.push(`${slug}: h1 lacks primary`);
+  if (!compact(h1.replace(/\bfor\b/gi, '')).includes(compact(primary.replace(/\bfor\b/gi, '')))) errors.push(`${slug}: h1 lacks primary`);
   for (const k of secondary) if (!faqs.some((q) => compact(q.question).includes(compact(k))) && faqs.length < 5) errors.push(`${slug}: no FAQ carries "${k}"`);
   out[slug] = entry;
 }
