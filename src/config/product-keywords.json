@@ -3,30 +3,45 @@
   "primary": {
    "keyword": "surron light bee x",
    "volume": 4400,
-   "kd": 18,
+   "kd": 17,
    "intent": "C",
    "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Sur-Ron Light Bee X for sale",
-    "source": "name"
+    "keyword": "surron light bee",
+    "volume": 4400,
+    "kd": 17,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "Sur-Ron Light Bee X price",
-    "source": "name"
+    "keyword": "light bee surron",
+    "volume": 210,
+    "kd": 22,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "buy Sur-Ron Light Bee X",
-    "source": "name"
+    "keyword": "surron light bee x price",
+    "volume": 170,
+    "kd": 16,
+    "intent": "T",
+    "source": "bank"
    },
    {
-    "keyword": "Sur-Ron Light Bee X specs",
-    "source": "name"
+    "keyword": "surron light bee x ebike",
+    "volume": 170,
+    "kd": 15,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "Sur-Ron Light Bee X warranty",
-    "source": "name"
+    "keyword": "surron light bee x australia",
+    "volume": 170,
+    "kd": 18,
+    "intent": "C",
+    "source": "bank"
    }
   ],
   "faq": [
@@ -50,17 +65,60 @@
     "keyword": "Sur-Ron Light Bee X finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Light Bee X (60V 40Ah)",
+   "title": "Surron Light Bee X for Sale in Australia | $6,490",
+   "meta": "Surron Light Bee X for sale: 6kW peak, 60V 40Ah battery, listed 75 km/h off road and 50 kg. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What is the Surron Light Bee X price in Australia?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What power and battery does the Surron Light Bee have?",
+     "answer": "The listing shows a 6kW peak motor and a 60V 40Ah (2,400Wh) lithium-ion battery.",
+     "href": "/electric-dirt-bikes/sur-ron/",
+     "label": "Compare the Sur-Ron range"
+    },
+    {
+     "question": "How fast and how far does the Light Bee Surron go?",
+     "answer": "Listed top speed is 75 km/h in off-road mode and range is up to 100 km in eco mode. Real results depend on rider weight, terrain and mode.",
+     "href": "/electric-dirt-bikes/",
+     "label": "See all electric dirt bikes"
+    },
+    {
+     "question": "How long does the Surron Light Bee X ebike take to charge?",
+     "answer": "The listed charge time is 3.5 hours with a standard fast charger.",
+     "href": "/shop/15a-fast-charger-60v-72v/",
+     "label": "See the 15A smart fast charger"
+    },
+    {
+     "question": "Can I order the Surron Light Bee X in Australia with a warranty?",
+     "answer": "{warranty} {delivery}",
+     "href": "/warranty-and-service/",
+     "label": "Warranty and service details"
+    }
+   ]
+  }
  },
  "talaria-sting-r-mx4": {
   "primary": {
-   "keyword": "Talaria Sting R MX4",
-   "source": "name"
+   "keyword": "talaria sting",
+   "volume": 590,
+   "kd": 16,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Talaria Sting R MX4 for sale",
-    "source": "name"
+    "keyword": "talaria sting mx4",
+    "volume": 90,
+    "kd": 23,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Talaria Sting R MX4 price",
@@ -71,11 +129,11 @@
     "source": "name"
    },
    {
-    "keyword": "Talaria Sting R MX4 specs",
+    "keyword": "Talaria Sting R MX4 for sale",
     "source": "name"
    },
    {
-    "keyword": "Talaria Sting R MX4 warranty",
+    "keyword": "Talaria Sting R MX4 specs",
     "source": "name"
    }
   ],
@@ -100,33 +158,70 @@
     "keyword": "Talaria Sting R MX4 finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Talaria Sting R MX4 (60V 45Ah / 8kW)",
+   "title": "Talaria Sting R MX4 for Sale in Australia | $7,290",
+   "meta": "Talaria Sting R MX4 for sale: 8kW peak, 60V 45Ah battery, sealed gearbox and a listed 85 km/h. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What drive system does the Talaria Sting use?",
+     "answer": "A sealed oil-bath gearbox with a 420 chain, on a reinforced 6061 T6 aluminium frame.",
+     "href": "/electric-dirt-bikes/",
+     "label": "See all electric dirt bikes"
+    },
+    {
+     "question": "How fast is the Talaria Sting MX4?",
+     "answer": "Listed top speed is 85 km/h unrestricted, with 8kW peak power, a 60V 45Ah battery and up to 110 km range.",
+     "href": "/shop/talaria-oem-60v-45ah-replacement/",
+     "label": "See the spare 60V 45Ah battery"
+    }
+   ]
+  }
  },
  "sur-ron-ultra-bee": {
   "primary": {
-   "keyword": "Sur-Ron Ultra Bee",
-   "source": "name"
+   "keyword": "surron ultra bee",
+   "volume": 8100,
+   "kd": 12,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Sur-Ron Ultra Bee for sale",
-    "source": "name"
+    "keyword": "ultra bee surron",
+    "volume": 1000,
+    "kd": 21,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "Sur-Ron Ultra Bee price",
-    "source": "name"
+    "keyword": "surron ultra bee electric dirt bike",
+    "volume": 390,
+    "kd": 15,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "buy Sur-Ron Ultra Bee",
-    "source": "name"
+    "keyword": "surron ultra bee top speed",
+    "volume": 390,
+    "kd": 10,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "Sur-Ron Ultra Bee specs",
-    "source": "name"
+    "keyword": "surron ultra bee battery",
+    "volume": 110,
+    "kd": 6,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "Sur-Ron Ultra Bee warranty",
-    "source": "name"
+    "keyword": "surron electric dirt bike",
+    "volume": 390,
+    "kd": 11,
+    "intent": "C",
+    "source": "bank"
    }
   ],
   "faq": [
@@ -150,7 +245,44 @@
     "keyword": "Sur-Ron Ultra Bee finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Ultra Bee (74V 55Ah / 12.5kW)",
+   "title": "Surron Ultra Bee for Sale in Australia | $10,990",
+   "meta": "Surron Ultra Bee for sale: 12.5kW peak, 74V 55Ah battery, listed 90 km/h and traction control. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What is the Surron Ultra Bee top speed?",
+     "answer": "The listed top speed is 90 km/h. Real speed depends on rider weight, terrain, charge and riding mode.",
+     "href": "/electric-dirt-bikes/",
+     "label": "See all electric dirt bikes"
+    },
+    {
+     "question": "What is the Surron Ultra Bee battery size?",
+     "answer": "The listing shows a 74V 55Ah battery (4,070Wh), with a listed range of up to 140 km in eco mode.",
+     "href": "/accessories/",
+     "label": "See batteries, chargers and accessories"
+    },
+    {
+     "question": "Is the Surron Ultra Bee electric dirt bike full size?",
+     "answer": "It is a mid-weight enduro bike with 19-inch off-road wheels, 240mm adjustable suspension front and rear and a listed weight of 85 kg.",
+     "href": "/electric-dirt-bikes/sur-ron/",
+     "label": "Compare the Sur-Ron range"
+    },
+    {
+     "question": "How much is the Ultra Bee Surron?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What riding aids does this Surron electric dirt bike have?",
+     "answer": "The listing shows SRTC traction control, three riding modes and reverse.",
+     "href": "/electric-dirt-bikes/sur-ron/",
+     "label": "Compare the Sur-Ron range"
+    }
+   ]
+  }
  },
  "rfn-ares-rally-pro": {
   "primary": {
@@ -204,29 +336,47 @@
  },
  "talaria-xxx-black-edition": {
   "primary": {
-   "keyword": "Talaria XXX Black Edition",
-   "source": "name"
+   "keyword": "talaria x3",
+   "volume": 4400,
+   "kd": 24,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Talaria XXX Black Edition for sale",
-    "source": "name"
+    "keyword": "x3 talaria",
+    "volume": 110,
+    "kd": 18,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "Talaria XXX Black Edition price",
-    "source": "name"
+    "keyword": "talaria x3 price",
+    "volume": 90,
+    "kd": 6,
+    "intent": "T",
+    "source": "bank"
    },
    {
-    "keyword": "buy Talaria XXX Black Edition",
-    "source": "name"
+    "keyword": "talaria x3 australia",
+    "volume": 320,
+    "kd": 11,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "Talaria XXX Black Edition specs",
-    "source": "name"
+    "keyword": "talaria 3x",
+    "volume": 210,
+    "kd": 19,
+    "intent": "C",
+    "source": "bank"
    },
    {
-    "keyword": "Talaria XXX Black Edition warranty",
-    "source": "name"
+    "keyword": "talaria x3 top speed km h",
+    "volume": 90,
+    "kd": 26,
+    "intent": "C",
+    "source": "bank"
    }
   ],
   "faq": [
@@ -250,20 +400,60 @@
     "keyword": "Talaria XXX Black Edition finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Talaria X3 (XXX) Black Edition, 60V 40Ah",
+   "title": "Talaria X3 for Sale: XXX Black Edition | $5,490",
+   "meta": "Talaria X3 (XXX) Black Edition: 6.5kW peak, 60V 40Ah battery, belt drive and a listed 75 km/h at 50 kg. Delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What is the Talaria X3 price?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What is the Talaria X3 top speed in km h?",
+     "answer": "The listed top speed of this XXX Black Edition is 75 km/h, with a range of up to 80 km.",
+     "href": "/electric-dirt-bikes/",
+     "label": "See all electric dirt bikes"
+    },
+    {
+     "question": "What battery and motor does the X3 Talaria have?",
+     "answer": "A 60V 40Ah (2,400Wh) battery and a 6.5kW peak motor with carbon reinforced belt drive.",
+     "href": "/accessories/",
+     "label": "See batteries, chargers and accessories"
+    },
+    {
+     "question": "Is the Talaria X3 Australia delivery available to my state?",
+     "answer": "{delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "Is the Talaria 3X the same bike as the XXX?",
+     "answer": "Riders write the name as X3, 3X or XXX. This listing is the Talaria XXX Black Edition with a 50 kg listed weight.",
+     "href": "/shop/talaria-sting-r-mx4/",
+     "label": "Compare the Talaria Sting R MX4"
+    }
+   ]
+  }
  },
  "e-ride-pro-ss-2-0": {
   "primary": {
-   "keyword": "e-ride pro ss",
-   "volume": 110,
-   "kd": 14,
+   "keyword": "e ride pro ss 2.0",
+   "volume": 210,
+   "kd": 19,
    "intent": "C",
    "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "E-Ride Pro-SS 2.0 for sale",
-    "source": "name"
+    "keyword": "e ride pro 2.0",
+    "volume": 90,
+    "kd": 11,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "E-Ride Pro-SS 2.0 price",
@@ -274,11 +464,11 @@
     "source": "name"
    },
    {
-    "keyword": "E-Ride Pro-SS 2.0 specs",
+    "keyword": "E-Ride Pro-SS 2.0 for sale",
     "source": "name"
    },
    {
-    "keyword": "E-Ride Pro-SS 2.0 warranty",
+    "keyword": "E-Ride Pro-SS 2.0 specs",
     "source": "name"
    }
   ],
@@ -303,7 +493,26 @@
     "keyword": "E-Ride Pro-SS 2.0 finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "E Ride Pro SS 2.0 (72V 40Ah / 12kW)",
+   "title": "E Ride Pro SS 2.0 for Sale in Australia | $8,690",
+   "meta": "E Ride Pro SS 2.0 for sale: 72V 40Ah battery, 12kW peak, listed 95 km/h and up to 105 km range. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What are the E Ride Pro SS 2.0 specs?",
+     "answer": "12kW peak, 72V 40Ah (2,880Wh) battery, 95 km/h listed top speed, up to 105 km range, 64 kg and Fastace inverted forks.",
+     "href": "/brands/e-ride-pro/",
+     "label": "Compare E Ride Pro models"
+    },
+    {
+     "question": "How much is the E Ride Pro 2.0?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "e-ride-pro-sr": {
   "primary": {
@@ -457,16 +666,19 @@
  },
  "sur-ron-storm-bee-enduro": {
   "primary": {
-   "keyword": "surron storm bee",
-   "volume": 880,
-   "kd": 17,
-   "intent": "I",
+   "keyword": "surron storm bee price",
+   "volume": 70,
+   "kd": 19,
+   "intent": "T",
    "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Sur-Ron Storm Bee Enduro for sale",
-    "source": "name"
+    "keyword": "surron storm bee top speed",
+    "volume": 70,
+    "kd": 17,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Sur-Ron Storm Bee Enduro price",
@@ -477,11 +689,11 @@
     "source": "name"
    },
    {
-    "keyword": "Sur-Ron Storm Bee Enduro specs",
+    "keyword": "Sur-Ron Storm Bee Enduro for sale",
     "source": "name"
    },
    {
-    "keyword": "Sur-Ron Storm Bee Enduro warranty",
+    "keyword": "Sur-Ron Storm Bee Enduro specs",
     "source": "name"
    }
   ],
@@ -506,7 +718,26 @@
     "keyword": "Sur-Ron Storm Bee Enduro finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Storm Bee Price: Enduro 104V 55Ah",
+   "title": "Surron Storm Bee Price: Enduro 104V | $15,490",
+   "meta": "Surron Storm Bee price for the Enduro is $15,490 AUD: 22.5kW peak, 104V 55Ah battery and a listed 110 km/h. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "What is the Surron Storm Bee price in Australia?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What is the Surron Storm Bee top speed?",
+     "answer": "The listed top speed is 110 km/h, with Eco, Rain, Sport and Turbo modes plus reverse.",
+     "href": "/electric-dirt-bikes/sur-ron/",
+     "label": "Compare the Sur-Ron range"
+    }
+   ]
+  }
  },
  "segway-x260-dirt-ebike": {
   "primary": {
@@ -660,13 +891,26 @@
  },
  "arctic-leopard-e-xe-880": {
   "primary": {
-   "keyword": "Arctic Leopard E-XE 880 Enduro Electric Bike",
-   "source": "name"
+   "keyword": "arctic leopard electric bike",
+   "volume": 110,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Arctic Leopard E-XE 880 Enduro Electric Bike for sale",
-    "source": "name"
+    "keyword": "arctic leopard e bike",
+    "volume": 90,
+    "kd": 14,
+    "intent": "C",
+    "source": "bank"
+   },
+   {
+    "keyword": "arctic leopard e bikes",
+    "volume": 70,
+    "kd": 7,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Arctic Leopard E-XE 880 Enduro Electric Bike price",
@@ -677,11 +921,7 @@
     "source": "name"
    },
    {
-    "keyword": "Arctic Leopard E-XE 880 Enduro Electric Bike specs",
-    "source": "name"
-   },
-   {
-    "keyword": "Arctic Leopard E-XE 880 Enduro Electric Bike warranty",
+    "keyword": "Arctic Leopard E-XE 880 Enduro Electric Bike for sale",
     "source": "name"
    }
   ],
@@ -706,7 +946,32 @@
     "keyword": "Arctic Leopard E-XE 880 Enduro Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Arctic Leopard Electric Bike: E-XE 880 Enduro",
+   "title": "Arctic Leopard Electric Bike E-XE 880 | $11,490",
+   "meta": "Arctic Leopard electric bike E-XE 880: 15kW peak, 72V 43Ah battery, hydraulic clutch, listed 95 km/h and 68 kg. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "What power does this Arctic Leopard electric bike make?",
+     "answer": "The E-XE 880 is listed at 15kW peak with a 72V 43Ah battery and a listed 95 km/h.",
+     "href": "/electric-dirt-bikes/",
+     "label": "See all electric dirt bikes"
+    },
+    {
+     "question": "Does the Arctic Leopard e bike have a clutch?",
+     "answer": "Yes, it is listed with a hydraulic multi-plate manual clutch and a 68 kg total weight.",
+     "href": "/electric-dirt-bikes/",
+     "label": "See all electric dirt bikes"
+    },
+    {
+     "question": "How much do Arctic Leopard e bikes like the E-XE 880 cost?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "stealth-b-52-bomber": {
   "primary": {
@@ -810,20 +1075,23 @@
  },
  "super73-rx-mojave": {
   "primary": {
-   "keyword": "Super73-RX Mojave Scrambler Electric Moto",
-   "source": "name"
+   "keyword": "super73 ebike",
+   "volume": 590,
+   "kd": 25,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Super73-RX Mojave Scrambler Electric Moto for sale",
-    "source": "name"
-   },
    {
     "keyword": "Super73-RX Mojave Scrambler Electric Moto price",
     "source": "name"
    },
    {
     "keyword": "buy Super73-RX Mojave Scrambler Electric Moto",
+    "source": "name"
+   },
+   {
+    "keyword": "Super73-RX Mojave Scrambler Electric Moto for sale",
     "source": "name"
    },
    {
@@ -856,7 +1124,20 @@
     "keyword": "Super73-RX Mojave Scrambler Electric Moto finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Super73 Ebike: RX Mojave Scrambler",
+   "title": "Super73 Ebike RX Mojave Scrambler | $5,490",
+   "meta": "Super73 ebike RX Mojave: 960Wh removable battery, Magura 4-piston brakes and a listed 65 to 120 km range. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "How far does this Super73 ebike go?",
+     "answer": "Listed range is 65 to 120 km depending on assist mode, from a 960Wh removable battery. Check your state rules before using off-road mode.",
+     "href": "/shop/super73-s2-adventure/",
+     "label": "Compare the Super73 S2"
+    }
+   ]
+  }
  },
  "super73-s2-adventure": {
   "primary": {
@@ -1060,13 +1341,33 @@
  },
  "stark-varg-ex-80hp": {
   "primary": {
-   "keyword": "Stark Varg EX 80HP Competition Motocross",
-   "source": "name"
+   "keyword": "stark varg price",
+   "volume": 480,
+   "kd": 13,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Stark Varg EX 80HP Competition Motocross for sale",
-    "source": "name"
+    "keyword": "stark varg for sale",
+    "volume": 210,
+    "kd": 5,
+    "intent": "T",
+    "source": "bank"
+   },
+   {
+    "keyword": "stark varg price aud",
+    "volume": 210,
+    "kd": 6,
+    "intent": "T",
+    "source": "bank"
+   },
+   {
+    "keyword": "stark varg australia price",
+    "volume": 320,
+    "kd": 17,
+    "intent": "T",
+    "source": "bank"
    },
    {
     "keyword": "Stark Varg EX 80HP Competition Motocross price",
@@ -1074,14 +1375,6 @@
    },
    {
     "keyword": "buy Stark Varg EX 80HP Competition Motocross",
-    "source": "name"
-   },
-   {
-    "keyword": "Stark Varg EX 80HP Competition Motocross specs",
-    "source": "name"
-   },
-   {
-    "keyword": "Stark Varg EX 80HP Competition Motocross warranty",
     "source": "name"
    }
   ],
@@ -1106,17 +1399,55 @@
     "keyword": "Stark Varg EX 80HP Competition Motocross finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Stark Varg Price: EX 80HP Competition Motocross",
+   "title": "Stark Varg Price: EX 80HP in Australia | $18,990",
+   "meta": "Stark Varg price for the EX 80HP is $18,990 AUD: 938Nm rear wheel torque, 6.0 kWh battery and KYB suspension. Delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What is the Stark Varg price AUD for the EX 80HP?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "Is the Stark Varg for sale online?",
+     "answer": "Yes, the EX 80HP can be ordered on this page. {delivery}",
+     "href": "/shop/stark-varg-alpha-60hp/",
+     "label": "Compare the Alpha 60HP"
+    },
+    {
+     "question": "What do you get for the Stark Varg Australia price?",
+     "answer": "80HP, 938Nm at the rear wheel, a 6.0 kWh battery, KYB 310mm suspension front and rear and over 100 power curves, at 118 kg ready to ride.",
+     "href": "/blog/stark-varg-review-australia-2026/",
+     "label": "Read the Stark Varg review"
+    }
+   ]
+  }
  },
  "stark-varg-alpha-60hp": {
   "primary": {
-   "keyword": "Stark Varg Alpha 60HP Motocross",
-   "source": "name"
+   "keyword": "stark varg electric motocross bike",
+   "volume": 70,
+   "kd": 10,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Stark Varg Alpha 60HP Motocross for sale",
-    "source": "name"
+    "keyword": "stark varg e bike",
+    "volume": 210,
+    "kd": 21,
+    "intent": "T",
+    "source": "bank"
+   },
+   {
+    "keyword": "stark varg dirt bike",
+    "volume": 90,
+    "kd": 11,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Stark Varg Alpha 60HP Motocross price",
@@ -1127,11 +1458,7 @@
     "source": "name"
    },
    {
-    "keyword": "Stark Varg Alpha 60HP Motocross specs",
-    "source": "name"
-   },
-   {
-    "keyword": "Stark Varg Alpha 60HP Motocross warranty",
+    "keyword": "Stark Varg Alpha 60HP Motocross for sale",
     "source": "name"
    }
   ],
@@ -1156,7 +1483,32 @@
     "keyword": "Stark Varg Alpha 60HP Motocross finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Stark Varg Electric Motocross Bike: Alpha 60HP",
+   "title": "Stark Varg Electric Motocross Bike Alpha | $16,990",
+   "meta": "Stark Varg electric motocross bike, Alpha 60HP: 820Nm rear wheel torque, 6.0 kWh battery, KYB suspension. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "What power does the Stark Varg electric motocross bike have?",
+     "answer": "The Alpha is listed at 60HP (45kW) with 820Nm at the rear wheel and a 6.0 kWh structural battery.",
+     "href": "/shop/stark-varg-ex-80hp/",
+     "label": "Compare the EX 80HP"
+    },
+    {
+     "question": "What suspension is on the Stark Varg dirt bike?",
+     "answer": "KYB 48mm closed cartridge forks with 310mm travel, at a listed weight of 118 kg.",
+     "href": "/electric-dirt-bikes/",
+     "label": "See all electric dirt bikes"
+    },
+    {
+     "question": "How much is the Stark Varg e bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "sur-ron-storm-bee-mx": {
   "primary": {
@@ -1310,20 +1662,23 @@
  },
  "72v-42ah-lithium-battery-upgrade": {
   "primary": {
-   "keyword": "72V 42Ah High-Discharge Lithium Battery Pack",
-   "source": "name"
+   "keyword": "72v surron battery",
+   "volume": 110,
+   "kd": 8,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "72V 42Ah High-Discharge Lithium Battery Pack for sale",
-    "source": "name"
-   },
    {
     "keyword": "72V 42Ah High-Discharge Lithium Battery Pack price",
     "source": "name"
    },
    {
     "keyword": "buy 72V 42Ah High-Discharge Lithium Battery Pack",
+    "source": "name"
+   },
+   {
+    "keyword": "72V 42Ah High-Discharge Lithium Battery Pack for sale",
     "source": "name"
    },
    {
@@ -1356,7 +1711,20 @@
     "keyword": "72V 42Ah High-Discharge Lithium Battery Pack finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "72V Surron Battery Upgrade: 42Ah Lithium Pack",
+   "title": "72V Surron Battery Upgrade 42Ah | $2,190",
+   "meta": "72V Surron battery upgrade, 42Ah and 3,024Wh with a Bluetooth BMS, for Light Bee X and Talaria. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What is in this 72V Surron battery upgrade?",
+     "answer": "A 72V nominal (84V full charge) 42Ah pack of 3,024Wh using Molicel 21700 cells, rated 250A continuous and 350A peak, with a Bluetooth BMS. It is listed for the Light Bee X and Talaria; confirm fitment with us first.",
+     "href": "/shop/torp-tc500-controller/",
+     "label": "See the Torp TC500 controller"
+    }
+   ]
+  }
  },
  "72v-50ah-long-range-battery": {
   "primary": {
@@ -1510,13 +1878,19 @@
  },
  "sur-ron-oem-60v-40ah-replacement": {
   "primary": {
-   "keyword": "Sur-Ron Genuine OEM 60V 40Ah Replacement Battery",
-   "source": "name"
+   "keyword": "surron battery",
+   "volume": 390,
+   "kd": 9,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Sur-Ron Genuine OEM 60V 40Ah Replacement Battery for sale",
-    "source": "name"
+    "keyword": "surron lbx battery",
+    "volume": 70,
+    "kd": 27,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Sur-Ron Genuine OEM 60V 40Ah Replacement Battery price",
@@ -1527,11 +1901,11 @@
     "source": "name"
    },
    {
-    "keyword": "Sur-Ron Genuine OEM 60V 40Ah Replacement Battery specs",
+    "keyword": "Sur-Ron Genuine OEM 60V 40Ah Replacement Battery for sale",
     "source": "name"
    },
    {
-    "keyword": "Sur-Ron Genuine OEM 60V 40Ah Replacement Battery warranty",
+    "keyword": "Sur-Ron Genuine OEM 60V 40Ah Replacement Battery specs",
     "source": "name"
    }
   ],
@@ -1556,7 +1930,26 @@
     "keyword": "Sur-Ron Genuine OEM 60V 40Ah Replacement Battery finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Battery: Genuine OEM 60V 40Ah Replacement",
+   "title": "Surron Battery 60V 40Ah Genuine Replacement | $1,790",
+   "meta": "Surron battery, genuine OEM 60V 40Ah replacement for the Light Bee X, listed at 11.5 kg in an aluminium case. Delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Which bike does this Surron battery fit?",
+     "answer": "It is listed as the replacement battery for the Sur-Ron Light Bee X. Message us your model and year to confirm fitment before ordering.",
+     "href": "/shop/sur-ron-light-bee-x/",
+     "label": "See the Light Bee X"
+    },
+    {
+     "question": "What is the capacity of this Surron LBX battery?",
+     "answer": "It is 60V nominal and 40Ah (2,400Wh), with an aluminium extrusion case, rubber bumpers and a listed weight of 11.5 kg.",
+     "href": "/accessories/",
+     "label": "See batteries, chargers and accessories"
+    }
+   ]
+  }
  },
  "talaria-oem-60v-45ah-replacement": {
   "primary": {
@@ -1610,20 +2003,23 @@
  },
  "15a-fast-charger-60v-72v": {
   "primary": {
-   "keyword": "15A Smart Fast Charger",
-   "source": "name"
+   "keyword": "surron charger",
+   "volume": 70,
+   "kd": 5,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "15A Smart Fast Charger for sale",
-    "source": "name"
-   },
    {
     "keyword": "15A Smart Fast Charger price",
     "source": "name"
    },
    {
     "keyword": "buy 15A Smart Fast Charger",
+    "source": "name"
+   },
+   {
+    "keyword": "15A Smart Fast Charger for sale",
     "source": "name"
    },
    {
@@ -1656,7 +2052,20 @@
     "keyword": "15A Smart Fast Charger finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Surron Charger: 15A Fast Charger, 60V and 72V",
+   "title": "Surron Charger 15A Fast, 60V and 72V | $380",
+   "meta": "Surron charger with 15A fast charging for 60V and 72V packs, adjustable 5A, 10A or 15A, digital readout and AU plug. Delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Which packs does this Surron charger suit?",
+     "answer": "It auto-detects 60V and 72V, runs from a 220V to 240V Australian wall plug and is adjustable to 5A, 10A or 15A. Send us your battery connector to confirm before ordering.",
+     "href": "/accessories/",
+     "label": "See batteries, chargers and accessories"
+    }
+   ]
+  }
  },
  "20a-ultra-fast-pit-charger": {
   "primary": {
@@ -1760,20 +2169,23 @@
  },
  "battery-carry-backpack-harness": {
   "primary": {
-   "keyword": "Heavy-Duty Waterproof Battery Carry Backpack & Harness",
-   "source": "name"
+   "keyword": "e bike battery bag",
+   "volume": 210,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Heavy-Duty Waterproof Battery Carry Backpack & Harness for sale",
-    "source": "name"
-   },
    {
     "keyword": "Heavy-Duty Waterproof Battery Carry Backpack & Harness price",
     "source": "name"
    },
    {
     "keyword": "buy Heavy-Duty Waterproof Battery Carry Backpack & Harness",
+    "source": "name"
+   },
+   {
+    "keyword": "Heavy-Duty Waterproof Battery Carry Backpack & Harness for sale",
     "source": "name"
    },
    {
@@ -1806,7 +2218,20 @@
     "keyword": "Heavy-Duty Waterproof Battery Carry Backpack & Harness finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "E Bike Battery Bag: Waterproof Carry Backpack and Harness",
+   "title": "E Bike Battery Bag Backpack and Harness | $185",
+   "meta": "E bike battery bag with harness in 1000D Cordura with a waterproof coating, listed for 60V and 72V batteries up to 16 kg. Order online.",
+   "faqs": [
+    {
+     "question": "What fits in this e bike battery bag?",
+     "answer": "It is listed for 60V and 72V batteries up to 16 kg, with dual chest buckles and a padded waist belt. Measure your pack before ordering.",
+     "href": "/accessories/",
+     "label": "See batteries, chargers and accessories"
+    }
+   ]
+  }
  },
  "anderson-to-qs8-heavy-duty-adapter": {
   "primary": {
@@ -1910,13 +2335,19 @@
  },
  "torp-tc500-controller": {
   "primary": {
-   "keyword": "Torp TC500 Plug-and-Play Tunable Controller",
-   "source": "name"
+   "keyword": "torp controller",
+   "volume": 70,
+   "kd": 5,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Torp TC500 Plug-and-Play Tunable Controller for sale",
-    "source": "name"
+    "keyword": "surron controller",
+    "volume": 170,
+    "kd": 8,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Torp TC500 Plug-and-Play Tunable Controller price",
@@ -1927,11 +2358,11 @@
     "source": "name"
    },
    {
-    "keyword": "Torp TC500 Plug-and-Play Tunable Controller specs",
+    "keyword": "Torp TC500 Plug-and-Play Tunable Controller for sale",
     "source": "name"
    },
    {
-    "keyword": "Torp TC500 Plug-and-Play Tunable Controller warranty",
+    "keyword": "Torp TC500 Plug-and-Play Tunable Controller specs",
     "source": "name"
    }
   ],
@@ -1956,7 +2387,26 @@
     "keyword": "Torp TC500 Plug-and-Play Tunable Controller finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Torp Controller TC500: Plug-and-Play Tunable Controller",
+   "title": "Torp Controller TC500 Plug and Play | $1,390",
+   "meta": "Torp controller TC500, plug and play for Sur-Ron and Talaria with Bluetooth app tuning, 48V to 84V support and 500A phase current.",
+   "faqs": [
+    {
+     "question": "What does the Torp controller change?",
+     "answer": "The TC500 is listed to lift output to 8.5kW on a stock battery and 17kW on 72V packs, with iOS and Android Bluetooth diagnostics. Modified bikes are for private property and closed courses.",
+     "href": "/shop/72v-42ah-lithium-battery-upgrade/",
+     "label": "See the 72V battery upgrade"
+    },
+    {
+     "question": "Is this a plug and play Surron controller?",
+     "answer": "Yes, it is listed as plug and play with the stock wiring harness for Sur-Ron and Talaria, 48V to 84V. Confirm your model and year with us first.",
+     "href": "/electric-dirt-bikes/sur-ron/",
+     "label": "Compare the Sur-Ron range"
+    }
+   ]
+  }
  },
  "torp-tc1000-controller": {
   "primary": {
@@ -2010,20 +2460,23 @@
  },
  "ebmx-x-9000-controller": {
   "primary": {
-   "keyword": "EBMX X-9000 Extreme Motor Controller & Display",
-   "source": "name"
+   "keyword": "ebmx controller",
+   "volume": 260,
+   "kd": 17,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "EBMX X-9000 Extreme Motor Controller & Display for sale",
-    "source": "name"
-   },
    {
     "keyword": "EBMX X-9000 Extreme Motor Controller & Display price",
     "source": "name"
    },
    {
     "keyword": "buy EBMX X-9000 Extreme Motor Controller & Display",
+    "source": "name"
+   },
+   {
+    "keyword": "EBMX X-9000 Extreme Motor Controller & Display for sale",
     "source": "name"
    },
    {
@@ -2056,7 +2509,20 @@
     "keyword": "EBMX X-9000 Extreme Motor Controller & Display finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "EBMX Controller X-9000 with Colour Display",
+   "title": "EBMX Controller X-9000 and Display | $1,690",
+   "meta": "EBMX controller X-9000 with colour waterproof dash, 40V to 100V support and up to 25kW peak with an upgraded battery. Order online.",
+   "faqs": [
+    {
+     "question": "What comes with the EBMX controller?",
+     "answer": "The X-9000 is listed with a full colour waterproof handlebar display, supports 40V to 100V and reaches up to 25kW peak with an upgraded battery. Modified bikes are for private property and closed courses.",
+     "href": "/shop/84v-45ah-extreme-voltage-battery/",
+     "label": "See the 84V race battery"
+    }
+   ]
+  }
  },
  "fastace-alx13rc-inverted-fork": {
   "primary": {
@@ -3110,13 +3576,19 @@
  },
  "husqvarna-ee-5-youth-electric": {
   "primary": {
-   "keyword": "Husqvarna EE 5 Youth Electric Motocross",
-   "source": "name"
+   "keyword": "husqvarna electric bike",
+   "volume": 170,
+   "kd": 10,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Husqvarna EE 5 Youth Electric Motocross for sale",
-    "source": "name"
+    "keyword": "husqvarna electric bicycle",
+    "volume": 140,
+    "kd": 13,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Husqvarna EE 5 Youth Electric Motocross price",
@@ -3127,11 +3599,11 @@
     "source": "name"
    },
    {
-    "keyword": "Husqvarna EE 5 Youth Electric Motocross specs",
+    "keyword": "Husqvarna EE 5 Youth Electric Motocross for sale",
     "source": "name"
    },
    {
-    "keyword": "Husqvarna EE 5 Youth Electric Motocross warranty",
+    "keyword": "Husqvarna EE 5 Youth Electric Motocross specs",
     "source": "name"
    }
   ],
@@ -3156,7 +3628,26 @@
     "keyword": "Husqvarna EE 5 Youth Electric Motocross finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Husqvarna Electric Bike for Kids: EE 5 Motocross",
+   "title": "Husqvarna Electric Bike: EE 5 Youth MX | $7,490",
+   "meta": "Husqvarna electric bike EE 5 for ages 4 to 10: 48V battery, WP XACT suspension and a listed 26 kg. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What age is the Husqvarna electric bike EE 5 for?",
+     "answer": "It is listed for ages 4 to 10, with a 1,100W motor and a listed weight of 26 kg. Always supervise young riders.",
+     "href": "/electric-motor-bikes/kids/",
+     "label": "See kids electric motor bikes"
+    },
+    {
+     "question": "Is this a pedal Husqvarna electric bicycle?",
+     "answer": "No. The EE 5 is a youth electric motocross bike for off-road use, with WP XACT suspension front and rear and an 80 minute listed charge time.",
+     "href": "/electric-dirt-bikes/",
+     "label": "See all electric dirt bikes"
+    }
+   ]
+  }
  },
  "oset-20-0-racing-junior": {
   "primary": {
@@ -3760,13 +4251,26 @@
  },
  "chubbie-v3-electric-beach-cruiser": {
   "primary": {
-   "keyword": "CHUBBIE 3 Electric Bike",
-   "source": "name"
+   "keyword": "electric beach cruiser bicycle",
+   "volume": 390,
+   "kd": 9,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "CHUBBIE 3 Electric Bike for sale",
-    "source": "name"
+    "keyword": "electric beach cruiser bike",
+    "volume": 50,
+    "kd": 12,
+    "intent": "C",
+    "source": "bank"
+   },
+   {
+    "keyword": "electric beach cruisers",
+    "volume": 110,
+    "kd": 19,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "CHUBBIE 3 Electric Bike price",
@@ -3777,11 +4281,7 @@
     "source": "name"
    },
    {
-    "keyword": "CHUBBIE 3 Electric Bike specs",
-    "source": "name"
-   },
-   {
-    "keyword": "CHUBBIE 3 Electric Bike warranty",
+    "keyword": "CHUBBIE 3 Electric Bike for sale",
     "source": "name"
    }
   ],
@@ -3806,7 +4306,32 @@
     "keyword": "CHUBBIE 3 Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Electric Beach Cruiser Bicycle: CHUBBIE 3",
+   "title": "Electric Beach Cruiser Bicycle CHUBBIE 3 | $3,490",
+   "meta": "Electric beach cruiser bicycle CHUBBIE 3: 48V 20Ah battery, 26 inch wheels, hydraulic brakes and up to 80 km listed range. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "How far does this electric beach cruiser bicycle go?",
+     "answer": "Listed range is up to 80 km from a 48V 20Ah battery, with Shimano 7 speed gears and a 120 kg maximum load.",
+     "href": "/electric-fat-tyre-bikes/",
+     "label": "Compare fat tyre electric bikes"
+    },
+    {
+     "question": "Is this electric beach cruiser bike road compliant?",
+     "answer": "It is sold either as a 250W road-compliant model with pedal assist to 25 km/h, or as an off-road model for private property. Choose at purchase.",
+     "href": "/shop/chubbie-s-v3-electric-beach-cruiser/",
+     "label": "See the step-through CHUBBIE-S"
+    },
+    {
+     "question": "Which colours do your electric beach cruisers like this come in?",
+     "answer": "Matte Black, Slate and Army Green. Add your frame, colour and model choice in the order note.",
+     "href": "/electric-fat-tyre-bikes/",
+     "label": "Compare fat tyre electric bikes"
+    }
+   ]
+  }
  },
  "chubbie-s-v3-electric-beach-cruiser": {
   "primary": {
@@ -4360,20 +4885,23 @@
  },
  "apollo-rxf-sedna-12-inch-electric-balance-bike": {
   "primary": {
-   "keyword": "Apollo RXF Sedna 12 Inch Electric Balance Bike",
-   "source": "name"
+   "keyword": "12 inch electric balance bike",
+   "volume": 110,
+   "kd": 15,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Apollo RXF Sedna 12 Inch Electric Balance Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Apollo RXF Sedna 12 Inch Electric Balance Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Apollo RXF Sedna 12 Inch Electric Balance Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Apollo RXF Sedna 12 Inch Electric Balance Bike for sale",
     "source": "name"
    },
    {
@@ -4406,7 +4934,20 @@
     "keyword": "Apollo RXF Sedna 12 Inch Electric Balance Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Apollo RXF Sedna 12 Inch Electric Balance Bike",
+   "title": "12 Inch Electric Balance Bike: Apollo Sedna | $699",
+   "meta": "12 inch electric balance bike, the Apollo RXF Sedna: 100W motor and 14 kg listed weight for supervised young riders. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "How heavy is this 12 inch electric balance bike?",
+     "answer": "It is listed at 14 kg with a 100W motor. Always supervise young riders on private property.",
+     "href": "/electric-balance-bikes/",
+     "label": "Compare electric balance bikes"
+    }
+   ]
+  }
  },
  "apollo-rxf-evo18-blue-e-bmx": {
   "primary": {
@@ -5163,13 +5704,26 @@
  },
  "flight-risk-fr555-fat-tyre-electric-bike": {
   "primary": {
-   "keyword": "Flight Risk FR555 Fat Tyre Electric Bike",
-   "source": "name"
+   "keyword": "flight risk electric bike",
+   "volume": 880,
+   "kd": 8,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Flight Risk FR555 Fat Tyre Electric Bike for sale",
-    "source": "name"
+    "keyword": "flight risk e bikes",
+    "volume": 590,
+    "kd": 17,
+    "intent": "C",
+    "source": "bank"
+   },
+   {
+    "keyword": "flight risk electric bikes",
+    "volume": 260,
+    "kd": 14,
+    "intent": "T",
+    "source": "bank"
    },
    {
     "keyword": "Flight Risk FR555 Fat Tyre Electric Bike price",
@@ -5180,11 +5734,7 @@
     "source": "name"
    },
    {
-    "keyword": "Flight Risk FR555 Fat Tyre Electric Bike specs",
-    "source": "name"
-   },
-   {
-    "keyword": "Flight Risk FR555 Fat Tyre Electric Bike warranty",
+    "keyword": "Flight Risk FR555 Fat Tyre Electric Bike for sale",
     "source": "name"
    }
   ],
@@ -5209,17 +5759,48 @@
     "keyword": "Flight Risk FR555 Fat Tyre Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Flight Risk Electric Bike: FR555 Fat Tyre",
+   "title": "Flight Risk Electric Bike FR555 Fat Tyre | $3,999",
+   "meta": "Flight Risk electric bike, the FR555 fat tyre model with a full frame design and a 2-year manufacturer warranty. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the FR555 Flight Risk electric bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "What warranty do Flight Risk e bikes like the FR555 carry?",
+     "answer": "{warranty}",
+     "href": "/warranty-and-service/",
+     "label": "Warranty and service details"
+    },
+    {
+     "question": "Which Flight Risk electric bikes can I compare it with?",
+     "answer": "See the FR101 for ages 4 to 7, the FR666 and the FR777 in our range.",
+     "href": "/shop/flight-risk-fr777/",
+     "label": "See the Flight Risk FR777"
+    }
+   ]
+  }
  },
  "apollo-rxf-evo-20-kids-electric-bike": {
   "primary": {
-   "keyword": "Apollo RXF EVO 20 Kids Electric Bike",
-   "source": "name"
+   "keyword": "apollo electric bike",
+   "volume": 70,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Apollo RXF EVO 20 Kids Electric Bike for sale",
-    "source": "name"
+    "keyword": "electric bike apollo",
+    "volume": 70,
+    "kd": 6,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Apollo RXF EVO 20 Kids Electric Bike price",
@@ -5230,11 +5811,11 @@
     "source": "name"
    },
    {
-    "keyword": "Apollo RXF EVO 20 Kids Electric Bike specs",
+    "keyword": "Apollo RXF EVO 20 Kids Electric Bike for sale",
     "source": "name"
    },
    {
-    "keyword": "Apollo RXF EVO 20 Kids Electric Bike warranty",
+    "keyword": "Apollo RXF EVO 20 Kids Electric Bike specs",
     "source": "name"
    }
   ],
@@ -5259,7 +5840,26 @@
     "keyword": "Apollo RXF EVO 20 Kids Electric Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Apollo Electric Bike for Kids: RXF EVO 20",
+   "title": "Apollo Electric Bike for Kids RXF EVO 20 | $2,499",
+   "meta": "Apollo electric bike for kids, the RXF EVO 20: 750W motor, 36V 7.5Ah removable battery, listed 15 km/h. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "What motor does this Apollo electric bike use?",
+     "answer": "A 36V 750W brushless motor with a 36V 7.5Ah removable lithium battery, listed at 15 km/h and 44 kg.",
+     "href": "/electric-balance-bikes/",
+     "label": "Compare electric balance bikes"
+    },
+    {
+     "question": "How much is the electric bike Apollo RXF EVO 20?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "ronster-rides-the-rizzler-electric-pit-bike": {
   "primary": {
@@ -5313,20 +5913,23 @@
  },
  "ycf-12-electric-balance-bike": {
   "primary": {
-   "keyword": "YCF 12\" Electric Balance Bike",
-   "source": "name"
+   "keyword": "ycf electric balance bike",
+   "volume": 70,
+   "kd": 5,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "YCF 12\" Electric Balance Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "YCF 12\" Electric Balance Bike price",
     "source": "name"
    },
    {
     "keyword": "buy YCF 12\" Electric Balance Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "YCF 12\" Electric Balance Bike for sale",
     "source": "name"
    },
    {
@@ -5359,7 +5962,20 @@
     "keyword": "YCF 12\" Electric Balance Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "YCF Electric Balance Bike, 12 Inch",
+   "title": "YCF Electric Balance Bike 12 Inch | $799",
+   "meta": "YCF electric balance bike, 12 inch: 170W motor, listed 12 km/h, suited to children aged 3 to 5. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What age suits the YCF electric balance bike?",
+     "answer": "The listing suits children aged 3 to 5, with a 170W motor and a 12 km/h listed top speed. Contact us for current stock timing.",
+     "href": "/shop/ycf-16-electric-balance-bike/",
+     "label": "Compare the YCF 16 inch"
+    }
+   ]
+  }
  },
  "ycf-16-electric-balance-bike": {
   "primary": {
@@ -5463,13 +6079,33 @@
  },
  "ebox-v3-60-electric-pit-bike-3300w-60v": {
   "primary": {
-   "keyword": "Ebox V3 60 Electric Pit Bike 3300W 60V",
-   "source": "name"
+   "keyword": "ebox 3.0",
+   "volume": 590,
+   "kd": 9,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Ebox V3 60 Electric Pit Bike 3300W 60V for sale",
-    "source": "name"
+    "keyword": "ebox 3.0 australia",
+    "volume": 70,
+    "kd": 7,
+    "intent": "C",
+    "source": "bank"
+   },
+   {
+    "keyword": "ebox ebike",
+    "volume": 170,
+    "kd": 17,
+    "intent": "C",
+    "source": "bank"
+   },
+   {
+    "keyword": "ebox australia",
+    "volume": 390,
+    "kd": 8,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Ebox V3 60 Electric Pit Bike 3300W 60V price",
@@ -5477,14 +6113,6 @@
    },
    {
     "keyword": "buy Ebox V3 60 Electric Pit Bike 3300W 60V",
-    "source": "name"
-   },
-   {
-    "keyword": "Ebox V3 60 Electric Pit Bike 3300W 60V specs",
-    "source": "name"
-   },
-   {
-    "keyword": "Ebox V3 60 Electric Pit Bike 3300W 60V warranty",
     "source": "name"
    }
   ],
@@ -5509,7 +6137,38 @@
     "keyword": "Ebox V3 60 Electric Pit Bike 3300W 60V finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Ebox 3.0 (V3) 60 Electric Pit Bike 60V",
+   "title": "Ebox 3.0 Electric Pit Bike: V3 60 | $2,400",
+   "meta": "Ebox 3.0 pit bike, the V3 60 with a 60V 18.2Ah battery and 65 kg listed weight, $2,400 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "Is the Ebox 3.0 the same as the Ebox V3?",
+     "answer": "V3 is the third generation Ebox. This listing is the V3 60 with a 60V 18.2Ah battery and a 65 kg listed weight.",
+     "href": "/electric-pit-bikes/",
+     "label": "Compare electric pit bikes"
+    },
+    {
+     "question": "Can I order the Ebox 3.0 Australia wide?",
+     "answer": "{delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "How much is this Ebox ebike pit bike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/electric-pit-bikes/",
+     "label": "Compare electric pit bikes"
+    },
+    {
+     "question": "What warranty applies to Ebox Australia orders of this bike?",
+     "answer": "{warranty}",
+     "href": "/warranty-and-service/",
+     "label": "Warranty and service details"
+    }
+   ]
+  }
  },
  "crossfire-ecr2000-kids-electric-dirt-bike": {
   "primary": {
@@ -5563,13 +6222,26 @@
  },
  "dragster-60-electric-pit-bike-3300w-60v": {
   "primary": {
-   "keyword": "Dragster 60 Electric Pit Bike 3300W 60V",
-   "source": "name"
+   "keyword": "ebox dragster for sale",
+   "volume": 90,
+   "kd": 18,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Dragster 60 Electric Pit Bike 3300W 60V for sale",
-    "source": "name"
+    "keyword": "ebox dragster price",
+    "volume": 70,
+    "kd": 18,
+    "intent": "T",
+    "source": "bank"
+   },
+   {
+    "keyword": "dragster ebox",
+    "volume": 140,
+    "kd": 22,
+    "intent": "T",
+    "source": "bank"
    },
    {
     "keyword": "Dragster 60 Electric Pit Bike 3300W 60V price",
@@ -5580,11 +6252,7 @@
     "source": "name"
    },
    {
-    "keyword": "Dragster 60 Electric Pit Bike 3300W 60V specs",
-    "source": "name"
-   },
-   {
-    "keyword": "Dragster 60 Electric Pit Bike 3300W 60V warranty",
+    "keyword": "Dragster 60 Electric Pit Bike 3300W 60V for sale",
     "source": "name"
    }
   ],
@@ -5609,7 +6277,32 @@
     "keyword": "Dragster 60 Electric Pit Bike 3300W 60V finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Ebox Dragster for Sale: Dragster 60 Pit Bike 60V",
+   "title": "Ebox Dragster for Sale: Dragster 60 | $2,400",
+   "meta": "Ebox Dragster for sale: the Dragster 60 electric pit bike, 3300W 60V, 55 kg listed weight, $2,400 AUD. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What is the Ebox Dragster price for the 60?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "How big is the Dragster Ebox 60 pit bike?",
+     "answer": "It is listed at 55 kg and 120 x 33 x 72 cm.",
+     "href": "/electric-pit-bikes/",
+     "label": "Compare electric pit bikes"
+    },
+    {
+     "question": "Where can I compare an Ebox Dragster for sale?",
+     "answer": "Our range has the Dragster 60, 60R and EBX 72RS next to the Ebox V3 models.",
+     "href": "/blog/ebox-dragster-electric-pit-bike-australia/",
+     "label": "Read the Ebox Dragster range guide"
+    }
+   ]
+  }
  },
  "rfn-warrior-youth-sx-e8-electric-dirt-bike": {
   "primary": {
@@ -5663,20 +6356,23 @@
  },
  "dhz-5000e-5000w-electric-dirt-bike": {
   "primary": {
-   "keyword": "DHZ 5000E 5000W Electric Dirt Bike",
-   "source": "name"
+   "keyword": "dhz electric dirt bike",
+   "volume": 50,
+   "kd": 1,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "DHZ 5000E 5000W Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "DHZ 5000E 5000W Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy DHZ 5000E 5000W Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "DHZ 5000E 5000W Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -5709,24 +6405,40 @@
     "keyword": "DHZ 5000E 5000W Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "DHZ Electric Dirt Bike 5000E, 72V",
+   "title": "DHZ Electric Dirt Bike 5000E 72V | $3,499",
+   "meta": "DHZ electric dirt bike 5000E: 5000W motor, 72V 30Ah battery, listed 85 km/h and 90 kg, $3,499 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "How fast is the DHZ electric dirt bike 5000E?",
+     "answer": "It is listed at 85 km/h with a 5000W motor and a 72V 30Ah battery, weighing 90 kg.",
+     "href": "/shop/dhz-7500e-7500w-electric-dirt-bike-19-front-16-rear-off-road/",
+     "label": "Compare the DHZ 7500E"
+    }
+   ]
+  }
  },
  "dhz-7500e-7500w-electric-dirt-bike-19-front-16-rear-off-road": {
   "primary": {
-   "keyword": "DHZ 7500E 7500W Electric Dirt Bike",
-   "source": "name"
+   "keyword": "dhz electric bike",
+   "volume": 140,
+   "kd": 5,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "DHZ 7500E 7500W Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "DHZ 7500E 7500W Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy DHZ 7500E 7500W Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "DHZ 7500E 7500W Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -5759,17 +6471,36 @@
     "keyword": "DHZ 7500E 7500W Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "DHZ Electric Bike 7500E Off Road, 84V",
+   "title": "DHZ Electric Bike 7500E Off Road 84V | $3,999",
+   "meta": "DHZ electric bike 7500E for off road: 7500W motor, 84V 30Ah battery, 19 inch front and 16 inch rear, listed 90 km/h. Delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "What are the specs of this DHZ electric bike?",
+     "answer": "7500W motor, 84V 30Ah battery, 19 inch front and 16 inch rear wheels, listed top speed 90 km/h and 98 kg.",
+     "href": "/shop/dhz-5000e-5000w-electric-dirt-bike/",
+     "label": "Compare the DHZ 5000E"
+    }
+   ]
+  }
  },
  "dhz-16-800w-electric-balance-bike": {
   "primary": {
-   "keyword": "DHZ 16\" 800W Electric Balance Bike",
-   "source": "name"
+   "keyword": "16 inch electric balance bike",
+   "volume": 110,
+   "kd": 9,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "DHZ 16\" 800W Electric Balance Bike for sale",
-    "source": "name"
+    "keyword": "electric balance bike 16 inch",
+    "volume": 70,
+    "kd": 4,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "DHZ 16\" 800W Electric Balance Bike price",
@@ -5780,11 +6511,11 @@
     "source": "name"
    },
    {
-    "keyword": "DHZ 16\" 800W Electric Balance Bike specs",
+    "keyword": "DHZ 16\" 800W Electric Balance Bike for sale",
     "source": "name"
    },
    {
-    "keyword": "DHZ 16\" 800W Electric Balance Bike warranty",
+    "keyword": "DHZ 16\" 800W Electric Balance Bike specs",
     "source": "name"
    }
   ],
@@ -5809,24 +6540,46 @@
     "keyword": "DHZ 16\" 800W Electric Balance Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "DHZ 16 Inch Electric Balance Bike 800W",
+   "title": "16 Inch Electric Balance Bike: DHZ 800W | $1,199",
+   "meta": "16 inch electric balance bike from DHZ: 800W motor, 36V 5Ah battery, listed 15 km/h and 19 kg. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How fast is this 16 inch electric balance bike?",
+     "answer": "It is listed at 15 km/h with an 800W motor and a 36V 5Ah battery. Always supervise young riders.",
+     "href": "/electric-balance-bikes/",
+     "label": "Compare electric balance bikes"
+    },
+    {
+     "question": "Who suits an electric balance bike 16 inch size?",
+     "answer": "Check your child's inside leg and weight against the bike, which is listed at 19 kg. Message us if you are unsure.",
+     "href": "/shop/dhz-16-400w-electric-balance-bike/",
+     "label": "Compare the DHZ 400W"
+    }
+   ]
+  }
  },
  "wired-bikes-electric-balance-bike-mk-ii": {
   "primary": {
-   "keyword": "Wired Bikes Electric Balance Bike - Mk II",
-   "source": "name"
+   "keyword": "wired electric balance bike",
+   "volume": 110,
+   "kd": 6,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Wired Bikes Electric Balance Bike - Mk II for sale",
-    "source": "name"
-   },
    {
     "keyword": "Wired Bikes Electric Balance Bike - Mk II price",
     "source": "name"
    },
    {
     "keyword": "buy Wired Bikes Electric Balance Bike - Mk II",
+    "source": "name"
+   },
+   {
+    "keyword": "Wired Bikes Electric Balance Bike - Mk II for sale",
     "source": "name"
    },
    {
@@ -5859,7 +6612,20 @@
     "keyword": "Wired Bikes Electric Balance Bike - Mk II finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Wired Electric Balance Bike Mk II, 12 Inch",
+   "title": "Wired Electric Balance Bike Mk II | $899.95",
+   "meta": "Wired electric balance bike Mk II with 12 inch wheels, a low seat and suspension forks for new young riders. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Who is the Wired electric balance bike for?",
+     "answer": "The listing describes it for riders with little or no balance bike experience, with 12 inch wheels and a low 360mm seat.",
+     "href": "/electric-balance-bikes/",
+     "label": "Compare electric balance bikes"
+    }
+   ]
+  }
  },
  "wired-bikes-electric-balance-bike-mk-ii-16-pearl-white": {
   "primary": {
@@ -6266,13 +7032,19 @@
  },
  "bonnell-775-mx-electric-dirt-bike": {
   "primary": {
-   "keyword": "Bonnell 775 MX Electric Dirt Bike",
-   "source": "name"
+   "keyword": "bonnell 775 mx australia price",
+   "volume": 110,
+   "kd": 7,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Bonnell 775 MX Electric Dirt Bike for sale",
-    "source": "name"
+    "keyword": "bonnell 775 mx price",
+    "volume": 90,
+    "kd": 13,
+    "intent": "T",
+    "source": "bank"
    },
    {
     "keyword": "Bonnell 775 MX Electric Dirt Bike price",
@@ -6283,11 +7055,11 @@
     "source": "name"
    },
    {
-    "keyword": "Bonnell 775 MX Electric Dirt Bike specs",
+    "keyword": "Bonnell 775 MX Electric Dirt Bike for sale",
     "source": "name"
    },
    {
-    "keyword": "Bonnell 775 MX Electric Dirt Bike warranty",
+    "keyword": "Bonnell 775 MX Electric Dirt Bike specs",
     "source": "name"
    }
   ],
@@ -6312,7 +7084,26 @@
     "keyword": "Bonnell 775 MX Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Bonnell 775 MX Australia Price and Order",
+   "title": "Bonnell 775 MX Australia Price | $8,695",
+   "meta": "Bonnell 775 MX Australia price is $8,695 AUD for this electric dirt bike. Order online with delivery Australia-wide and 10% off by crypto or PayID.",
+   "faqs": [
+    {
+     "question": "What is the Bonnell 775 MX Australia price?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "Can I save on the Bonnell 775 MX price?",
+     "answer": "Paying with crypto or PayID takes 10% off, making it {crypto} AUD instead of {price} AUD.",
+     "href": "/electric-dirt-bikes/",
+     "label": "See all electric dirt bikes"
+    }
+   ]
+  }
  },
  "ronster-rides-rtr-sport-electric-pit-bike": {
   "primary": {
@@ -6466,16 +7257,26 @@
  },
  "e-ride-pro-mini": {
   "primary": {
-   "keyword": "e ride pro mini",
-   "volume": 720,
-   "kd": 16,
+   "keyword": "mini e ride pro",
+   "volume": 170,
+   "kd": 11,
    "intent": "C",
    "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "E-Ride Pro Mini for sale",
-    "source": "name"
+    "keyword": "e-ride pro mini",
+    "volume": 70,
+    "kd": 6,
+    "intent": "C",
+    "source": "bank"
+   },
+   {
+    "keyword": "e ride pro mini australia",
+    "volume": 90,
+    "kd": 6,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "E-Ride Pro Mini price",
@@ -6486,11 +7287,7 @@
     "source": "name"
    },
    {
-    "keyword": "E-Ride Pro Mini specs",
-    "source": "name"
-   },
-   {
-    "keyword": "E-Ride Pro Mini warranty",
+    "keyword": "E-Ride Pro Mini for sale",
     "source": "name"
    }
   ],
@@ -6515,17 +7312,48 @@
     "keyword": "E-Ride Pro Mini finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Mini E Ride Pro: E-Ride Pro Mini Electric Dirt Bike",
+   "title": "Mini E Ride Pro Electric Dirt Bike | $4,990",
+   "meta": "Mini E Ride Pro: 3kW motor, 60V 30Ah battery, listed 70 km/h and up to 48 km range. Order the E-Ride Pro Mini online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "What are the specs of the Mini E Ride Pro?",
+     "answer": "3kW motor, 60V 30Ah battery, listed top speed 70 km/h, range up to 48 km and 75 kg.",
+     "href": "/brands/e-ride-pro/",
+     "label": "Compare E Ride Pro models"
+    },
+    {
+     "question": "How much is the E-Ride Pro Mini?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    },
+    {
+     "question": "Can I get the E Ride Pro Mini Australia wide?",
+     "answer": "{delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "fatboy-the-scrambler-v3-ultra-electric-bike-52v-20ah": {
   "primary": {
-   "keyword": "Fatboy The Scrambler V3 Ultra Electric Bike 52V 20Ah",
-   "source": "name"
+   "keyword": "fatboy scrambler ebike",
+   "volume": 170,
+   "kd": 23,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Fatboy The Scrambler V3 Ultra Electric Bike 52V 20Ah for sale",
-    "source": "name"
+    "keyword": "fatboy ebike scrambler",
+    "volume": 90,
+    "kd": 20,
+    "intent": "T",
+    "source": "bank"
    },
    {
     "keyword": "Fatboy The Scrambler V3 Ultra Electric Bike 52V 20Ah price",
@@ -6536,11 +7364,11 @@
     "source": "name"
    },
    {
-    "keyword": "Fatboy The Scrambler V3 Ultra Electric Bike 52V 20Ah specs",
+    "keyword": "Fatboy The Scrambler V3 Ultra Electric Bike 52V 20Ah for sale",
     "source": "name"
    },
    {
-    "keyword": "Fatboy The Scrambler V3 Ultra Electric Bike 52V 20Ah warranty",
+    "keyword": "Fatboy The Scrambler V3 Ultra Electric Bike 52V 20Ah specs",
     "source": "name"
    }
   ],
@@ -6565,24 +7393,46 @@
     "keyword": "Fatboy The Scrambler V3 Ultra Electric Bike 52V 20Ah finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Fatboy Scrambler Ebike: V3 Ultra 52V 20Ah",
+   "title": "Fatboy Scrambler Ebike V3 Ultra 52V | $3,980",
+   "meta": "Fatboy Scrambler ebike V3 Ultra with a 500W motor, 52V 20Ah battery and a listed 25 km/h top speed. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "What motor and battery are on the Fatboy Scrambler ebike?",
+     "answer": "A 500W motor and a 52V 20Ah battery, with a listed top speed of 25 km/h.",
+     "href": "/electric-fat-tyre-bikes/",
+     "label": "Compare fat tyre electric bikes"
+    },
+    {
+     "question": "How much is the Fatboy ebike Scrambler V3 Ultra?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "fatboy-the-bagus-v3-ultra-e-bike": {
   "primary": {
-   "keyword": "Fatboy - The Bagus V3 Ultra E- Bike",
-   "source": "name"
+   "keyword": "fatboy bagus ebike",
+   "volume": 50,
+   "kd": 13,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Fatboy - The Bagus V3 Ultra E- Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Fatboy - The Bagus V3 Ultra E- Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Fatboy - The Bagus V3 Ultra E- Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Fatboy - The Bagus V3 Ultra E- Bike for sale",
     "source": "name"
    },
    {
@@ -6615,7 +7465,20 @@
     "keyword": "Fatboy - The Bagus V3 Ultra E- Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Fatboy Bagus Ebike: V3 Ultra 52V 25Ah",
+   "title": "Fatboy Bagus Ebike V3 Ultra 52V | $4,340",
+   "meta": "Fatboy Bagus ebike V3 Ultra with a 500W motor, 52V 25Ah battery and a listed 25 km/h top speed. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "What are the specs of the Fatboy Bagus ebike?",
+     "answer": "A 500W motor, a 52V 25Ah battery and a listed top speed of 25 km/h. It is {price} AUD.",
+     "href": "/electric-fat-tyre-bikes/",
+     "label": "Compare fat tyre electric bikes"
+    }
+   ]
+  }
  },
  "strike-shadow-48v-electric-dirt-bike": {
   "primary": {
@@ -6669,20 +7532,23 @@
  },
  "crossfire-ecr6500-electric-dirt-bike": {
   "primary": {
-   "keyword": "Crossfire ECR6500 Electric Dirt Bike",
-   "source": "name"
+   "keyword": "crossfire electric dirt bike",
+   "volume": 70,
+   "kd": 5,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Crossfire ECR6500 Electric Dirt Bike for sale",
-    "source": "name"
-   },
    {
     "keyword": "Crossfire ECR6500 Electric Dirt Bike price",
     "source": "name"
    },
    {
     "keyword": "buy Crossfire ECR6500 Electric Dirt Bike",
+    "source": "name"
+   },
+   {
+    "keyword": "Crossfire ECR6500 Electric Dirt Bike for sale",
     "source": "name"
    },
    {
@@ -6715,7 +7581,20 @@
     "keyword": "Crossfire ECR6500 Electric Dirt Bike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Crossfire Electric Dirt Bike ECR6500, 72V",
+   "title": "Crossfire Electric Dirt Bike ECR6500 | $3,699",
+   "meta": "Crossfire electric dirt bike ECR6500: 6500W motor, 72V 30Ah battery, listed 45 km/h and up to 50 km range. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "What are the specs of the Crossfire electric dirt bike ECR6500?",
+     "answer": "6500W motor, 72V 30Ah battery, listed top speed 45 km/h and range up to 50 km.",
+     "href": "/shop/crossfire-ecr-3000hpu-electric-dirt-bike/",
+     "label": "Compare the ECR 3000HPU"
+    }
+   ]
+  }
  },
  "strike-shadow-72v-electric-dirt-bike": {
   "primary": {
@@ -6819,13 +7698,19 @@
  },
  "fatboy-the-scrambler-v3-en15194-certified-ebike": {
   "primary": {
-   "keyword": "Fatboy The Scrambler V3 - EN15194 Certified EBike",
-   "source": "name"
+   "keyword": "fatboy ebike",
+   "volume": 4400,
+   "kd": 23,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Fatboy The Scrambler V3 - EN15194 Certified EBike for sale",
-    "source": "name"
+    "keyword": "fatboy ebike for sale",
+    "volume": 110,
+    "kd": 8,
+    "intent": "T",
+    "source": "bank"
    },
    {
     "keyword": "Fatboy The Scrambler V3 - EN15194 Certified EBike price",
@@ -6836,11 +7721,11 @@
     "source": "name"
    },
    {
-    "keyword": "Fatboy The Scrambler V3 - EN15194 Certified EBike specs",
+    "keyword": "Fatboy The Scrambler V3 - EN15194 Certified EBike for sale",
     "source": "name"
    },
    {
-    "keyword": "Fatboy The Scrambler V3 - EN15194 Certified EBike warranty",
+    "keyword": "Fatboy The Scrambler V3 - EN15194 Certified EBike specs",
     "source": "name"
    }
   ],
@@ -6865,7 +7750,26 @@
     "keyword": "Fatboy The Scrambler V3 - EN15194 Certified EBike finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Fatboy Ebike: The Scrambler V3 EN15194 Certified",
+   "title": "Fatboy Ebike Scrambler V3 EN15194 | $3,580",
+   "meta": "Fatboy ebike, The Scrambler V3 listed as EN15194 certified: 25 km/h top speed and up to 25 km listed range. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Which Fatboy ebike is this?",
+     "answer": "It is The Scrambler V3, listed as EN15194 certified, with a 25 km/h top speed and up to 25 km range. Check your state e bike rules before road use.",
+     "href": "/electric-fat-tyre-bikes/",
+     "label": "Compare fat tyre electric bikes"
+    },
+    {
+     "question": "Is this Fatboy ebike for sale with delivery?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery details"
+    }
+   ]
+  }
  },
  "fatboy-the-bagus-v3-en15194-certified-ebike": {
   "primary": {
@@ -6969,20 +7873,23 @@
  },
  "fatboy-the-harlem-v3-ultra-ebike-52v-20ah-battery": {
   "primary": {
-   "keyword": "Fatboy - The Harlem V3 Ultra eBike -52V 20AH Battery",
-   "source": "name"
+   "keyword": "fatboy harlem ebike",
+   "volume": 140,
+   "kd": 17,
+   "intent": "T",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Fatboy - The Harlem V3 Ultra eBike -52V 20AH Battery for sale",
-    "source": "name"
-   },
    {
     "keyword": "Fatboy - The Harlem V3 Ultra eBike -52V 20AH Battery price",
     "source": "name"
    },
    {
     "keyword": "buy Fatboy - The Harlem V3 Ultra eBike -52V 20AH Battery",
+    "source": "name"
+   },
+   {
+    "keyword": "Fatboy - The Harlem V3 Ultra eBike -52V 20AH Battery for sale",
     "source": "name"
    },
    {
@@ -7015,7 +7922,20 @@
     "keyword": "Fatboy - The Harlem V3 Ultra eBike -52V 20AH Battery finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Fatboy Harlem Ebike: V3 Ultra 52V 20Ah",
+   "title": "Fatboy Harlem Ebike V3 Ultra 52V | $3,780",
+   "meta": "Fatboy Harlem ebike V3 Ultra with a 52V 20Ah battery and a listed 25 km/h top speed. Order online with delivery Australia-wide.",
+   "faqs": [
+    {
+     "question": "How much is the Fatboy Harlem ebike?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/electric-fat-tyre-bikes/",
+     "label": "Compare fat tyre electric bikes"
+    }
+   ]
+  }
  },
  "fatboy-the-dna-v3-en15194-certified-electric-bike": {
   "primary": {
@@ -7219,20 +8139,23 @@
  },
  "ebox-v3-72rs-electric-pit-bike-5400w-72v": {
   "primary": {
-   "keyword": "Ebox V3 72RS Electric Pit Bike 5400W 72V",
-   "source": "name"
+   "keyword": "ebox v3 72v",
+   "volume": 110,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
-   {
-    "keyword": "Ebox V3 72RS Electric Pit Bike 5400W 72V for sale",
-    "source": "name"
-   },
    {
     "keyword": "Ebox V3 72RS Electric Pit Bike 5400W 72V price",
     "source": "name"
    },
    {
     "keyword": "buy Ebox V3 72RS Electric Pit Bike 5400W 72V",
+    "source": "name"
+   },
+   {
+    "keyword": "Ebox V3 72RS Electric Pit Bike 5400W 72V for sale",
     "source": "name"
    },
    {
@@ -7265,17 +8188,43 @@
     "keyword": "Ebox V3 72RS Electric Pit Bike 5400W 72V finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Ebox V3 72V: 72RS Electric Pit Bike 5400W",
+   "title": "Ebox V3 72V Pit Bike: 72RS | $3,200",
+   "meta": "Ebox V3 72V pit bike, the 72RS with a 65 kg listed weight and 1-year manufacturer warranty, $3,200 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "Which model is the Ebox V3 72V?",
+     "answer": "It is the V3 72RS, listed at 65 kg and 110 x 34 x 70 cm, priced at {price} AUD.",
+     "href": "/shop/ebox-v3-60r-electric-pit-bike-4500w-60v/",
+     "label": "Compare the V3 60R"
+    }
+   ]
+  }
  },
  "ebox-v3-60r-electric-pit-bike-4500w-60v": {
   "primary": {
-   "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V",
-   "source": "name"
+   "keyword": "ebox v3 60r",
+   "volume": 140,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
   },
   "secondary": [
    {
-    "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V for sale",
-    "source": "name"
+    "keyword": "ebox v3 60 r",
+    "volume": 90,
+    "kd": 18,
+    "intent": "C",
+    "source": "bank"
+   },
+   {
+    "keyword": "ebox 3.0 top speed",
+    "volume": 70,
+    "kd": 9,
+    "intent": "C",
+    "source": "bank"
    },
    {
     "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V price",
@@ -7286,11 +8235,7 @@
     "source": "name"
    },
    {
-    "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V specs",
-    "source": "name"
-   },
-   {
-    "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V warranty",
+    "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V for sale",
     "source": "name"
    }
   ],
@@ -7315,7 +8260,26 @@
     "keyword": "Ebox V3 60R Electric Pit Bike 4500W 60V finance",
     "source": "name"
    }
-  ]
+  ],
+  "curated": {
+   "h1": "Ebox V3 60R Electric Pit Bike 4500W 60V",
+   "title": "Ebox V3 60R Electric Pit Bike | $2,800",
+   "meta": "Ebox V3 60R electric pit bike, 60V with a listed 85 km/h top speed and up to 40 km range, $2,800 AUD. Order online, delivered Australia-wide.",
+   "faqs": [
+    {
+     "question": "What is the Ebox 3.0 top speed in the 60R version?",
+     "answer": "This V3 60R is listed at 85 km/h with a range of up to 40 km. Real speed depends on rider weight, terrain and charge.",
+     "href": "/electric-pit-bikes/",
+     "label": "Compare electric pit bikes"
+    },
+    {
+     "question": "How much is the Ebox V3 60 R?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. {delivery}",
+     "href": "/shop/ebox-v3-72rs-electric-pit-bike-5400w-72v/",
+     "label": "Compare the V3 72RS"
+    }
+   ]
+  }
  },
  "dhz-electric-kids-mini-off-road-dirt-bike-36v-350w-motor": {
   "primary": {

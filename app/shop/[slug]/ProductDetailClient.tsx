@@ -20,7 +20,7 @@ import {
   HelpCircle,
 } from 'lucide-react';
 import { getProductFaqs, getProductTags } from '@/lib/productFaqs';
-import { productImageAlt, getKeyFeatures } from '@/lib/productSeo';
+import { productImageAlt, getKeyFeatures, productH1 } from '@/lib/productSeo';
 import { FaqItem } from '@/components/FaqItem';
 import { ProductCard } from '@/components/ProductCard';
 import { PRODUCT_GRID, toCard, type CardSource } from '@/lib/productCard';
@@ -180,7 +180,7 @@ export function ProductDetailClient({
 
             {/* Exactly one H1 per page on product page */}
             <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight leading-tight">
-              {product.name}
+              {productH1(product)}
             </h1>
 
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -367,6 +367,12 @@ export function ProductDetailClient({
           {faqs.map((faq, idx) => (
             <FaqItem key={idx} question={faq.question}>
               {faq.answer}
+              {faq.href && (
+                <>
+                  {' '}
+                  <Link href={faq.href} className="text-sky-700 underline font-semibold">{faq.label}</Link>
+                </>
+              )}
             </FaqItem>
           ))}
         </div>

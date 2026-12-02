@@ -114,3 +114,6 @@ Method: GSC Overview -> search icon -> paste URL -> Enter -> wait ~12 s -> if "U
 
 ## New posts to add after publishing (check each in GSC, request if not on Google)
 - (round 3 posts are at the top of the Queue; add future posts at the top)
+
+## 2026-12-02 product keyword mapping (37 products)
+- Google indexing requests still pending (needs GSC owner account). Priority: /shop/sur-ron-ultra-bee/ /shop/sur-ron-light-bee-x/ /shop/talaria-xxx-black-edition/ /shop/talaria-sting-r-mx4/ /shop/stark-varg-ex-80hp/ /shop/fatboy-the-scrambler-v3-en15194-certified-ebike/ /shop/dragster-60-electric-pit-bike-3300w-60v/ /shop/ebox-v3-60-electric-pit-bike-3300w-60v/ /shop/flight-risk-fr555-fat-tyre-electric-bike/ /shop/e-ride-pro-ss-2-0/

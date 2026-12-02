@@ -1954,7 +1954,7 @@ export const R2_POSTS: NewPost[] = [
     "primaryKeyword": "stark varg",
     "secondaryKeywords": [
       "stark varg aud",
-      "stark varg electric dirt bike"
+      "stark varg au"
     ],
     "products": [
       "stark-varg-ex-80hp",

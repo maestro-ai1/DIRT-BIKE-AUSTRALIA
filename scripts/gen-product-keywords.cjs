@@ -86,3 +86,5 @@ fs.writeFileSync(R + 'src/config/product-keywords.json', JSON.stringify(out, nul
 const bankN = rows.filter((r) => r[4] === 'bank').length;
 console.log('products', rows.length, '| bank primary', bankN, '| name-based primary', rows.length - bankN, '| bank secondaries', rows.reduce((a, r) => a + r[8], 0));
 fs.writeFileSync(R + 'docs/product-keyword-map-2026-11-07.csv', 'slug,brand,name,primary,source,volume,kd,intent,bank_secondaries\n' + rows.map((r) => r.map((x) => '"' + String(x).replace(/"/g, '""') + '"').join(',')).join('\n'));
+// hand-checked entries replace the generated ones
+require('child_process').execFileSync(process.execPath, [R + 'scripts/curate-products.cjs'], { stdio: 'inherit' });

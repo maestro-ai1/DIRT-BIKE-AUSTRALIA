@@ -9,7 +9,8 @@ import { SHOP } from '@/src/config/site';
 import { C_TAG_POOL } from './productTagPool';
 import PRODUCT_KEYWORDS from '@/src/config/product-keywords.json';
 
-interface KwEntry { primary: { keyword: string; source: string }; secondary: { keyword: string; source: string }[]; faq: { keyword: string; source: string }[]; }
+interface Curated { h1: string; title: string; meta: string; faqs: { question: string; answer: string; href: string; label: string }[]; }
+interface KwEntry { primary: { keyword: string; source: string }; secondary: { keyword: string; source: string }[]; faq: { keyword: string; source: string }[]; curated?: Curated; }
 const PK = PRODUCT_KEYWORDS as unknown as Record<string, KwEntry>;
 /** The product's own primary keyword from src/config/product-keywords.json (bank keyword when one names the model, otherwise the product name). */
 export function productPrimary(p: { slug: string; name: string }): string {
@@ -18,7 +19,12 @@ export function productPrimary(p: { slug: string; name: string }): string {
   return e.source === 'bank' ? e.keyword.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/\b(Rtr|Ss|Sr|Mxr|Etm|Ktm)\b/g, (m) => m.toUpperCase()).replace(/\bSurron\b/, 'Sur-Ron') : e.keyword;
 }
 
-export interface ProductFaq { question: string; answer: string; }
+/** H1 for products with a hand-checked keyword map; other products use their name. */
+export function productH1(p: { slug: string; name: string }): string {
+  return PK[p.slug]?.curated?.h1 ?? p.name;
+}
+
+export interface ProductFaq { question: string; answer: string; href?: string; label?: string; }
 export interface ProductTag { label: string; href?: string; }
 
 interface P {
@@ -351,6 +357,8 @@ const ALT_KEYWORD: Record<ProductKind, string> = {
   fattyre: 'fat tyre electric bike', cruiser: 'e bike cruiser', mini: 'mini electric bike',
 };
 export function productImageAlt(p: { slug: string; name: string; category: string }, view?: number): string {
+  const own = PK[p.slug]?.curated?.h1;
+  if (own) return view && view > 0 ? `${own} view ${view + 1}` : own;
   const kw = ALT_KEYWORD[productKind(p as P)];
   const nm = shortName(p.name);
   const base = nm.toLowerCase().includes(kw.toLowerCase()) ? nm : `${nm} ${kw}`;
@@ -474,6 +482,20 @@ export function getProductFaqs(p: P): ProductFaq[] {
   // Every product page shows five questions: where to buy, price, two product-specific questions (the first one, plus the legal/licence/age one when present),
   // then delivery. Warranty and payment are covered on the page itself and in the price answer, so they only fill any gap.
   const MAX_FAQS = 5;
+  const curated = PK[p.slug]?.curated;
+  if (curated) {
+    // Keyword-carrying questions first, then generated questions on other topics until there are five.
+    const delivery_ = amp ? p.shipping ?? '' : free ? 'We ship Australia-wide from Mittagong NSW 2575, and freight is free on this order.' : 'We ship Australia-wide from Mittagong NSW 2575. Free freight applies to orders over $500 AUD.';
+    const warranty = amp ? `It is covered by the ${p.warranty}.` : kind === 'battery' || kind === 'charger' || kind === 'part' ? 'Warranty details are on the Warranty & Service page.' : 'It carries our 12-month Australian warranty; see the Warranty & Service page for terms.';
+    const fill = (t: string) => t.replace(/{price}/g, price).replace(/{crypto}/g, crypto).replace(/{delivery}/g, delivery_).replace(/{warranty}/g, warranty);
+    const own: ProductFaq[] = curated.faqs.slice(0, MAX_FAQS).map((f) => ({ question: f.question, answer: fill(f.answer).replace(/\s+/g, ' ').trim(), href: f.href, label: f.label }));
+    const text = own.map((f) => f.question + ' ' + f.answer).join(' ');
+    const topics: RegExp[] = [/road legal|licence|registration|on the road/i, /what age/i, /fit my|compatib/i, /deliver/i, /warranty/i, /crypto|payid/i, /how much|price/i, /specifications|specs/i, /far|range|charge/i, /fast|speed/i];
+    const extra = out.filter((f) => !/where can i buy/i.test(f.question) && !topics.some((t) => t.test(f.question) && t.test(text)));
+    const pool = [...extra, ...out.filter((f) => !extra.includes(f))];
+    for (const f of pool) { if (own.length >= MAX_FAQS) break; own.push({ question: f.question, answer: f.answer.replace(/\s+/g, ' ').replace(/ \./g, '.').replace(/\.\./g, '.').trim() }); }
+    return own;
+  }
   const specific = out.slice(2, typeEnd);
   const closing = out.slice(typeEnd);
   const pickSpecific: ProductFaq[] = [];
@@ -524,6 +546,8 @@ export function productSecondary(p: P): ProductSecondary {
 // Search-result title: starts with the product's primary keyword, 60 characters or fewer.
 export function productSeoTitle(p: P): string {
   const MAX = 60;
+  const curatedTitle = PK[p.slug]?.curated?.title;
+  if (curatedTitle) return curatedTitle;
   const price = `$${p.price.toLocaleString('en-AU')}`;
   const primary = productPrimary(p).replace(/\s+/g, ' ').trim();
   const tries =[`${primary} for Sale | ${price}`, `${primary} | ${price}`, `${primary} for Sale`, primary];
@@ -541,6 +565,8 @@ export function productSeoTitle(p: P): string {
 // Meta description 110-158 characters: primary first, price, then the product blurb, then the offer line.
 export function productSeoDescription(p: P, offer: string): string {
   const MAX = 156;
+  const curatedMeta = PK[p.slug]?.curated?.meta;
+  if (curatedMeta) return curatedMeta;
   const primary = productPrimary(p).replace(/\s+/g, ' ').trim();
   const head = `${primary} for sale in Australia, AUD $${p.price.toLocaleString('en-AU')}.`;
   const blurb = (p.shortDescription ?? '').replace(/\s+/g, ' ').trim();
