@@ -48,13 +48,13 @@ export const EXTRA_POSTS: NewPost[] = [
         "a": "Electric motorbikes supplied by Electric Dirt Bike Australia carry a 12-month Australian warranty. See the [warranty and service](/warranty-and-service/) page for the terms."
       }
     ],
-    "primaryKeyword": "ktm electric dirt bike",
+    "primaryKeyword": "ktm electric bike",
     "secondaryKeywords": [
       "ktm electric dirt bike australia price",
-      "ktm electric bike",
       "electric dirt bike australia for sale",
       "dirt ebike",
-      "dirt bike vs e bike"
+      "dirt bike vs e bike",
+      "kids electric dirt bike australia"
     ],
     "products": [
       "ktm-sx-e-5-youth-electric"
@@ -102,13 +102,14 @@ export const EXTRA_POSTS: NewPost[] = [
         "a": "The [Segway X160 Compact](/shop/segway-x160-compact/) lists 50 km/h and suits teens and smaller adults. Always supervise and use full safety gear."
       }
     ],
-    "primaryKeyword": "fast electric bikes",
+    "primaryKeyword": "fastest electric bike australia",
     "secondaryKeywords": [
-      "fastest electric bike australia",
       "fastest e bike australia",
       "fast electric dirt bike",
       "e bikes fast",
-      "electric bikes fastest"
+      "electric bikes fastest",
+      "faster e bike",
+      "fast bike electric"
     ],
     "products": [
       "e-ride-pro-ss-2-0",
@@ -162,11 +163,13 @@ export const EXTRA_POSTS: NewPost[] = [
         "a": "They need the same basic care as any bike: tyre pressure, brake pads, chain and battery care. Our workshop in Mittagong NSW services what we sell, with a 12-month Australian warranty on supplied e-motos and accessories."
       }
     ],
-    "primaryKeyword": "small electric bike",
+    "primaryKeyword": "small e bike",
     "secondaryKeywords": [
-      "small e bike",
       "small electric bicycle",
-      "electric small bike"
+      "electric small bike",
+      "small electric bikes",
+      "lightweight electric bike australia",
+      "compact electric bike"
     ],
     "products": [
       "ace-mini-electric-fat-bike",
@@ -219,13 +222,13 @@ export const EXTRA_POSTS: NewPost[] = [
         "a": "Off-road electric dirt bikes are for private property and designated off-road parks, so no road licence applies there. Always check land owner and park rules."
       }
     ],
-    "primaryKeyword": "dirtbike bicycle",
+    "primaryKeyword": "electric dirt bicycle",
     "secondaryKeywords": [
-      "electric dirt bicycle",
       "electric dirt bike best",
       "dirt cheap dirt bikes",
       "dirt cheap dirt bikes for sale",
-      "moto dirt bikes for sale"
+      "moto dirt bikes for sale",
+      "dirtbike bike"
     ],
     "products": [
       "razor-mx650-electric-kids",
@@ -280,7 +283,10 @@ export const EXTRA_POSTS: NewPost[] = [
     ],
     "primaryKeyword": "e bikes victoria",
     "secondaryKeywords": [
-      "electric bikes victoria"
+      "electric bikes victoria",
+      "e bike victoria",
+      "throttle electric bikes australia",
+      "ebike with throttle australia"
     ],
     "products": []
   }

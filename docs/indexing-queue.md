@@ -138,3 +138,16 @@ Method: GSC Overview -> search icon -> paste URL -> Enter -> wait ~12 s -> if "U
   - [ ] /shop/e-ride-pro-sr/
   - [ ] /shop/ronster-rides-the-rizzler-electric-pit-bike/
   - [ ] /shop/e-ride-pro-ss-2-0/
+
+## 2026-12-02 mapping batch 3 (commit b9f1b62, live; IndexNow 342 URLs 200)
+- Google quota already used today. Request after the list above, in this order:
+  - [ ] /shop/flight-risk-fr555-fat-tyre-electric-bike/ (re-request: gained "flight risk ebike")
+  - [ ] /shop/strike-shadow-48v-electric-dirt-bike/
+  - [ ] /shop/apollo-rxf-evo18-blue-e-bmx/
+  - [ ] /shop/ace-adventure-fat-tyre-electric-bike/
+  - [ ] /shop/etm-rtr-lite-electric-pit-bike/
+  - [ ] /shop/fatboy-the-bagus-v2-electric-bike-52v-20ah/
+  - [ ] /shop/ronster-rides-electro-co-the-rizzler-60v-5000w/
+  - [ ] /shop/apollo-rxf-evo-16-kids-e-bmx/
+  - [ ] /shop/fatboy-the-harlem-v2-e-bike-52v-20ah/
+  - [ ] /shop/flight-risk-fr777/

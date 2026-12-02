@@ -415,13 +415,13 @@ export const R2_POSTS: NewPost[] = [
         "a": "Usually, because electricity costs less than fuel and oil, and there is no engine rebuild. Your savings depend on your tariff and how much you ride. Compare total ownership over a few years rather than purchase price alone, and use our [cost guide](/blog/cheapest-electric-dirt-bike-australia-price-ladder/) for typical figures."
       }
     ],
-    "primaryKeyword": "electric dirt bikes electric dirt bikes",
+    "primaryKeyword": "150 dirt bike",
     "secondaryKeywords": [
-      "150 dirt bike",
       "dirt bike 125cc",
       "adult electric dirt bike",
       "eletric dirt bike",
-      "80cc dirt bike"
+      "80cc dirt bike",
+      "150cc dirt bikes"
     ],
     "products": [
       "sur-ron-light-bee-x",
@@ -557,7 +557,7 @@ export const R2_POSTS: NewPost[] = [
         "a": "We do not run our own finance, so check our [finance and payment guide](/faq/) for the options. The 10% discount for crypto or PayID payments also lowers the effective price, and our [affordable dirt bikes guide](/blog/affordable-dirt-bikes-australia-electric-value/) shows what each budget buys."
       }
     ],
-    "primaryKeyword": "electric bike motorcycle",
+    "primaryKeyword": "motorcycles dirt bike",
     "secondaryKeywords": [
       "dirt and road motorcycle",
       "red dirt bike",
@@ -770,12 +770,13 @@ export const R2_POSTS: NewPost[] = [
         "a": "Under $2,000 you can choose the EVO Racing 16 at $1,599, the EVO Racing 18 at $1,999 or the Lil Rippa at $1,999. The Lil Rippa has the largest battery and a removable pack, while the EVO bikes have dual suspension. Match the bike to your child's height and weight."
       }
     ],
-    "primaryKeyword": "e bike kids",
+    "primaryKeyword": "kids electric bikes",
     "secondaryKeywords": [
       "electric childs bike",
       "childs electric bike",
       "electric motor bike kids",
-      "kids electric motor bike"
+      "kids electric motor bike",
+      "electric bikes for kids"
     ],
     "products": [
       "evo-racing-16-electric-bike",
@@ -840,12 +841,13 @@ export const R2_POSTS: NewPost[] = [
         "a": "We aim for value by combining fair prices, a 10% crypto or PayID discount, free freight over $500 and a two-year warranty on adult Ampd e-bikes. Compare battery size, brakes and warranty rather than price alone, and read the product pages for full specifications."
       }
     ],
-    "primaryKeyword": "",
+    "primaryKeyword": "best ebike",
     "secondaryKeywords": [
       "best e bikes in australia",
       "best electric bikes in australia",
       "electric bike best",
-      "commuter ebike australia"
+      "commuter ebike australia",
+      "best e bike australia"
     ],
     "products": [
       "riptide-electric-beach-cruiser-bike",
@@ -981,10 +983,13 @@ export const R2_POSTS: NewPost[] = [
         "a": "The ACE Adventure, ACE PRO and ACE-X Demon S5 all list a 180 kg maximum load, higher than the Stubbie S3's 120 kg. Choose by battery size and brakes as well as load, and read each product page for the full specification."
       }
     ],
-    "primaryKeyword": "",
+    "primaryKeyword": "electric bike fat tyre",
     "secondaryKeywords": [
       "bicycles for beach",
-      "bicycles for the beach"
+      "bicycles for the beach",
+      "fat bikes australia",
+      "fat tyre e bikes australia",
+      "best fat tyre electric bike"
     ],
     "products": [
       "ace-adventure-fat-tyre-electric-bike",
@@ -1260,12 +1265,13 @@ export const R2_POSTS: NewPost[] = [
         "a": "In our range the options start at $699 for the Apollo Sedna balance bike and $1,290 for the EDBA Moto 50, which is the one with a remote kill switch. Paying with crypto or PayID takes 10% off, and orders over $500 ship free. Check the product pages for current prices and the ACCC's [e-micromobility safety page](https://www.productsafety.gov.au/business/e-bikes-e-scooters-and-other-e-micromobility-devices) for general product safety."
       }
     ],
-    "primaryKeyword": "",
+    "primaryKeyword": "e bike toy",
     "secondaryKeywords": [
       "mini bicycle electric",
       "50cc motorbike australia",
       "electric motorbike road",
-      "electric motorbike adults"
+      "electric motorbike adults",
+      "electric child"
     ],
     "products": [
       "edba-moto-50-kids-beginner",
@@ -1335,7 +1341,8 @@ export const R2_POSTS: NewPost[] = [
       "electric bikes for 11 year olds",
       "e bike for 12 year olds",
       "childrens electric bicycle",
-      "boy electric bike for 10 year old"
+      "boy electric bike for 10 year old",
+      "childrens electric bike"
     ],
     "products": [
       "evo-racing-20-electric-bike",
@@ -1470,8 +1477,14 @@ export const R2_POSTS: NewPost[] = [
         "a": "On private property the requirements differ from public land, and many states have specific rules for young riders and for registration. Ask your state authority and the landowner before you ride, supervise inexperienced riders, keep the bike off public roads and paths and wear full protective gear every time you go out."
       }
     ],
-    "primaryKeyword": "",
-    "secondaryKeywords": [],
+    "primaryKeyword": "electric trail bikes",
+    "secondaryKeywords": [
+      "motorized trail bikes",
+      "electric off road bikes",
+      "best off road electric bike",
+      "electric farm bike",
+      "electric mtb australia"
+    ],
     "products": [
       "sur-ron-light-bee-x",
       "talaria-sting-r-mx4",
@@ -1606,9 +1619,13 @@ export const R2_POSTS: NewPost[] = [
         "a": "Look at watt-hours, found by multiplying volts by amp hours. The Demon's 1,300 Wh pack gives up to 100 km, while the SS 2.0's 2,880 Wh pack gives up to 105 km at much higher power. Real range depends on terrain, speed and rider weight."
       }
     ],
-    "primaryKeyword": "high performance electric bikes",
+    "primaryKeyword": "high performance e bikes",
     "secondaryKeywords": [
-      "high performance electric dirt bike"
+      "high performance electric dirt bike",
+      "high performance ebikes",
+      "coolest e-bikes",
+      "cool e-bike",
+      "coolest electric bike"
     ],
     "products": [
       "ace-x-demon-dual-motor-fat-electric-bike",
@@ -1744,7 +1761,7 @@ export const R2_POSTS: NewPost[] = [
         "a": "Yes. Packs ship from Mittagong NSW with delivery from 1 to 3 business days around Sydney up to 5 to 8 business days for remote areas, and paying with crypto or PayID takes 10% off. Orders over $500 ship free."
       }
     ],
-    "primaryKeyword": "",
+    "primaryKeyword": "motor bike battery near me",
     "secondaryKeywords": [
       "motor bicycle battery"
     ],
@@ -1814,7 +1831,10 @@ export const R2_POSTS: NewPost[] = [
     "primaryKeyword": "electric pitbike",
     "secondaryKeywords": [
       "electric pit bike australia",
-      "pit bikes au"
+      "pit bikes au",
+      "off road motorbikes",
+      "electric off road motorbike",
+      "mx e bike"
     ],
     "products": [
       "dhz-2200e-electric-pit-bike",
@@ -1879,7 +1899,7 @@ export const R2_POSTS: NewPost[] = [
         "a": "You can order from Electric Dirt Bike Australia online and we ship across the country from Mittagong NSW. Orders over $500 ship free. Browse the [electric dirt bikes category](/electric-dirt-bikes/) or [contact us](/contact/) for help choosing."
       }
     ],
-    "primaryKeyword": "dirt bike models",
+    "primaryKeyword": "enduro dirt bike",
     "secondaryKeywords": [
       "childrens electric dirt bike australia",
       "dirt bikes melbourne",
@@ -1954,7 +1974,10 @@ export const R2_POSTS: NewPost[] = [
     "primaryKeyword": "stark varg",
     "secondaryKeywords": [
       "stark varg aud",
-      "stark varg au"
+      "stark varg au",
+      "stark varg top speed",
+      "stark varg 80hp top speed",
+      "top speed stark varg"
     ],
     "products": [
       "stark-varg-ex-80hp",
@@ -2024,7 +2047,8 @@ export const R2_POSTS: NewPost[] = [
       "ebox dragster australia",
       "ebox v2",
       "dragster e bike",
-      "ebox electric dirt bike"
+      "ebox electric dirt bike",
+      "ebox electric bikes"
     ],
     "products": [
       "ebox-v3-60-electric-pit-bike-3300w-60v",
@@ -2091,11 +2115,10 @@ export const R2_POSTS: NewPost[] = [
         "a": "No. These pit bikes are for private property, tracks and designated off-road areas. They are not registered road vehicles, so check your state authority's rules for the place you plan to ride, and always get the landowner's permission before you ride on private land."
       }
     ],
-    "primaryKeyword": "rtr lite",
+    "primaryKeyword": "rtr electric dirt bike",
     "secondaryKeywords": [
       "rizzler electric bike",
-      "the rizzler electric bike",
-      "rtr electric dirt bike"
+      "the rizzler electric bike"
     ],
     "products": [
       "etm-rtr-lite-electric-pit-bike",
@@ -2160,10 +2183,13 @@ export const R2_POSTS: NewPost[] = [
         "a": "No. The bikes we sell are for private property and designated off-road areas, not registered road use. Check your state authority's rules for the area where you ride, and always get the landowner's permission before riding on private land. Wear full protective gear every time."
       }
     ],
-    "primaryKeyword": "surron australia",
+    "primaryKeyword": "surron bikes",
     "secondaryKeywords": [
       "surron pricing",
-      "surron lbx price"
+      "surron lbx price",
+      "surron light bees",
+      "surron e bikes",
+      "2025 surron ultra bee"
     ],
     "products": [
       "sur-ron-light-bee-x",
@@ -2301,13 +2327,13 @@ export const R2_POSTS: NewPost[] = [
         "a": "No. These bikes are for private property and designated off-road areas, not registered road use. Check your state authority's rules for where you ride, and always get the landowner's permission before riding on private land."
       }
     ],
-    "primaryKeyword": "eride pro",
+    "primaryKeyword": "e ride pro australia",
     "secondaryKeywords": [
-      "e ride pro australia",
       "e ride pro ss australia",
       "eride pro ss australia",
       "e bike mini",
-      "e bike pro"
+      "e bike pro",
+      "e ride pro s"
     ],
     "products": [
       "e-ride-pro-ss-2-0",

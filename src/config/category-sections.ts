@@ -67,15 +67,15 @@ export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
         ],
       },
       {
-        heading: 'Dirt Motorcycles for Sale: The Electric Alternative',
+        heading: 'Switching From a Petrol Dirt Motorcycle',
         paragraphs: [
-          'Looking for dirt motorcycles for sale? Every dirt bike we stock is electric: no fuel, no oil changes and far less noise, so you can ride closer to home. Browse the range above, or message us on WhatsApp and we will point you to the right model for your weight, skill and budget.',
+          'Moving across from petrol? Every dirt bike we stock is electric: no fuel, no oil changes and far less noise, so you can ride closer to home. Browse the range above, or message us on WhatsApp and we will point you to the right model for your weight, skill and budget.',
         ],
       },
     ],
     faqs: [
       { q: 'Is a dirt bicycle the same as an electric dirt bike?', a: `People often search for a dirt bicycle for sale when they mean a dirt bike. Our electric dirt bikes are motorised off-road bikes, not pedal bicycles. If you want a pedal-assist e-bike for the road, see our electric bikes range. ${SHIP}` },
-      { q: 'Do you have a motorcycle dirt bike for sale?', a: 'Yes, all of our motorcycle-style dirt bikes are electric. Our motorcycle dirt bikes for sale include the Stark Varg and KTM SX-E in the electric motocross range, while the Sur-Ron and Talaria bikes cover trail riding. The KTM electric dirt bike Australia price is $7,990 for the SX-E 5.' },
+      { q: 'Do you have a motorcycle dirt bike for sale?', a: 'Yes, all of our motorcycle-style dirt bikes are electric. The range includes the Stark Varg and KTM SX-E in the electric motocross range, while the Sur-Ron and Talaria bikes cover trail riding. The KTM electric dirt bike Australia price is $7,990 for the SX-E 5.' },
       { q: 'Where can I find an electric dirt bike Australia for sale with delivery?', a: `Every electric dirt bike for sale on this page ships Australia-wide from Mittagong NSW. ${SHIP}` },
       { q: 'Do you run a dirtbike sale or other discounts?', a: 'There is no clearance dirtbike sale to wait for: a standing 10% discount when you pay with crypto or PayID, and free insured freight on orders over $500. These apply to every electric dirt bike on this page.' },
     ],
@@ -672,6 +672,229 @@ export const EXTRA_BLOCKS: Record<string, ExtraBlock> = {
     faqs: [],
   },
 };
+
+// Keyword remap 2026-12-03: copy for the replacement keywords (Semrush AU, KD 28 or below). Merged into EXTRA_BLOCKS below.
+const REMAP_2026_12: Record<string, ExtraBlock> = {
+  '/electric-motor-bikes/rtr-ebike/': {
+    sections: [
+      {
+        heading: 'RTR Electric Bikes: Comparing the Range',
+        paragraphs: [
+          'RTR electric bikes on this page are built for off-road riding on private property and designated areas. Compare RTR bikes by battery, power and price on each listing before you order.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+  '/': {
+    sections: [
+      {
+        heading: 'Best Electric Dirt Bikes: How to Compare Them',
+        paragraphs: [
+          'The best electric dirt bikes for you are the ones that match the rider and the ground. Compare battery capacity, peak power, seat height and weight on each product page before you look at top speed.',
+          'Shoppers also search for e dirt bikes or electric dirt bike motorcycles. They are the same thing here: motorised off-road bikes with a lithium battery in place of a petrol engine.',
+        ],
+        links: [{ href: '/electric-dirt-bikes/', label: 'See every electric dirt bike' }],
+      },
+    ],
+    faqs: [],
+  },
+  '/shop/': {
+    sections: [
+      {
+        heading: 'Dirt Bike for Sale: Start With the Rider',
+        paragraphs: [
+          'When you look for a dirt bike for sale, set the rider height, weight and experience first. Youth, teen and adult electric bikes differ in seat height, wheel size and power, and each product page lists the figures.',
+          'We do not run short dirtbike sales that expire overnight. A standing 10% discount applies when you pay with crypto or PayID, and orders over $500 ship free.',
+        ],
+        links: [{ href: '/electric-dirt-bikes/kids/', label: 'Kids dirt bikes' }, { href: '/electric-dirt-bikes/cheap/', label: 'Budget dirt bikes' }],
+      },
+      {
+        heading: 'Motorcycle Dirt Bikes for Sale, All Electric',
+        paragraphs: [
+          'The motorcycle dirt bikes for sale in this shop run on batteries. Full-size motorcycle dirt bikes such as the Stark Varg suit experienced riders, while smaller frames suit trails and newer riders.',
+          'You can also buy electric motorbike models for commuting here. Check each listing to see whether it is road-registered or for off-road use only.',
+        ],
+        links: [{ href: '/electric-motor-bikes/', label: 'Electric motorbikes' }],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-bikes/': {
+    sections: [
+      {
+        heading: 'Electric Bikes on Sale: How to Save',
+        paragraphs: [
+          'To find electric bikes on sale here, check the price on each product card, then take the standing 10% discount for paying with crypto or PayID. Freight is free and insured on orders over $500.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Which australian e bikes do you sell?', a: 'Our fat tyre range includes e-bikes from Ampd Bros, an Australian brand based on the Gold Coast, offered in road-compliant 250W and off-road versions.' },
+      { q: 'How do I compare electric bikes for sale Australia wide?', a: 'Compare motor rating, battery voltage and capacity, rider weight limit and whether the bike is road-compliant. Then check delivery: we ship from Mittagong NSW to every state.' },
+      { q: 'What decides the e bike price?', a: 'Battery size, motor, frame and brakes make most of the difference. Fat tyre e-bikes in our range start at $2,190, and electric mopeds start at $5,490.' },
+    ],
+  },
+  '/electric-motor-bikes/': {
+    sections: [
+      {
+        heading: 'Electric Motorbikes Australia: What to Check Before You Order',
+        paragraphs: [
+          'Buyers comparing electric motorbikes Australia wide should confirm three things: whether the bike can be registered, which licence it needs, and how long it takes to charge. Each product page states the intended use.',
+        ],
+        links: [{ href: '/electric-motor-bikes/e-bike-laws-australia/', label: 'Road rules by state' }],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-motorcycles/': {
+    sections: [
+      {
+        heading: 'Electric Motorcycles for Sale: Before You Buy',
+        paragraphs: [
+          'When you compare electric motorcycles for sale, check registration status, licence class, range and charging time. Off-road models cannot be ridden on public roads.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-motor-bikes/commuter-mopeds/': {
+    sections: [
+      {
+        heading: 'Road Registered Electric Bike or Pedal E-Bike?',
+        paragraphs: [
+          'A road registered electric bike, such as an electric moped, carries a number plate and needs a licence. A 250W pedal-assist e-bike is a different class and follows bicycle rules.',
+        ],
+        links: [{ href: '/electric-bikes/', label: 'Pedal-assist e-bikes' }],
+      },
+      {
+        heading: 'Electric Mopeds Cheap to Run',
+        paragraphs: [
+          'Electric mopeds cheap to run still need a proper budget to buy: ours start from $5,490. The saving comes from charging in place of fuel and from fewer moving parts to service.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-motor-bikes/e-bike-laws-australia/': {
+    sections: [
+      {
+        heading: 'Road Legal Electric Motorcycle: What It Needs',
+        paragraphs: [
+          'A road legal electric motorcycle must meet Australian Design Rules, be registered in your state and be ridden with the right licence. An electric motorbike road legal in this sense is sold as a road model, with lights, mirrors and compliance paperwork.',
+          'Off-road electric dirt bikes are not sold as road bikes. Before you buy, ask your state road authority what it requires.',
+        ],
+        links: [{ href: '/electric-motor-bikes/commuter-mopeds/', label: 'Road-registered electric mopeds' }],
+      },
+      {
+        heading: 'Road Registerable Dirt Bikes',
+        paragraphs: [
+          'Road registerable dirt bikes are models with the compliance approval needed for registration. Adding lights to an off-road electric dirt bike does not make it registrable on its own, so confirm eligibility with your state authority first.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Do I need nsw e-bike number plates?', a: 'A pedal-assist e-bike that meets the legal standard is treated as a bicycle. A bike above that standard must be registered, with plates, to be used on the road, or kept off-road. Check Transport for NSW for the current rules.' },
+    ],
+  },
+  '/electric-motor-bikes/sydney/': {
+    sections: [
+      {
+        heading: 'Electric Bike for Sale Sydney Riders Can Order Online',
+        paragraphs: [
+          'Choose an electric bike for sale Sydney buyers can order online, and we ship it from Mittagong in the NSW Southern Highlands. The electric bikes for sale Sydney commuters pick most carefully are compared on motor rating, battery and road status.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-motor-bikes/melbourne/': {
+    sections: [
+      {
+        heading: 'Melbourne Ebikes Delivered From NSW',
+        paragraphs: [
+          'We do not have a Melbourne shopfront. Melbourne ebikes orders ship insured from our Mittagong NSW workshop, free over $500. Each electric bike for sale Melbourne riders see on this page lists specs and price in AUD.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-motor-bikes/perth/': {
+    sections: [
+      {
+        heading: 'Electric Bikes Perth Australia Buyers: Freight to WA',
+        paragraphs: [
+          'Orders for electric bikes Perth Australia wide delivery covers ship from Mittagong NSW, free and insured over $500. Allow for the longer trip to Western Australia, and message us for an estimate to your suburb.',
+          'If you are choosing an e bike Perth riders can use on paths, check that it is the road-compliant version.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-motor-bikes/brisbane/': {
+    sections: [
+      {
+        heading: 'Electric Bike for Sale Brisbane: Delivery to QLD',
+        paragraphs: [
+          'Each electric bike for sale Brisbane riders order from this page ships from Mittagong NSW. If you are comparing e bikes for sale Brisbane wide, read the Queensland rules first, because age and licence rules apply there.',
+        ],
+        links: [{ href: '/blog/electric-bike-laws-qld-2026/', label: 'Queensland e-bike rules' }],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-mini-bikes/': {
+    sections: [
+      {
+        heading: 'Mini E Bikes: Choosing the Right Frame',
+        paragraphs: [
+          'Mini e bikes differ more than the name suggests. Mini electric bikes for young riders use small wheels and speed limiting, while larger mini ebikes suit teens and compact adults. Check seat height and weight limit on each listing.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-motocross-bikes/': {
+    sections: [
+      {
+        heading: 'Electric Motocross Bikes: Adult and Junior',
+        paragraphs: [
+          'Electric motocross bikes come in full-size race frames and junior sizes. Match the bike to the rider first, then compare power modes, battery capacity and weight.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+  '/electric-balance-bikes/': {
+    sections: [
+      {
+        heading: 'Electric Balance Bike for Kids: First Steps on Power',
+        paragraphs: [
+          'An electric balance bike for kids has no pedals, so the child learns steering and balance with feet close to the ground. Electric balance bikes in this range differ by wheel size and motor, and a balance bike electric or not should always be ridden with a helmet and an adult nearby.',
+        ],
+        links: [{ href: '/electric-dirt-bikes/kids/', label: 'Kids electric dirt bikes' }],
+      },
+    ],
+    faqs: [],
+  },
+  '/brands/': {
+    sections: [
+      {
+        heading: 'Popular E Bikes and Where They Fit',
+        paragraphs: [
+          'Popular e bikes in this range include RTR and Super73 for riding style and Ampd Bros for fat tyre comfort. There is no single list of top e bikes that suits everyone: pick by where you ride and whether you need a road-compliant model.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+};
+
+for (const [path, block] of Object.entries(REMAP_2026_12)) {
+  const base = (EXTRA_BLOCKS[path] ||= { sections: [], faqs: [] });
+  base.sections.push(...block.sections);
+  base.faqs.push(...block.faqs);
+}
 
 export function extraBlockFor(path: string): ExtraBlock | undefined { return EXTRA_BLOCKS[path]; }
 export function extraFaqs(path: string): ExtraFaq[] { return EXTRA_BLOCKS[path]?.faqs ?? []; }

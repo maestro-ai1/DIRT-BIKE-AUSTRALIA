@@ -147,7 +147,10 @@ export const NEW_POSTS: NewPost[] = [
     "primaryKeyword": "electric bike cost",
     "secondaryKeywords": [
       "how much is an electric bike",
-      "dirt bike cost"
+      "dirt bike cost",
+      "electric bike price australia",
+      "ebike price in australia",
+      "price electric bike"
     ],
     "products": [
       "ace-adventure-fat-tyre-electric-bike",
@@ -420,8 +423,12 @@ export const NEW_POSTS: NewPost[] = [
         "a": "Not safely. A pedal-assist pack at 48V needs a charger designed for that voltage and cell count, and our 60V and 72V models are not intended for it. Use the supplied charger or ask the maker which replacement matches, and never try to adapt plugs to make a unit fit. A wrong match can damage the pack and may be a fire risk."
       }
     ],
-    "primaryKeyword": "",
-    "secondaryKeywords": [],
+    "primaryKeyword": "e-bike battery chargers",
+    "secondaryKeywords": [
+      "e bike battery charging",
+      "ebike charger",
+      "electric bike charger"
+    ],
     "products": [
       "15a-fast-charger-60v-72v",
       "20a-ultra-fast-pit-charger",
@@ -484,10 +491,12 @@ export const NEW_POSTS: NewPost[] = [
         "a": "Every complete bike we list includes its battery in the price. For example, the ACE Adventure is $3,290 with a 48V 20Ah pack, and the Sur-Ron Light Bee X is $6,490 with a 60V 40Ah pack. Compare bikes by total price and watt hours rather than frame price alone, since a replacement pack alone can cost $1,790 or more."
       }
     ],
-    "primaryKeyword": "e bike safety australia",
+    "primaryKeyword": "e bike li ion battery",
     "secondaryKeywords": [
       "motorcycle bike battery",
-      "12v bike battery"
+      "12v bike battery",
+      "e bike battery lithium ion",
+      "lithium ion battery for e bike"
     ],
     "products": [
       "72v-50ah-long-range-battery",
@@ -690,8 +699,14 @@ export const NEW_POSTS: NewPost[] = [
         "a": "Not much compared with petrol. There is no engine oil, no spark plug and no carburettor. You still need to look after tyres, chain, brakes and suspension, and keep the battery charged and stored sensibly. Our [pre-ride and post-wash maintenance guide](/blog/complete-pre-ride-and-post-wash-maintenance-guide/) covers the routine step by step."
       }
     ],
-    "primaryKeyword": "",
-    "secondaryKeywords": [],
+    "primaryKeyword": "surron price",
+    "secondaryKeywords": [
+      "surron prices",
+      "cheap surrons",
+      "surron cheap",
+      "surron cheapest",
+      "surron electric bike"
+    ],
     "products": [
       "sur-ron-light-bee-x",
       "sur-ron-ultra-bee",
@@ -1744,10 +1759,12 @@ export const NEW_POSTS: NewPost[] = [
         "a": "Not exactly. People use the term loosely for anything electric with two wheels. An electric moped is motor-driven with no pedalling, such as the Super Soco CPx at 65 km/h. A pedal-assist e-bike is a bicycle with a small motor. The class affects licence, registration and price, so check what you are buying."
       }
     ],
-    "primaryKeyword": "",
+    "primaryKeyword": "e motorbikes",
     "secondaryKeywords": [
       "cheap electric motorbikes",
-      "fast electric motorbikes"
+      "fast electric motorbikes",
+      "new electric bike",
+      "electric motor bikes australia"
     ],
     "products": [
       "vmoto-soco-tc-max-electric",
@@ -1813,7 +1830,11 @@ export const NEW_POSTS: NewPost[] = [
     ],
     "primaryKeyword": "electric bike motors",
     "secondaryKeywords": [
-      "dirt bike motors"
+      "dirt bike motors",
+      "electric motorised bike",
+      "electric motor bicycle",
+      "electric motor australia",
+      "ebike motor"
     ],
     "products": [
       "ace-x-demon-dual-motor-fat-electric-bike",
@@ -1952,7 +1973,8 @@ export const NEW_POSTS: NewPost[] = [
       "best electric off road bike",
       "enduro bikes australia",
       "offroad ebike",
-      "electric motorbike offroad"
+      "electric motorbike offroad",
+      "off road electric bike"
     ],
     "products": [
       "talaria-xxx-black-edition",
@@ -2092,7 +2114,9 @@ export const NEW_POSTS: NewPost[] = [
     "secondaryKeywords": [
       "high performance e bike",
       "australian electric bike",
-      "ebike brands australia"
+      "ebike brands australia",
+      "australian electric bikes",
+      "ebike brands"
     ],
     "products": [
       "ace-pro-dual-suspension-fat-tyre-electric-bike",

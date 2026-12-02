@@ -5,6 +5,7 @@ import { POSTS, SITE, PRODUCTS } from '@/src/config/site';
 import { Metadata } from 'next';
 import { JsonLd } from '@/components/JsonLd';
 import { blogTags, blogSeoTitle } from '@/src/config/blog-seo';
+import { withRemapFaqs } from '@/src/config/post-faq-remap';
 import type { NewPost } from '@/src/config/posts-2026-10';
 import { RichPostArticle } from '@/components/RichPostArticle';
 import { BlogBuyBlock } from '@/components/BlogBuyBlock';
@@ -86,7 +87,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
-  const post = POSTS.find((p) => p.slug === slug);
+  const found = POSTS.find((p) => p.slug === slug);
+  const post = found && withRemapFaqs(found);
 
   if (!post) {
     notFound();
