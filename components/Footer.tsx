@@ -32,6 +32,7 @@ const SHOP_LINKS = [
   { href: '/electric-dirt-bikes/cheap/', label: 'Cheap Electric Dirt Bikes' },
   { href: '/electric-bike-batteries/', label: 'E Bike Batteries' },
   { href: '/accessories/', label: 'Batteries & Chargers' },
+  { href: '/helmets/', label: 'Dirt Bike Helmets' },
 ];
 
 const linkClass = 'inline-block py-1.5 text-slate-700 hover:text-sky-800 hover:underline transition-colors';

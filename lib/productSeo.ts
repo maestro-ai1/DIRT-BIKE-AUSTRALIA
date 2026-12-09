@@ -34,9 +34,10 @@ interface P {
   source?: string; warranty?: string; shipping?: string; legalNote?: string;
 }
 
-export type ProductKind = 'pit' | 'balance' | 'offroad' | 'motocross' | 'kids' | 'ebike' | 'emoto' | 'moped' | 'battery' | 'charger' | 'part' | 'fattyre' | 'cruiser' | 'mini';
+export type ProductKind = 'pit' | 'balance' | 'offroad' | 'motocross' | 'kids' | 'ebike' | 'emoto' | 'moped' | 'battery' | 'charger' | 'part' | 'fattyre' | 'cruiser' | 'mini' | 'helmet';
 
 export function productKind(p: P): ProductKind {
+  if (p.category === 'helmets') return 'helmet';
   if (p.category === 'pit-bikes') return 'pit';
   if (p.category === 'balance-bikes') return 'balance';
   if (p.source === 'old-site' && p.category === 'kids-ebikes') return 'kids';
@@ -57,6 +58,7 @@ export function productKind(p: P): ProductKind {
 // ---- Keyword pools (Semrush AU). T = Transactional label, C = Commercial label, * = no label (10-49/mo, inferred) ----
 const GENERIC_EBIKE_T = ['electric bikes for sale', 'e-bikes for sale', 'electric bike price', 'buy electric bike australia']; // Transactional: 1,600 / 320 / 480 / 90
 const POOL: Record<ProductKind, string[]> = {
+  helmet: [],
   pit: ['electric pit bike', 'electric pit bikes', 'e pit bike', 'fast electric pit bike', 'electric pitbike'],
   balance: ['electric balance bike australia'],
   fattyre: [
@@ -260,7 +262,7 @@ const POOL: Record<ProductKind, string[]> = {
 };
 export const TAG_POOLS = POOL;
 
-const HREF: Record<ProductKind, string> = {
+const HREF: Record<ProductKind, string> = { helmet: '/helmets/',
   pit: '/electric-pit-bikes/', balance: '/electric-balance-bikes/',
   fattyre: '/electric-fat-tyre-bikes/', cruiser: '/electric-fat-tyre-bikes/', mini: '/electric-mini-bikes/',
   offroad: '/electric-dirt-bikes/', motocross: '/electric-dirt-bikes/', kids: '/electric-motor-bikes/kids/', ebike: '/electric-bikes/',
@@ -315,6 +317,7 @@ const T_TAGS: Record<string, string[]> = {
   battery: ['e bike parts australia', 'electric bike parts australia'],
   charger: ['e bike parts australia', 'electric bike parts australia'],
   part: ['e bike parts australia', 'electric bike parts australia'],
+  helmet: [],
 };
 
 // Five secondary keywords per product (Master Product Optimization Rule). They are built from the product's own name so every product has
@@ -354,7 +357,7 @@ const ALT_KEYWORD: Record<ProductKind, string> = {
   pit: 'electric pit bike', balance: 'electric balance bike',
   offroad: 'electric dirt bike', motocross: 'electric motocross bike', kids: 'kids electric bike', ebike: 'electric bike', emoto: 'electric off road bike',
   moped: 'electric moped', battery: 'electric bike battery', charger: 'e bike battery charger', part: 'electric dirt bike parts',
-  fattyre: 'fat tyre electric bike', cruiser: 'e bike cruiser', mini: 'mini electric bike',
+  fattyre: 'fat tyre electric bike', cruiser: 'e bike cruiser', mini: 'mini electric bike', helmet: 'motocross helmet',
 };
 export function productImageAlt(p: { slug: string; name: string; category: string }, view?: number): string {
   const own = PK[p.slug]?.curated?.h1;
@@ -366,7 +369,7 @@ export function productImageAlt(p: { slug: string; name: string; category: strin
 }
 
 // Short feature list (5 lines max) shown above the full description, in the style of a simple spec list.
-const FEATURE_KEYS: [string, string][] = [['motorPeak', 'Motor'], ['motor', 'Motor'], ['battery', 'Battery'], ['voltage', 'Voltage'], ['capacity', 'Capacity'], ['topSpeed', 'Top speed'], ['range', 'Range'], ['weight', 'Weight'], ['chargeTime', 'Charge time'], ['riderAge', 'Rider age'], ['compatibility', 'Fits']];
+const FEATURE_KEYS: [string, string][] = [['certification', 'Certification'], ['shell', 'Shell'], ['sizes', 'Sizes'], ['motorPeak', 'Motor'], ['motor', 'Motor'], ['battery', 'Battery'], ['voltage', 'Voltage'], ['capacity', 'Capacity'], ['topSpeed', 'Top speed'], ['range', 'Range'], ['weight', 'Weight'], ['chargeTime', 'Charge time'], ['riderAge', 'Rider age'], ['compatibility', 'Fits']];
 export function getKeyFeatures(p: P): { label: string; value: string }[] {
   const out: { label: string; value: string }[] = [];
   const seen = new Set<string>();
@@ -393,10 +396,27 @@ export function getProductFaqs(p: P): ProductFaq[] {
     pit: 'electric pit bike', balance: 'kids electric balance bike',
     offroad: 'electric dirt bike', motocross: 'electric motocross bike', kids: 'kids electric bike', ebike: 'electric bike', emoto: 'electric bike',
     moped: 'electric moped', battery: 'electric dirt bike battery', charger: 'electric dirt bike charger', part: 'electric dirt bike part',
-    fattyre: 'fat tyre electric bike', cruiser: 'electric beach cruiser', mini: 'mini electric bike',
+    fattyre: 'fat tyre electric bike', cruiser: 'electric beach cruiser', mini: 'mini electric bike', helmet: 'motocross helmet',
   };
   const out: ProductFaq[] = [];
   const q = (question: string, answer: string) => out.push({ question, answer });
+
+  // Helmets: their own five questions; none of the bike warranty or workshop wording applies.
+  if (kind === 'helmet') {
+    const delivery = p.shipping ?? '';
+    const curated = PK[p.slug]?.curated;
+    if (curated) {
+      const fill = (t: string) => t.replace(/{price}/g, price).replace(/{crypto}/g, crypto).replace(/{delivery}/g, delivery);
+      return curated.faqs.slice(0, 5).map((f) => ({ question: f.question, answer: fill(f.answer).replace(/\s+/g, ' ').trim(), href: f.href, label: f.label }));
+    }
+    return [
+      { question: `Where can I buy the ${short} in Australia?`, answer: `Order it on this page for ${price} AUD. ${delivery}`, href: '/helmets/', label: 'See all helmets' },
+      { question: `What sizes does the ${short} come in?`, answer: `Listed sizes are ${spec(p, 'sizes')}. Measure around your head just above the eyebrows and ask us if you are between sizes.`, href: '/contact/', label: 'Ask about sizing' },
+      { question: `What certification does the ${short} have?`, answer: `${spec(p, 'certification')}. Check the label inside the helmet when it arrives.`, href: '/helmets/', label: 'Compare helmet certifications' },
+      { question: `What is the shell and liner of the ${short}?`, answer: `Shell: ${spec(p, 'shell')}. Liner: ${spec(p, 'liner')}. Visor: ${spec(p, 'visor')}.`, href: '/helmets/', label: 'Compare helmet shells' },
+      { question: `Can I return the ${short} if it does not fit?`, answer: 'Read the returns policy for the conditions and time limits before you order, and ask us about sizing first.', href: '/returns-policy/', label: 'Returns policy' },
+    ];
+  }
 
   // Where to buy (transactional)
   const where: Record<ProductKind, string> = {
@@ -414,6 +434,7 @@ export function getProductFaqs(p: P): ProductFaq[] {
     fattyre: `Where can I buy the ${short} fat tyre electric bike in Australia?`,
     cruiser: `Where can I buy the ${short} electric beach cruiser in Australia?`,
     mini: `Where can I buy the ${short} mini electric bike in Australia?`,
+    helmet: `Where can I buy the ${short} in Australia?`,
   };
   const ampd = p.source === 'ampd-bros';
   const old = p.source === 'old-site';
@@ -531,15 +552,15 @@ const BY_KIND: Record<ProductKind, ProductSecondary> = {
   battery: { t: 'E Bike Battery', c: 'E Bike Batteries' }, // C 1,000 / C 480
   charger: { t: 'E Bike Battery Charger', c: 'Charger for E Bike' }, // C 210 / C 210
   part: { t: 'E Bike Parts Australia', c: 'Electric Bike Parts Australia' }, // T 90 / C 110
+  helmet: { t: 'Dirt Bike Helmet', c: 'Kids Dirt Bike Helmet' }, // C 1,300 / C 320
 };
 export function productSecondary(p: P): ProductSecondary {
   const kind = productKind(p);
   const brand = p.brand.toLowerCase();
-  const vehicle = !['battery', 'charger', 'part'].includes(kind);
+  const vehicle = !['battery', 'charger', 'part', 'helmet'].includes(kind);
   if (vehicle && /sur-?ron/.test(brand)) return { t: SURRON_T[hash(p.slug) % SURRON_T.length], c: 'Surron Electric Bike for Sale' };
   if (vehicle && brand === 'e-ride pro') return { t: 'E Ride Pro Australia', c: 'E Ride Pro SS' }; // C 170 / C 110
   if (vehicle && brand === 'ktm') return { t: 'KTM Electric Dirt Bike Australia Price', c: 'KTM Electric Dirt Bike' }; // T 90 / I 210
-  if (/helmet/.test(p.slug)) return { t: 'E Bike Helmets', c: 'E Bike Parts Australia' }; // C 260
   return BY_KIND[kind];
 }
 

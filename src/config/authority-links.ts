@@ -82,6 +82,12 @@ export const AUTH: Record<string, AuthLink> = {
     note: 'Northern Territory power and speed limits for e-bikes.',
     botBlocked: true,
   },
+  wikiMotoHelmet: {
+    label: 'Motorcycle helmet types and standards',
+    url: 'https://en.wikipedia.org/wiki/Motorcycle_helmet',
+    source: 'Wikipedia',
+    note: 'Background on helmet construction, off-road designs and testing standards.',
+  },
   accc: {
     label: 'E-bikes, e-scooters and other e-micromobility devices',
     url: 'https://www.productsafety.gov.au/business/e-bikes-e-scooters-and-other-e-micromobility-devices',
@@ -185,6 +191,7 @@ const BATTERY = ['nswLiIon', 'qldFire', 'accc', 'wikiLiIon'];
 const SETS: Record<string, string[]> = {
   '/': ['nswEbikes', 'vicEbikes', 'qldEbikes', 'waBikes', 'accc', 'nswLiIon'],
   '/accessories/': BATTERY,
+  '/helmets/': ['wikiMotoHelmet', 'accc'],
   '/electric-pit-bikes/': ['wikiPitBike', 'nswLiIon', 'accc'],
   '/electric-balance-bikes/': ['wikiBalance', 'nswEbikes', 'nswLiIon', 'accc'],
   '/electric-bike-batteries/': [...BATTERY, 'batteryUniversity'],

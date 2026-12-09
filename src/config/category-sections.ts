@@ -896,5 +896,36 @@ for (const [path, block] of Object.entries(REMAP_2026_12)) {
   base.faqs.push(...block.faqs);
 }
 
+// O'Neal helmet page copy (2026-12-03). Facts come from src/config/products-helmets.ts.
+EXTRA_BLOCKS['/helmets/'] = {
+  sections: [
+    {
+      heading: 'How to Compare a Dirt Bike Helmet',
+      paragraphs: [
+        'Compare four things: fit, the certification stated by the maker, the shell material and the listed weight. The polycarbonate and ABS models (1SRS, 3SRS and 5SRS) are listed at about 1380 to 1500 grams. The carbon fibre 10SRS is listed at about 1080 grams, which you notice on a long day of motocross.',
+        'Every model here has an adjustable visor and venting. The liner is removable and washable on the 1SRS, 3SRS and youth models, while the 5SRS and 10SRS use a Coolmax liner. Goggles are not included.',
+      ],
+      links: [{ href: '/shop/oneal-10srs-carbon-prodigy-helmet/', label: 'O\'Neal 10SRS carbon helmet' }, { href: '/shop/oneal-1srs-black-motocross-helmet/', label: 'O\'Neal 1SRS adult helmet' }],
+    },
+    {
+      heading: 'Youth Sizes and Fit',
+      paragraphs: [
+        'The youth 1SRS and youth 3SRS come in sizes M, L and XL. Youth sizing differs from adult sizing, so measure your child rather than guessing from an adult size, and do not buy large to grow into. The helmet should sit level and stay put when the strap is fastened.',
+        'Replace a helmet after a hard hit, even if the outside looks fine, because the inner liner may have crushed.',
+      ],
+      links: [{ href: '/electric-dirt-bikes/kids/', label: 'Kids electric dirt bikes' }, { href: '/electric-balance-bikes/', label: 'Electric balance bikes' }],
+    },
+    {
+      heading: 'Ordering, Freight and Rules',
+      paragraphs: [
+        'Choose your size on the product page, then add the helmet to your cart. The minimum order is $250 AUD, freight is free over $500 AUD and a flat $200 AUD applies below that. You save 10% when you pay with crypto or PayID.',
+        'Helmet rules for public roads differ between states and between motorcycles and bicycles. These are off-road motocross helmets, so check the label and your state rules before using one on a public road.',
+      ],
+      links: [{ href: '/shipping-and-delivery/', label: 'Shipping and delivery' }, { href: '/returns-policy/', label: 'Returns policy' }],
+    },
+  ],
+  faqs: [],
+};
+
 export function extraBlockFor(path: string): ExtraBlock | undefined { return EXTRA_BLOCKS[path]; }
 export function extraFaqs(path: string): ExtraFaq[] { return EXTRA_BLOCKS[path]?.faqs ?? []; }

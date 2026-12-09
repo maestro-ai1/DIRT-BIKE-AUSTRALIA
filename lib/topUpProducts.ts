@@ -10,7 +10,7 @@ export function topUpProducts(shownSlugs: string[], min = MIN_PRODUCTS_PER_PAGE)
   const shownItems = PRODUCTS.filter((p) => shown.has(p.slug));
   const leadCategory = shownItems[0]?.category;
   const avgPrice = shownItems.length ? shownItems.reduce((n, p) => n + p.price, 0) / shownItems.length : 0;
-  return PRODUCTS.filter((p) => !shown.has(p.slug) && !['accessories', 'parts-upgrades'].includes(p.category))
+  return PRODUCTS.filter((p) => !shown.has(p.slug) && !['accessories', 'parts-upgrades', 'helmets'].includes(p.category))
     .sort(
       (a, b) =>
         Number(b.category === leadCategory) - Number(a.category === leadCategory) ||

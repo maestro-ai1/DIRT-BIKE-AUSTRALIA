@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = productSeoTitle(product);
   const ampProduct = (product as { source?: string }).source === 'ampd-bros';
   const oldProduct = (product as { source?: string }).source === 'old-site';
-  const offer = ampProduct || oldProduct ? 'Ships Australia-wide.' : 'Free freight over $500, 12-month warranty.';
+  const offer = ampProduct || oldProduct || product.category === 'helmets' ? 'Ships Australia-wide.' : 'Free freight over $500, 12-month warranty.';
   const description = productSeoDescription(product, offer);
   const descRaw = description;
 

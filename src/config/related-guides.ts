@@ -19,6 +19,7 @@ export const RELATED_GUIDES: Record<string, string[]> = {
   '/brands/e-ride-pro/': ['e-ride-pro-australia-buyers-guide', 'e-ride-pro-ss-2-0-vs-sr-specs-price', 'e-ride-pro-australia-review'],
   '/brands/': ['e-ride-pro-australia-buyers-guide', 'e-ride-pro-ss-2-0-vs-sr-specs-price'],
   '/accessories/': ['e-bike-safety-australia-guide'],
+  '/helmets/': ['e-bike-safety-australia-guide', 'dirt-bike-for-kids-electric-buying-checklist'],
   '/electric-dirt-bikes/sur-ron/': ['sur-ron-electric-bike-price-australia', 'sur-ron-light-bee-x-price-australia-what-you-get', 'electric-trail-bike-australia-guide'],
   '/electric-dirt-bikes/cheap/': ['cheapest-electric-dirt-bike-australia-price-ladder', 'affordable-dirt-bikes-australia-electric-value', 'low-cost-electric-bike-australia-guide'],
   '/electric-dirt-bikes/kids/': ['childrens-dirt-bike-electric-sizing-safety-guide', 'electric-dirt-bike-for-12-year-olds-australia', 'dirt-bike-for-kids-electric-buying-checklist', 'electric-mini-dirt-bike-australia-guide'],

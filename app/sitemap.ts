@@ -35,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/electric-mini-bikes/`, lastModified: UPDATED, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE}/electric-bikes/cheap/`, lastModified: UPDATED, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE}/electric-motocross-bikes/`, lastModified: UPDATED, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${BASE}/helmets/`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE}/accessories/`, lastModified: UPDATED, changeFrequency: 'weekly', priority: 0.8 },
     // New category pages (2026-10-07)
     { url: `${BASE}/electric-dirt-bikes/sur-ron/`, lastModified: NEW_PAGES, changeFrequency: 'weekly', priority: 0.85 },

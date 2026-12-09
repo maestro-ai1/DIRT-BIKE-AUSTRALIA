@@ -10977,5 +10977,95 @@
     }
    ]
   }
+ },
+ "oneal-1srs-youth-black-helmet": {
+  "primary": {
+   "keyword": "kids dirt bike helmet",
+   "volume": 320,
+   "kd": 7,
+   "intent": "C",
+   "source": "bank"
+  },
+  "secondary": [
+   {
+    "keyword": "O'Neal Youth 1SRS price",
+    "source": "name"
+   },
+   {
+    "keyword": "O'Neal Youth 1SRS sizes",
+    "source": "name"
+   },
+   {
+    "keyword": "O'Neal Youth 1SRS for sale",
+    "source": "name"
+   },
+   {
+    "keyword": "O'Neal Youth 1SRS certification",
+    "source": "name"
+   },
+   {
+    "keyword": "O'Neal Youth 1SRS delivery",
+    "source": "name"
+   }
+  ],
+  "faq": [
+   {
+    "keyword": "O'Neal Youth 1SRS price",
+    "source": "name"
+   },
+   {
+    "keyword": "O'Neal Youth 1SRS sizes",
+    "source": "name"
+   },
+   {
+    "keyword": "O'Neal Youth 1SRS certification",
+    "source": "name"
+   },
+   {
+    "keyword": "O'Neal Youth 1SRS liner",
+    "source": "name"
+   },
+   {
+    "keyword": "O'Neal Youth 1SRS delivery",
+    "source": "name"
+   }
+  ],
+  "curated": {
+   "h1": "Kids Dirt Bike Helmet: O'Neal Youth 1SRS Black",
+   "title": "Kids Dirt Bike Helmet | O'Neal Youth 1SRS | $129",
+   "meta": "Kids dirt bike helmet from O'Neal: Youth 1SRS Black, sizes M to XL, adjustable visor and washable liner, $129 AUD. Pick a size and order online.",
+   "faqs": [
+    {
+     "question": "How much is this kids dirt bike helmet?",
+     "answer": "It is {price} AUD including GST, or {crypto} AUD when you pay with crypto or PayID. The minimum order is $250 AUD.",
+     "href": "/helmets/",
+     "label": "See all helmets"
+    },
+    {
+     "question": "What sizes does the O'Neal Youth 1SRS come in?",
+     "answer": "Youth M, L and XL. Measure around the head just above the eyebrows and ask us if your child is between sizes.",
+     "href": "/contact/",
+     "label": "Ask about sizing"
+    },
+    {
+     "question": "What certification does the O'Neal Youth 1SRS have?",
+     "answer": "O'Neal states that it meets DOT and ECE 22-06. Check the label inside the helmet when it arrives.",
+     "href": "/helmets/",
+     "label": "Compare helmet certifications"
+    },
+    {
+     "question": "Can the liner be washed?",
+     "answer": "Yes. The comfort liner is listed as removable and washable. Let it dry out of direct sun before refitting it.",
+     "href": "/electric-dirt-bikes/kids/",
+     "label": "Kids electric dirt bikes"
+    },
+    {
+     "question": "How is the helmet delivered?",
+     "answer": "{delivery}",
+     "href": "/shipping-and-delivery/",
+     "label": "Shipping and delivery"
+    }
+   ]
+  }
  }
 }

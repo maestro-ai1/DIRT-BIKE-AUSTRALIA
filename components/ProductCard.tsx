@@ -65,6 +65,9 @@ export function ProductCard({ product, alt, as: Heading = 'h3' }: { product: Car
             <div className="text-[10px] font-semibold text-orange-700">${Math.round(product.price * 0.9).toLocaleString()} crypto (-10%)</div>
           </div>
           <div className="mt-3 grid grid-cols-2 gap-2">
+            {product.category === 'helmets' ? (
+              <Link href={href} className="py-2 rounded-lg text-xs font-bold text-center bg-slate-800 hover:bg-slate-900 text-white">Choose Size</Link>
+            ) : (
             <button
               type="button"
               onClick={handleAdd}
@@ -75,6 +78,7 @@ export function ProductCard({ product, alt, as: Heading = 'h3' }: { product: Car
               {added ? <Check className="w-3.5 h-3.5" /> : <ShoppingBag className="w-3.5 h-3.5" />}
               <span>{added ? 'Added' : 'Add to Cart'}</span>
             </button>
+            )}
             <Link
               href={href}
               aria-label={`View ${product.name}`}

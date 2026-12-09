@@ -43,6 +43,7 @@ interface Product {
   warranty?: string;
   shipping?: string;
   legalNote?: string;
+  sizes?: string[];
 }
 
 export function ProductDetailClient({
@@ -56,6 +57,10 @@ export function ProductDetailClient({
   const [qty, setQty] = useState(1);
   const [selectedImage, setSelectedImage] = useState(0);
   const [copiedLink, setCopiedLink] = useState(false);
+  const [size, setSize] = useState('');
+  const helmet = product.category === 'helmets';
+  const needsSize = !!product.sizes?.length && !size;
+  const orderName = size ? `${product.name} (Size ${size})` : product.name;
 
   const faqs = getProductFaqs(product);
   const tags = getProductTags(product);
@@ -77,7 +82,7 @@ export function ProductDetailClient({
     const ref = `EDBA-${Math.floor(10000 + Math.random() * 89999)}`;
     const url = waOrderLink({
       ref,
-      items: [{ name: product.name, qty, price: product.price }],
+      items: [{ name: orderName, qty, price: product.price }],
       total: product.price * qty,
       paymentMethod: 'Crypto / PayID / Bank Transfer',
       customerName: 'Website Rider',
@@ -144,17 +149,17 @@ export function ProductDetailClient({
             <div className="p-3 bg-slate-50 rounded-xl">
               <Truck className="w-4 h-4 text-sky-600 mx-auto mb-1" />
               <div className="font-bold text-slate-900">Aus-Wide Freight</div>
-              <div className="text-[11px] text-slate-400">{amp ? 'Toll Ipec, signature required' : 'Tailgate truck delivery'}</div>
+              <div className="text-[11px] text-slate-400">{helmet ? 'Free over $500' : amp ? 'Toll Ipec, signature required' : 'Tailgate truck delivery'}</div>
             </div>
             <div className="p-3 bg-slate-50 rounded-xl">
               <ShieldCheck className="w-4 h-4 text-emerald-600 mx-auto mb-1" />
-              <div className="font-bold text-slate-900">{warrantyShort}</div>
-              <div className="text-[11px] text-slate-400">{amp ? 'Ampd Bros nationwide' : old ? 'Manufacturer warranty' : 'NSW factory support'}</div>
+              <div className="font-bold text-slate-900">{helmet ? 'Mfr Warranty' : warrantyShort}</div>
+              <div className="text-[11px] text-slate-400">{helmet ? "O'Neal helmet" : amp ? 'Ampd Bros nationwide' : old ? 'Manufacturer warranty' : 'NSW factory support'}</div>
             </div>
             <div className="p-3 bg-slate-50 rounded-xl">
               <Wrench className="w-4 h-4 text-orange-600 mx-auto mb-1" />
-              <div className="font-bold text-slate-900">{amp ? 'Local Support' : 'Pre-Delivery PDI'}</div>
-              <div className="text-[11px] text-slate-400">{amp ? 'Ask us on WhatsApp' : 'Inspected & tested'}</div>
+              <div className="font-bold text-slate-900">{helmet ? 'Size Help' : amp ? 'Local Support' : 'Pre-Delivery PDI'}</div>
+              <div className="text-[11px] text-slate-400">{helmet || amp ? 'Ask us on WhatsApp' : 'Inspected & tested'}</div>
             </div>
           </div>
         </div>
@@ -165,7 +170,7 @@ export function ProductDetailClient({
             
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-sky-600 uppercase tracking-wider">
-                {product.brand} Off-Road Performance
+                {product.brand} {helmet ? 'Riding Gear' : 'Off-Road Performance'}
               </span>
               <button
                 type="button"
@@ -221,8 +226,22 @@ export function ProductDetailClient({
             {/* In Stock & Dispatch Status */}
             <div className="flex items-center gap-2 text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">
               <CheckCircle className="w-4 h-4 shrink-0" />
-              <span>{amp ? 'In Stock · Supplied by Ampd Bros from the Gold Coast, QLD' : old ? 'In Stock · Ships Australia-wide' : 'In Stock in Southern Highlands NSW 2575 · Ready for Crate Dispatch'}</span>
+              <span>{helmet ? 'In Stock · Ships Australia-wide' : amp ? 'In Stock · Supplied by Ampd Bros from the Gold Coast, QLD' : old ? 'In Stock · Ships Australia-wide' : 'In Stock in Southern Highlands NSW 2575 · Ready for Crate Dispatch'}</span>
             </div>
+
+            {product.sizes && (
+              <fieldset className="space-y-2">
+                <legend className="text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Size{size ? `: ${size}` : ''}</legend>
+                <div className="flex flex-wrap gap-2">
+                  {product.sizes.map((s) => (
+                    <button key={s} type="button" aria-pressed={size === s} onClick={() => setSize(s)}
+                      className={`min-w-[3rem] px-3 py-2 rounded-lg border text-sm font-bold ${size === s ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-800 border-slate-300 hover:border-sky-500'}`}>
+                      {s}
+                    </button>
+                  ))}
+                </div>
+              </fieldset>
+            )}
 
             {/* Quantity Selector */}
             <div className="flex items-center gap-4 pt-2">
@@ -258,11 +277,12 @@ export function ProductDetailClient({
           <div className="space-y-3 pt-4 border-t border-slate-100">
             <button
               type="button"
-              onClick={() => addToCart({ slug: product.slug, name: product.name, price: product.price, image: product.images[0], category: product.category }, qty)}
-              className="w-full py-4 px-6 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 shadow-lg shadow-sky-600/30 transition-transform active:scale-95"
+              disabled={needsSize}
+              onClick={() => addToCart({ slug: size ? `${product.slug}--${size.toLowerCase()}` : product.slug, name: orderName, price: product.price, image: product.images[0], category: product.category }, qty)}
+              className="disabled:bg-slate-400 disabled:shadow-none disabled:cursor-not-allowed w-full py-4 px-6 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 shadow-lg shadow-sky-600/30 transition-transform active:scale-95"
             >
               <ShoppingBag className="w-5 h-5" />
-              <span>Add to Cart · ${(product.price * qty).toLocaleString()} AUD</span>
+              <span>{needsSize ? 'Choose a size to add to cart' : `Add to Cart · $${(product.price * qty).toLocaleString()} AUD`}</span>
             </button>
 
             <button
@@ -318,7 +338,12 @@ export function ProductDetailClient({
 
         {/* Australian Compliance Notice */}
         <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 text-xs text-slate-600 leading-relaxed">
-          {amp || old ? (
+          {helmet ? (
+            <>
+              <strong className="text-slate-900">Use and Compliance:</strong> {product.legalNote}{' '}
+              <strong className="text-slate-900">Shipping:</strong> {product.shipping}
+            </>
+          ) : amp || old ? (
             <>
               <strong className="text-slate-900">Use and Compliance:</strong> {product.legalNote} Riders must verify local state regulations.{' '}
               <strong className="text-slate-900">Shipping:</strong> {product.shipping}

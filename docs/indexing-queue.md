@@ -151,3 +151,24 @@ Method: GSC Overview -> search icon -> paste URL -> Enter -> wait ~12 s -> if "U
   - [ ] /shop/apollo-rxf-evo-16-kids-e-bmx/
   - [ ] /shop/fatboy-the-harlem-v2-e-bike-52v-20ah/
   - [ ] /shop/flight-risk-fr777/
+
+## 2026-12-04 scheduled run
+- No Google requests made and the notification bell not read: the built-in browser pane was signed out of Google (accounts.google.com sign-in page). Owner needs to sign in there with the Search Console owner account.
+- IndexNow not re-run: no commits after d4b5ced, already sent (345 URLs, 200).
+
+## 2026-12-07 scheduled run
+- No Google requests made and the notification bell not read: the built-in browser pane was signed out (Search Console showed the public "Start now" page). Owner needs to sign in there with the Search Console owner account.
+- IndexNow not re-run: git log shows no new commits.
+
+## 2026-12-03 page + blog remap (commit d4b5ced, live; IndexNow 345 URLs 200)
+- Google: first request today returned "Quota Exceeded", so nothing was accepted. Request these FIRST next session, in this order, then the product lists above:
+  - [ ] /
+  - [ ] /blog/childs-dirt-bike-australia-electric-options/
+  - [ ] /electric-bikes/
+  - [ ] /blog/fast-electric-bikes-australia-fastest-e-bikes-by-category/
+  - [ ] /electric-motor-bikes/e-bike-laws-australia/
+  - [ ] /shop/
+  - [ ] /electric-dirt-bikes/cheap/
+  - [ ] /blog/australian-electric-motorcycle-guide-2026/
+  - [ ] /electric-motor-bikes/commuter-mopeds/
+  - [ ] /electric-balance-bikes/

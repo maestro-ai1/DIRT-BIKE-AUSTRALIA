@@ -4771,6 +4771,11 @@ PRODUCTS.push(...OLD_SITE_PRODUCTS);
 BRANDS.push(...OLD_SITE_BRANDS.filter((b) => !BRANDS.some((x) => x.slug === b.slug)));
 CATEGORIES.push(...OLD_SITE_CATEGORIES);
 
+// O'Neal motocross helmets.
+import { HELMET_PRODUCTS, HELMET_CATEGORIES } from './products-helmets';
+PRODUCTS.push(...HELMET_PRODUCTS);
+CATEGORIES.push(...HELMET_CATEGORIES);
+
 // 2026-11-07 legacy post upgrades: full rewrites (content) or additions (append) plus 5 FAQs for older posts, kept in one file.
 import { LEGACY_UPGRADES } from './legacy-upgrades';
 import { LEGACY_META } from './legacy-meta';

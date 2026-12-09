@@ -32,6 +32,9 @@ interface KindCfg {
 }
 
 const CFG: Record<ProductKind, KindCfg> = {
+  helmet: { h2: (n) => `${n}: Helmet Fit and Buying Guide`, h3: ['Certification and shell', 'Sizing and fit', 'Care, replacement and ordering'],
+    cat: ['/helmets/', 'motocross helmets'], alt: ['/electric-dirt-bikes/', 'electric dirt bikes'],
+    blogs: [['e-bike-safety-australia-guide', 'riding safety guide'], ['dirt-bike-for-kids-electric-buying-checklist', 'kids dirt bike buying checklist']], ext: ['wikiMotoHelmet', 'accc'] },
   pit: { h2: (n) => `${n}: Electric Pit Bike Guide`, h3: ['Power, speed and handling', 'Battery, range and charging', 'Where to ride and what to check first'],
     cat: ['/electric-pit-bikes/', 'electric pit bikes for sale'], alt: ['/electric-dirt-bikes/kids/', 'electric dirt bikes for kids'],
     blogs: [['electric-mini-dirt-bike-australia-guide', 'electric mini dirt bike guide'], ['electric-pit-bike-australia-guide', 'electric pit bike guide']], ext: ['wikiPitBike', 'nswLiIon'] },
@@ -92,6 +95,18 @@ export function getProductGuide(p: P): ProductGuideData {
   const warranty = p.warranty ?? '12-month Australian warranty';
   const amp = p.source === 'ampd-bros' || p.source === 'old-site';
   const join = (a: (string | false | undefined)[]) => a.filter(Boolean).join(' ');
+
+  if (kind === 'helmet') {
+    const text = [
+      join([`The ${n} is priced at ${money(p.price)} AUD.`, `Certification: ${spec(p, 'certification')}.`, `Shell: ${spec(p, 'shell')}.`, weight && `Listed weight: ${weight}.`, `Liner: ${spec(p, 'liner')}.`, `Visor: ${spec(p, 'visor')}.`, `Ventilation: ${spec(p, 'ventilation')}.`, `Colour: ${spec(p, 'colour')}.`]),
+      join([`Listed sizes: ${spec(p, 'sizes')}.`, 'Wrap a soft tape around the head about two centimetres above the eyebrows and match that figure to the maker size chart.', 'A helmet that fits sits level, presses evenly on the cheeks without pain and does not slide or rotate once the chin strap is fastened.', 'Try it on for several minutes at home before you ride in it, and ask us if you are between two sizes.', 'Leave enough room for the goggles you plan to wear and check that the strap sits flat under the jaw.']),
+      join([p.legalNote, 'Wash the liner by hand and let it dry out of direct sun. Avoid solvents on the shell and visor.', p.shipping, `Warranty: ${p.warranty}.`, 'Pay with crypto or PayID for 10% off.']),
+    ];
+    const further = `Compare more [${c.cat[1]}](${c.cat[0]}) or browse [${c.alt[1]}](${c.alt[0]}). Related reading: ${c.blogs.map(([slug, a]) => `[${a}](/blog/${slug}/)`).join(' and ')}.`;
+    const links = c.ext.map((k) => AUTH[k]).filter(Boolean).map((a) => ({ label: a.label, url: a.url, source: a.source }));
+    const maker = (p as { supplierUrl?: string }).supplierUrl;
+    return { h2: c.h2(n), sections: text.map((t, i) => ({ h3: c.h3[i], text: t })), further, outbound: [...(maker ? [{ label: `${n}: maker listing`, url: maker, source: "O'Neal Australia" }] : []), ...links] };
+  }
 
   const s1: string = kind === 'battery' || kind === 'charger' || kind === 'part'
     ? join([

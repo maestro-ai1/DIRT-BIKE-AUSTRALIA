@@ -258,6 +258,16 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     main: 'electric motocross bike',
     primary: ['electric motocross motorcycle', 'e motocross bike', 'electric mx bike', 'electric motocross bikes'],
   },
+  '/helmets/': {
+    title: "Dirt Bike Helmet Range Australia | O’Neal From $129",
+    description: "Dirt bike helmet range from O'Neal: adult and youth motocross helmets from $129, sizes youth M to adult 2XL, delivered Australia-wide. Shop now.",
+    ogTitle: "Dirt Bike Helmet Range Australia | O’Neal From $129",
+    ogDescription: "Dirt bike helmet range from O'Neal: adult and youth motocross helmets from $129, sizes youth M to adult 2XL, delivered Australia-wide. Shop now.",
+    h1: 'Dirt Bike Helmet Range: Motocross Helmets for Adults and Youth',
+    keywords: 'dirt bike helmet',
+    main: 'dirt bike helmet',
+    primary: [],
+  },
   '/electric-pit-bikes/': {
     title: 'Electric Pit Bike for Sale Australia | Pit Bikes AU',
     description: 'Electric pit bike for sale in Australia: fast electric pit bikes and e pit bikes with free freight over $500 and warranty.',
